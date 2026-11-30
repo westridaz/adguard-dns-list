@@ -52,16 +52,16 @@ Add the following URL to AdGuard Home:
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">1,486,711</td></tr>
-<tr><td>Total blocking rules</td><td align="right">1,488,279</td></tr>
+<tr><td>Unique blocked domains</td><td align="right">1,486,779</td></tr>
+<tr><td>Total blocking rules</td><td align="right">1,488,347</td></tr>
 <tr><td>Allowlist rules</td><td align="right">364</td></tr>
-<tr><td>Total rules</td><td align="right">1,488,643</td></tr>
-<tr><td>Unique rules</td><td align="right">1,488,643</td></tr>
+<tr><td>Total rules</td><td align="right">1,488,711</td></tr>
+<tr><td>Unique rules</td><td align="right">1,488,711</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
 <tr><td>Source lists</td><td align="right">80</td></tr>
 <tr><td>File size</td><td align="right">31.22 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 22:08:58 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 22:17:59 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -78,15 +78,15 @@ Add the following URL to AdGuard Home:
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">1,475,176</td></tr>
-<tr><td>Current blocking rules</td><td align="right">1,488,279</td></tr>
-<tr><td>Added rules</td><td align="right">+13,198</td></tr>
-<tr><td>Removed rules</td><td align="right">-95</td></tr>
-<tr><td>Net change</td><td align="right">+13,103</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">1,488,279</td></tr>
+<tr><td>Current blocking rules</td><td align="right">1,488,347</td></tr>
+<tr><td>Added rules</td><td align="right">+69</td></tr>
+<tr><td>Removed rules</td><td align="right">-1</td></tr>
+<tr><td>Net change</td><td align="right">+68</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">21</td></tr>
+<tr><td>Historical records</td><td align="right">22</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -118,6 +118,20 @@ Added and removed rules include exceptions as well as blocking rules.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
+**Total sources: 80** · **Private: 2** · **Other: 78**
+
+### 🔒 Private Sources
+
+| Source | Type | Location |
+|---|---|---|
+| **🔒 Private — ThreatFox Malware Domains** | hosts | [Official website](https://threatfox.abuse.ch/) |
+| **🔒 Private — URLhaus Malware Domains** | hosts | [Official website](https://urlhaus.abuse.ch/) |
+
+*Authenticated sources use credentials stored in GitHub Actions Secrets.*
+
+<details>
+<summary><strong>View all 78 other blocklist sources</strong></summary>
+
 | Source | Type | Location |
 |---|---|---|
 | Westridaz Test Hosts | hosts | [View source](sources/hosts.txt) |
@@ -135,7 +149,7 @@ Added and removed rules include exceptions as well as blocking rules.
 | BarbBlock | hosts | [View source](https://paulgb.github.io/BarbBlock/blacklists/hosts-file.txt) |
 | bigdargon - hostsVN | hosts | [View source](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) |
 | CHN: anti-AD | adblock | [View source](https://anti-ad.net/easylist.txt) |
-| Dandelion Sprout's Anti-Malware List (for AdGuard Home, and for AdGuard for Android/Windows' DNS filtering) | adblock | [View source](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuardHome.txt) |
+| Dandelion Sprout&#x27;s Anti-Malware List (for AdGuard Home, and for AdGuard for Android/Windows&#x27; DNS filtering) | adblock | [View source](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuardHome.txt) |
 | Easylist Cookie List | adblock | [View source](https://secure.fanboy.co.nz/fanboy-cookiemonster.txt) |
 | EasyPrivacy | adblock | [View source](https://easylist.to/easylist/easyprivacy.txt) |
 | ethanr - DNS-Blacklists | adblock | [View source](https://bitbucket.org/ethanr/dns-blacklists/raw/8575c9f96e5b4a1308f2f12394abd86d0927a4a0/bad_lists/Mandiant_APT1_Report_Appendix_D.txt) |
@@ -154,10 +168,10 @@ Added and removed rules include exceptions as well as blocking rules.
 | Firebog - Prigent-Ads | adblock | [View source](https://v.firebog.net/hosts/Prigent-Ads.txt) |
 | FR: French filters RedFlagDomains | adblock | [View source](https://dl.red.flag.domains/red.flag.domains.txt) |
 | Game Console Adblock List | adblock | [View source](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/GameConsoleAdblockList.txt) |
-| HaGeZi's DoH/VPN/TOR/Proxy Bypass DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt) |
-| HaGeZi's Fake DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt) |
-| HaGeZi's Multi DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt) |
-| HaGeZi's Threat Intelligence Feeds DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt) |
+| HaGeZi&#x27;s DoH/VPN/TOR/Proxy Bypass DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt) |
+| HaGeZi&#x27;s Fake DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt) |
+| HaGeZi&#x27;s Multi DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt) |
+| HaGeZi&#x27;s Threat Intelligence Feeds DNS Blocklist | adblock | [View source](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt) |
 | IDN: ABPindo | adblock | [View source](https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt) |
 | IRN: Unwanted Iranian domains | adblock | [View source](https://raw.githubusercontent.com/DRSDavidSoft/additional-hosts/master/domains/blacklist/unwanted-iranian.txt) |
 | jdlingyu - ad-wars | hosts | [View source](https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts) |
@@ -177,8 +191,8 @@ Added and removed rules include exceptions as well as blocking rules.
 | NoTrack Malware Blocklist | adblock | [View source](https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt) |
 | OISD Big List | adblock | [View source](https://big.oisd.nl) |
 | Online Malicious URL Blocklist (AdGuard Home) | adblock | [View source](https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt) |
-| Perflyst and Dandelion Sprout's Smart-TV Blocklist | adblock | [View source](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt) |
-| Peter Lowe's List | adblock | [View source](https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext) |
+| Perflyst and Dandelion Sprout&#x27;s Smart-TV Blocklist | adblock | [View source](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt) |
+| Peter Lowe&#x27;s List | adblock | [View source](https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext) |
 | Phishing URL Blocklist (AdGuard Home) | adblock | [View source](https://malware-filter.gitlab.io/malware-filter/phishing-filter-agh.txt) |
 | POL: Polish filters for Pi hole | hosts | [View source](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt) |
 | PolishFiltersTeam - KADhosts | hosts | [View source](https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt) |
@@ -187,7 +201,7 @@ Added and removed rules include exceptions as well as blocking rules.
 | Spam404 - Adblock List | adblock | [View source](https://raw.githubusercontent.com/Spam404/lists/master/adblock-list.txt) |
 | Spam404 - Main Blacklist | adblock | [View source](https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt) |
 | StevenBlack - Hosts | hosts | [View source](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) |
-| SWE: Frellwit's Swedish Hosts File | hosts | [View source](https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt) |
+| SWE: Frellwit&#x27;s Swedish Hosts File | hosts | [View source](https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt) |
 | The Big List of Hacked Malware Web Sites | hosts | [View source](https://raw.githubusercontent.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/master/hosts) |
 | uBlock filters - Default | adblock | [View source](https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters.txt) |
 | uBlock filters – Badware risks | adblock | [View source](https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt) |
@@ -198,8 +212,9 @@ Added and removed rules include exceptions as well as blocking rules.
 | VNM: ABPVN List | hosts | [View source](https://abpvn.com/android/abpvn.txt) |
 | WindowsSpyBlocker - Hosts spy rules | hosts | [View source](https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt) |
 | Winhelp MVPS Hosts | hosts | [View source](https://winhelp2002.mvps.org/hosts.txt) |
-| ThreatFox Malware Domains | hosts | [View source](sources/private/threatfox.txt) |
-| URLhaus Malware Domains | hosts | [View source](sources/private/urlhaus.txt) |
+
+</details>
+
 <!-- SOURCES_END -->
 
 All blocklist sources and compiler transformations are
