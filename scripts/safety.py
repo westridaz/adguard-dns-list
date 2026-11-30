@@ -192,27 +192,34 @@ history_path.write_text(
     encoding="utf-8"
 )
 
-# Generate README change statistics
+# Generate HTML README change statistics
 start = "<!-- CHANGES_START -->"
 end = "<!-- CHANGES_END -->"
 
 section = f"""\
 {start}
-| Compilation changes | Value |
-|---|---:|
-| Previous blocking rules | {old_count:,} |
-| Current blocking rules | {new_count:,} |
-| Added rules | +{added_rules:,} |
-| Removed rules | -{removed_rules:,} |
-| Net change | {net_change:+,} |
-| Rule-count drop | {drop_percent:.2f}% |
-| Maximum allowed drop | {max_drop_percent:g}% |
-| Safety status | {safety_status} |
-| Historical records | {len(history):,} |
+<table>
+<thead>
+<tr><th>Compilation changes</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Previous blocking rules</td><td align="right">{old_count:,}</td></tr>
+<tr><td>Current blocking rules</td><td align="right">{new_count:,}</td></tr>
+<tr><td>Added rules</td><td align="right">+{added_rules:,}</td></tr>
+<tr><td>Removed rules</td><td align="right">-{removed_rules:,}</td></tr>
+<tr><td>Net change</td><td align="right">{net_change:+,}</td></tr>
+<tr><td>Rule-count drop</td><td align="right">{drop_percent:.2f}%</td></tr>
+<tr><td>Maximum allowed drop</td><td align="right">{max_drop_percent:g}%</td></tr>
+<tr><td>Safety status</td><td align="right">{safety_status}</td></tr>
+<tr><td>Historical records</td><td align="right">{len(history):,}</td></tr>
+</tbody>
+</table>
 {end}"""
 
+# Load README
 readme = readme_path.read_text(encoding="utf-8")
 
+# Update compilation changes section
 if start in readme and end in readme:
     readme = re.sub(
         re.escape(start) + r".*?" + re.escape(end),
@@ -229,6 +236,7 @@ else:
         + "[View historical statistics](history.json)\n"
     )
 
+# Save README
 readme_path.write_text(
     readme,
     encoding="utf-8"
