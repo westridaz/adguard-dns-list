@@ -3,15 +3,25 @@
 [![Compile DNS Blocklist](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 [![Check Sources](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml)
 [![Automated Checks](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml/badge.svg?branch=main)](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml)
-![License](https://img.shields.io/github/license/westridaz/adguard-dns-list)
-![Updates](https://img.shields.io/badge/updates-daily-blue)
-![AdGuard Home](https://img.shields.io/badge/AdGuard%20Home-compatible-68bc71)
 
 ![Blocked Domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocked_domains&label=blocked%20domains&color=blue)
+![Allowlist Rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules&label=allowlist&color=brightgreen)
+![Total Rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.total_rules&label=total%20rules&color=blue)
 ![Duplicates](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.duplicate_rules&label=duplicates&color=brightgreen)
 ![Sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.sources&label=sources&color=blue)
 ![File Size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.file_size_human&label=file%20size&color=blue)
+
+![Compiler](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.compiler&label=compiler&color=8957e5)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-025e8c?logo=dependabot)](https://github.com/westridaz/adguard-dns-list/blob/main/.github/dependabot.yml)
+[![Security Audit](https://img.shields.io/badge/security%20audit-enabled-brightgreen)](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 ![Safety](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.safety_status&label=last%20published%20safety&color=blue)
+![Updates](https://img.shields.io/badge/updates-daily-blue)
+
+![License](https://img.shields.io/github/license/westridaz/adguard-dns-list)
+![AdGuard Home](https://img.shields.io/badge/AdGuard%20Home-compatible-68bc71)
+[![Stars](https://img.shields.io/github/stars/westridaz/adguard-dns-list)](https://github.com/westridaz/adguard-dns-list/stargazers)
+[![Forks](https://img.shields.io/github/forks/westridaz/adguard-dns-list)](https://github.com/westridaz/adguard-dns-list/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/westridaz/adguard-dns-list/main)](https://github.com/westridaz/adguard-dns-list/commits/main/)
 
 A curated DNS blocklist project for privacy, security
 and advertisement blocking.
@@ -50,7 +60,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Source lists</td><td align="right">4</td></tr>
 <tr><td>File size</td><td align="right">97.05 KiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 21:01:11 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:47:13 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -75,7 +85,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">12</td></tr>
+<tr><td>Historical records</td><td align="right">9</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
