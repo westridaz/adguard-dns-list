@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 | Source lists | 1 |
 | File size | 580 B |
 | Compiler | v3.0.0 |
-| Last updated | 2026-11-30 20:07:34 UTC |
+| Last updated | 2026-11-30 20:08:44 UTC |
 | Update frequency | Daily |
 <!-- STATS_END -->
 
