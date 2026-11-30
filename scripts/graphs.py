@@ -82,7 +82,7 @@ def render(rows, changes=False):
     ticks = sorted({round(i * (n-1) / 4) for i in range(5)})
     for i in ticks:
         svg.append(text(x(i), BASE+20, rows[i][0][:10], 11, 'middle'))
-        svg.append(text(x(i), BASE+35, f'#{i+1}', 10, 'middle'))
+        svg.append(text(x(i), BASE+35, rows[i][0][11:16] + ' UTC' if len(rows[i][0]) >= 16 else 'Time unavailable', 10, 'middle'))
     svg.append('</svg>')
     return '\n'.join(svg) + '\n'
 
