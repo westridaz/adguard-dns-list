@@ -52,16 +52,16 @@ Add the following URL to AdGuard Home:
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">6,015</td></tr>
-<tr><td>Total blocking rules</td><td align="right">6,020</td></tr>
+<tr><td>Unique blocked domains</td><td align="right">4,276</td></tr>
+<tr><td>Total blocking rules</td><td align="right">4,276</td></tr>
 <tr><td>Allowlist rules</td><td align="right">2</td></tr>
-<tr><td>Total rules</td><td align="right">6,022</td></tr>
-<tr><td>Unique rules</td><td align="right">6,022</td></tr>
+<tr><td>Total rules</td><td align="right">4,278</td></tr>
+<tr><td>Unique rules</td><td align="right">4,278</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Source lists</td><td align="right">5</td></tr>
-<tr><td>File size</td><td align="right">132.69 KiB</td></tr>
+<tr><td>Source lists</td><td align="right">4</td></tr>
+<tr><td>File size</td><td align="right">97.05 KiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 21:21:53 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:47:13 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -78,15 +78,15 @@ Add the following URL to AdGuard Home:
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">6,020</td></tr>
-<tr><td>Current blocking rules</td><td align="right">6,020</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Current blocking rules</td><td align="right">4,276</td></tr>
 <tr><td>Added rules</td><td align="right">+0</td></tr>
 <tr><td>Removed rules</td><td align="right">-0</td></tr>
 <tr><td>Net change</td><td align="right">+0</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">18</td></tr>
+<tr><td>Historical records</td><td align="right">9</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -104,6 +104,17 @@ The domain count represents unique explicit standard
 domain blocking rules. It does not include every possible
 subdomain covered by those rules.
 
+## Blocklist Growth & History
+
+![Unique blocked domains over time](assets/blocklist-growth.svg)
+
+![Added and removed rules per compilation](assets/compilation-changes.svg)
+
+Graphs are regenerated after each successful compilation using up to
+365 records from [history.json](history.json). The horizontal axis
+represents successful compilations, not evenly spaced calendar days.
+Added and removed rules include exceptions as well as blocking rules.
+
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
@@ -113,7 +124,6 @@ subdomain covered by those rules.
 | Westridaz Custom Blocklist | adblock | [View source](sources/custom-blocklist.txt) |
 | Westridaz Custom Allowlist | adblock | [View source](sources/custom-allowlist.txt) |
 | AdAway Hosts | hosts | [View source](https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt) |
-| ABP Anti-Circumvention Filters | adblock | [View source](https://easylist-downloads.adblockplus.org/abp-filters-anti-cv.txt) |
 <!-- SOURCES_END -->
 
 All blocklist sources and compiler transformations are
@@ -145,6 +155,7 @@ configured in [configuration.json](configuration.json).
 - Rule-count drop protection
 - Manual safety override
 - Historical compilation statistics
+- Automatically generated blocklist growth and rule-change graphs
 - Machine-readable JSON statistics
 - Preservation of the previous blocklist if validation fails
 
@@ -354,10 +365,14 @@ Raw history URL:
     │       ├── check-sources.yml
     │       ├── automated-checks.yml
     │       └── potential-duplicates.yml
+    ├── assets/
+    │   ├── blocklist-growth.svg
+    │   └── compilation-changes.svg
     ├── scripts/
     │   ├── statistics.py
     │   ├── check_sources.py
-    │   └── safety.py
+    │   ├── safety.py
+    │   └── graphs.py
     ├── sources/
     │   ├── hosts.txt
     │   ├── custom-blocklist.txt
