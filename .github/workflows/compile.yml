@@ -12,6 +12,7 @@ on:
       - 'configuration.json'
       - 'sources/**'
       - 'scripts/**'
+      - 'README.md'
       - '.github/workflows/compile.yml'
 
 permissions:
