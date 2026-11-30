@@ -20,6 +20,7 @@ on:
       - 'sources/**'
       - 'scripts/**'
       - 'README.md'
+      - '.gitignore'
       - '.github/workflows/compile.yml'
 
 permissions:
@@ -37,6 +38,7 @@ env:
 
 jobs:
   compile:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -53,6 +55,7 @@ jobs:
           test -f scripts/check_sources.py
           test -f scripts/safety.py
           test -f scripts/graphs.py
+          test -f scripts/download_private_sources.py
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
@@ -63,6 +66,12 @@ jobs:
         run: |
           python3 -m json.tool "$CONFIG_FILE" > /dev/null
           python3 -m json.tool package.json > /dev/null
+
+      - name: Download authenticated sources
+        env:
+          THREATFOX: ${{ secrets.THREATFOX }}
+          URLHAUS_ABUSE: ${{ secrets.URLHAUS_ABUSE }}
+        run: python3 scripts/download_private_sources.py
 
       - name: Check blocklist sources
         run: python3 scripts/check_sources.py
