@@ -11,7 +11,7 @@
 ! Duplicate rules: 0
 ! Sources: 5
 ! License: GPL-3.0
-! Last modified: 2026-11-30T21:21:15.466Z
+! Last modified: 2026-11-30T21:21:53.755Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
