@@ -61,7 +61,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Source lists</td><td align="right">80</td></tr>
 <tr><td>File size</td><td align="right">31.22 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 22:17:59 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 22:26:13 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -78,15 +78,15 @@ Add the following URL to AdGuard Home:
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">1,488,279</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">1,488,347</td></tr>
 <tr><td>Current blocking rules</td><td align="right">1,488,347</td></tr>
-<tr><td>Added rules</td><td align="right">+69</td></tr>
-<tr><td>Removed rules</td><td align="right">-1</td></tr>
-<tr><td>Net change</td><td align="right">+68</td></tr>
+<tr><td>Added rules</td><td align="right">+0</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+0</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">22</td></tr>
+<tr><td>Historical records</td><td align="right">23</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -118,7 +118,7 @@ Added and removed rules include exceptions as well as blocking rules.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 80** · **Private: 2** · **Other: 78**
+**Total sources: 80** · **Private: 2** · **Public: 3** · **External: 75**
 
 ### 🔒 Private Sources
 
@@ -127,16 +127,19 @@ Added and removed rules include exceptions as well as blocking rules.
 | **🔒 Private — ThreatFox Malware Domains** | hosts | [Official website](https://threatfox.abuse.ch/) |
 | **🔒 Private — URLhaus Malware Domains** | hosts | [Official website](https://urlhaus.abuse.ch/) |
 
-*Authenticated sources use credentials stored in GitHub Actions Secrets.*
-
-<details>
-<summary><strong>View all 78 other blocklist sources</strong></summary>
+### 🌐 Public Sources
 
 | Source | Type | Location |
 |---|---|---|
 | Westridaz Test Hosts | hosts | [View source](sources/hosts.txt) |
 | Westridaz Custom Blocklist | adblock | [View source](sources/custom-blocklist.txt) |
 | Westridaz Custom Allowlist | adblock | [View source](sources/custom-allowlist.txt) |
+
+<details>
+<summary><strong>View all 75 external blocklist sources</strong></summary>
+
+| Source | Type | Location |
+|---|---|---|
 | AdAway Hosts | hosts | [View source](https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt) |
 | ABP Anti-Circumvention Filters | adblock | [View source](https://easylist-downloads.adblockplus.org/abp-filters-anti-cv.txt) |
 | Ad filter list by Disconnect | adblock | [View source](https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt) |
