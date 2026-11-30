@@ -1,0 +1,22 @@
+!
+! Title: Westridaz AdGuard DNS List
+! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
+! Homepage: https://github.com/westridaz/adguard-dns-list
+! Expires: 1 day
+! Total blocked domains: 5
+! Total blocking rules: 5
+! Total allowlist rules: 0
+! Total rules: 5
+! Unique rules: 5
+! Duplicate rules: 0
+! Sources: 1
+! License: GPL-3.0
+! Last modified: 2026-11-30T20:02:15.499Z
+!
+! Compiled by @adguard/hostlist-compiler v3.0.0
+!
+||ads.example.com^
+||tracking.example.com^
+||telemetry.example.com^
+||analytics.example.com^
+||banners.example.com^
