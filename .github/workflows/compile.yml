@@ -73,34 +73,20 @@ jobs:
 
       - name: Install dependencies
         run: |
-          echo "Node.js version:"
-          node --version
+          npm ci
 
-          echo "npm version:"
-          npm --version
-
-          echo "Package configuration:"
-          cat package.json
-
-          echo "Configured dependency overrides:"
-          npm pkg get overrides
-
-          echo "Cleaning old dependencies and lockfile..."
-          rm -rf node_modules package-lock.json
-
-          echo "Installing dependencies..."
-          npm install
-
-          echo "Checking patched dependencies..."
+      - name: Verify dependencies
+        run: |
           npm ls ajv jsonpointer lodash --all
-
-          echo "Verifying Hostlist Compiler..."
           test -x node_modules/.bin/hostlist-compiler
 
-          echo "Checking security vulnerabilities..."
+      - name: Security audit
+        run: |
           npm audit --audit-level=moderate
 
-
+      - name: Compile blocklist
+        run: |
+          npm run compile
 
       - name: Compile blocklist
         run: |
