@@ -8,6 +8,16 @@
             "name": "Westridaz Test Hosts",
             "source": "sources/hosts.txt",
             "type": "hosts"
+        },
+        {
+            "name": "Westridaz Custom Blocklist",
+            "source": "sources/custom-blocklist.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz Custom Allowlist",
+            "source": "sources/custom-allowlist.txt",
+            "type": "adblock"
         }
     ],
     "transformations": [
