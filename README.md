@@ -48,13 +48,27 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 ## Statistics
 
 <!-- STATS_START -->
-Statistics will appear after the first successful compilation.
+| Statistic | Value |
+|---|---:|
+| Unique blocked domains | 5 |
+| Total blocking rules | 5 |
+| Allowlist rules | 0 |
+| Total rules | 5 |
+| Unique rules | 5 |
+| Duplicate rules | 0 |
+| Source lists | 1 |
+| File size | 580 B |
+| Compiler | v3.0.0 |
+| Last updated | 2026-11-30 20:07:34 UTC |
+| Update frequency | Daily |
 <!-- STATS_END -->
 
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-Sources will appear after the first successful compilation.
+| Source | Type | Location |
+|---|---|---|
+| Westridaz Test Hosts | hosts | [View source](sources/hosts.txt) |
 <!-- SOURCES_END -->
 
 All sources are configured in
