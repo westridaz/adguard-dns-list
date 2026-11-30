@@ -21,8 +21,8 @@
 ![AdGuard Home](https://img.shields.io/badge/AdGuard%20Home-compatible-68bc71)
 [![Last Commit](https://img.shields.io/github/last-commit/westridaz/adguard-dns-list/main)](https://github.com/westridaz/adguard-dns-list/commits/main/)
 
-[![Stars](https://img.shields.io/github/stars/westridaz/adguard-dns-list)](https://github.com/westridaz/adguard-dns-list/stargazers)
-[![Forks](https://img.shields.io/github/forks/westridaz/adguard-dns-list)](https://github.com/westridaz/adguard-dns-list/forks)
+[![Stars](https://img.shields.io/github/stars/westridaz/adguard-dns-list?style=flat&color=blue)](https://github.com/westridaz/adguard-dns-list/stargazers)
+[![Forks](https://img.shields.io/github/forks/westridaz/adguard-dns-list?style=flat&color=blue)](https://github.com/westridaz/adguard-dns-list/forks)
 
 A curated DNS blocklist project for privacy, security
 and advertisement blocking.
