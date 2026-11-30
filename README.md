@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 | Source lists | 4 |
 | File size | 97.05 KiB |
 | Compiler | v3.0.0 |
-| Last updated | 2026-11-30 20:21:33 UTC |
+| Last updated | 2026-11-30 20:21:55 UTC |
 | Update frequency | Daily |
 <!-- STATS_END -->
 
@@ -176,3 +176,22 @@ See [LICENSE](LICENSE) for details.
 
 External blocklist sources remain subject to their
 respective licenses and attribution requirements.
+
+
+## Compilation Changes
+
+<!-- CHANGES_START -->
+| Compilation changes | Value |
+|---|---:|
+| Previous blocking rules | 4,276 |
+| Current blocking rules | 4,276 |
+| Added rules | +0 |
+| Removed rules | -0 |
+| Net change | +0 |
+| Rule-count drop | 0.00% |
+| Maximum allowed drop | 20% |
+| Safety status | Passed |
+| Historical records | 1 |
+<!-- CHANGES_END -->
+
+[View historical statistics](history.json)
