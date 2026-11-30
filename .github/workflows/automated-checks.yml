@@ -1,0 +1,43 @@
+
+name: Automated Checks
+
+on:
+  workflow_dispatch:
+
+  push:
+    branches:
+      - '**'
+    paths-ignore:
+      - 'blocklist.txt'
+      - 'statistics.json'
+      - 'history.json'
+
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: automated-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pre-commit:
+    name: Pre-commit Checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Run pre-commit checks
+        uses: pre-commit/action@v3.0.1
+        with:
+          extra_args: --all-files
