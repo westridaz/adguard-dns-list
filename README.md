@@ -52,16 +52,16 @@ Add the following URL to AdGuard Home:
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">1,486,779</td></tr>
-<tr><td>Total blocking rules</td><td align="right">1,488,347</td></tr>
+<tr><td>Unique blocked domains</td><td align="right">1,486,799</td></tr>
+<tr><td>Total blocking rules</td><td align="right">1,488,367</td></tr>
 <tr><td>Allowlist rules</td><td align="right">364</td></tr>
-<tr><td>Total rules</td><td align="right">1,488,711</td></tr>
-<tr><td>Unique rules</td><td align="right">1,488,711</td></tr>
+<tr><td>Total rules</td><td align="right">1,488,731</td></tr>
+<tr><td>Unique rules</td><td align="right">1,488,731</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
 <tr><td>Source lists</td><td align="right">80</td></tr>
 <tr><td>File size</td><td align="right">31.22 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 22:26:13 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 22:39:37 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -79,14 +79,14 @@ Add the following URL to AdGuard Home:
 </thead>
 <tbody>
 <tr><td>Previous blocking rules</td><td align="right">1,488,347</td></tr>
-<tr><td>Current blocking rules</td><td align="right">1,488,347</td></tr>
-<tr><td>Added rules</td><td align="right">+0</td></tr>
+<tr><td>Current blocking rules</td><td align="right">1,488,367</td></tr>
+<tr><td>Added rules</td><td align="right">+20</td></tr>
 <tr><td>Removed rules</td><td align="right">-0</td></tr>
-<tr><td>Net change</td><td align="right">+0</td></tr>
+<tr><td>Net change</td><td align="right">+20</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">23</td></tr>
+<tr><td>Historical records</td><td align="right">24</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->

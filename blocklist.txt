@@ -3,15 +3,15 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 1,486,779
-! Total blocking rules: 1,488,347
+! Total blocked domains: 1,486,799
+! Total blocking rules: 1,488,367
 ! Total allowlist rules: 364
-! Total rules: 1,488,711
-! Unique rules: 1,488,711
+! Total rules: 1,488,731
+! Unique rules: 1,488,731
 ! Duplicate rules: 0
 ! Sources: 80
 ! License: GPL-3.0
-! Last modified: 2026-11-30T22:26:11.303Z
+! Last modified: 2026-11-30T22:39:35.811Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1476430,6 +1476430,7 @@ butikksoslo.com^
 ||abmrct.rhettskateboarding.com^
 ||abnnews.co.uk^
 ||abosdro-minimum.info^
+||aboutstones.co.uk^
 ||abrdokersignc.cfd^
 ||abresanishahri.store^
 ||abrikos.xyz^
@@ -1476685,6 +1476686,7 @@ butikksoslo.com^
 ||alleswatbloeit.nl^
 ||allevi8.life^
 ||allfood.2k3phuchau.christmas^
+||allfrisch.de^
 ||allianceprojctsap.space^
 ||allin-dia.com^
 ||allocation-flarefoundation.xyz^
@@ -1476711,6 +1476713,7 @@ butikksoslo.com^
 ||altinlift-uae.com^
 ||altonconvent.org.uk^
 ||altrevon.com^
+||altrewa-buergerstiftung.de^
 ||alvin.bet^
 ||ama1gamb1ast.digital^
 ||amadadopai.com.br^
@@ -1478393,6 +1478396,7 @@ butikksoslo.com^
 ||coretoken8476.top^
 ||coreviewer.vercel.app^
 ||corporate-housing.ch^
+||corrdesa.co.uk^
 ||correspondabb.com^
 ||corsagescion.cc^
 ||cosdent.ro^
@@ -1478465,6 +1478469,7 @@ butikksoslo.com^
 ||cryztbbzl.site-shartbandi-farsi.com^
 ||cs.rainbowrain.top^
 ||csaagqcouseqiika.xyz^
+||csaapr.com^
 ||csawaogwyakyqyuo.xyz^
 ||csayeccyigcqgcay.xyz^
 ||cscsuwiagiusosoi.xyz^
@@ -1478720,6 +1478725,7 @@ butikksoslo.com^
 ||ddsdfdsfsd-56363.portmap.host^
 ||ddsmolcn.irantop.bet^
 ||de95o09a.en-bizopp.com^
+||deadbeatcustomerfiles.com^
 ||deals-softball.at.ply.gg^
 ||debug8-ip-473-server13-framework.in.net^
 ||debuginfo.org^
@@ -1478745,6 +1478751,7 @@ butikksoslo.com^
 ||defy.3ce7ab2da45404231f376cac66904a01.workers.dev^
 ||degassing-mould.digital^
 ||dehgsk.zip^
+||delawarebookrecovery.com^
 ||deleeue.lol^
 ||delhidanceacademy.in^
 ||dellaeventos.com^
@@ -1479317,6 +1479324,7 @@ butikksoslo.com^
 ||eleganthomepro.com^
 ||elegantshoppingbd.com^
 ||elektrische-stopfmaschine.shop^
+||elevatedengreserve.com^
 ||eligibility-firelight.com^
 ||elijahwgummer.baby^
 ||elite-agri.com^
@@ -1481425,6 +1481433,7 @@ butikksoslo.com^
 ||isillegalregion.com^
 ||isnhituoyioe.com^
 ||isomnia.pl^
+||ispnet.de^
 ||isqumsceusukeqoy.xyz^
 ||istonebath.com.ua^
 ||isvalid-regions.vercel.app^
@@ -1481842,6 +1481851,7 @@ butikksoslo.com^
 ||karlstorz.lat^
 ||karo7drix.digital^
 ||karrotrec-eli.com^
+||kasebyar.ai^
 ||kashjsjdja829jas.com^
 ||kasmokitomaccito.com^
 ||kasurnet.com^
@@ -1482257,6 +1482267,7 @@ butikksoslo.com^
 ||latat-long.digital^
 ||latticepatronage.digital^
 ||launchato.closer1ook.garden^
+||lauramarrone.ar^
 ||laurelcloister.top^
 ||lavendertome.co^
 ||lawofficeofaaron.com^
@@ -1482289,6 +1482300,7 @@ butikksoslo.com^
 ||leaf.lonnyross.com^
 ||leaflyric4.com^
 ||leafot.xyz^
+||leandrolelisadv.com.br^
 ||leaoartefatosdeconcreto.com.br^
 ||leappoploaderinstantly.monster^
 ||lebaneseamericansociety.org^
@@ -1482713,6 +1482725,7 @@ butikksoslo.com^
 ||mangy10.ddns.net^
 ||manita.lol^
 ||manmsedatasgsesdehsg.com^
+||manoiq.lt^
 ||manomano.space^
 ||manon-msbeauty.fr^
 ||manzeal.com^
@@ -1483136,6 +1483149,7 @@ butikksoslo.com^
 ||mrsls88.com^
 ||mruh.store^
 ||mrv001.ddns.net^
+||mrwoody.co.uk^
 ||ms-telemetry.us^
 ||ms9amh2h.1xcart.vip^
 ||ms9datqz.953.games^
@@ -1484161,6 +1484175,7 @@ butikksoslo.com^
 ||pf6n62u7.luxerabet5.com^
 ||pfalzhotel.live^
 ||pfdcocp140825d4.cfd^
+||pflegeeuro.de^
 ||pfnwcz.en-us-energyrevolution.com^
 ||pfsurfaces.com^
 ||pfyfyt.bankefiile.com^
@@ -1484874,6 +1484889,7 @@ butikksoslo.com^
 ||raster-80.com^
 ||raster-87.com^
 ||rat.m-u88.com^
+||ratemenow.de^
 ||rattc2jn.asibshenasiyahya.shop^
 ||ratujudibola.com^
 ||ravrupsop.numberonechinesekitchen.com^
@@ -1484883,6 +1484899,7 @@ butikksoslo.com^
 ||rb33u1g7.jetbaz.ir^
 ||rb907ecj.modiriyatnikbakht.xyz^
 ||rbbhubp.kbshavanese.com^
+||rbmena.com^
 ||rbqsvbo.fidoubet.com^
 ||rbrkej.liberty--token.com^
 ||rbsland.com^
@@ -1485332,6 +1485349,7 @@ butikksoslo.com^
 ||saraviadorablogport.com^
 ||sarlxcj.xfgautoparts.com^
 ||sarthigroup.co.in^
+||saskiabuhr.com^
 ||sassafrastell.org^
 ||sasthapurihotels.com^
 ||satguruphulkari.com^
@@ -1485986,6 +1486004,7 @@ butikksoslo.com^
 ||street.cozykoala.st^
 ||strgsd.xyz^
 ||stringcard.space^
+||strmman.club^
 ||stroinnetsata.biz^
 ||stronybiznes.com^
 ||structurecluster.space^
@@ -1486220,6 +1486239,7 @@ butikksoslo.com^
 ||tasksettingsnew.vercel.app^
 ||tasmehfederal.com^
 ||tastebudspopcorncanton.com^
+||tastehaloua.com^
 ||tastemakerskitchen.com^
 ||tasty-apple1.sylov2en.in.net^
 ||tatovlog.top^
