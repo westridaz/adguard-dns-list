@@ -1,4 +1,3 @@
-
 import json
 import os
 import re
@@ -8,137 +7,86 @@ from collections import Counter
 from pathlib import Path
 from datetime import datetime, timezone
 from html import escape
+from urllib.parse import quote
 
 # Repository paths
 root = Path(__file__).resolve().parent.parent
-
 config_path = root / "configuration.json"
 blocklist_path = root / "blocklist.txt"
 stats_path = root / "statistics.json"
 readme_path = root / "README.md"
 
 # Load configuration and compiled blocklist
-config = json.loads(
-    config_path.read_text(encoding="utf-8")
-)
-
-lines = blocklist_path.read_text(
-    encoding="utf-8"
-).splitlines()
+config = json.loads(config_path.read_text(encoding="utf-8"))
+lines = blocklist_path.read_text(encoding="utf-8").splitlines()
 
 # Extract rules
 rules = [
     line.strip()
     for line in lines
-    if line.strip()
-    and not line.lstrip().startswith(("!", "#"))
+    if line.strip() and not line.lstrip().startswith(("!", "#"))
 ]
-
 if not rules:
     sys.exit("::error::Compiled blocklist is empty.")
 
 # Check for exact duplicate rules
 counts = Counter(rules)
-
 unique_rules = len(counts)
 duplicate_rules = len(rules) - unique_rules
-
 print(f"Total rules: {len(rules):,}")
 print(f"Unique rules: {unique_rules:,}")
 print(f"Duplicate rules: {duplicate_rules:,}")
-
 if duplicate_rules:
     print("::error::Duplicate rules detected.")
-
     for rule, count in counts.most_common(50):
         if count > 1:
             print(f"{count}x {rule}")
-
     sys.exit(1)
 
 # Count unique standard blocked domains
-domain_pattern = re.compile(
-    r"^\|\|([a-zA-Z0-9._-]+)\^$"
-)
-
+domain_pattern = re.compile(r"^\|\|([a-zA-Z0-9._-]+)\^$")
 domains = set()
-
 for rule in rules:
     match = domain_pattern.fullmatch(rule)
-
     if match:
         domains.add(match.group(1).lower())
 
 # Count blocking and allowlist rules
-allowlist_rules = sum(
-    rule.startswith("@@") for rule in rules
-)
-
+allowlist_rules = sum(rule.startswith("@@") for rule in rules)
 blocking_rules = len(rules) - allowlist_rules
-
 if not blocking_rules:
     sys.exit("::error::No blocking rules found.")
-
 source_count = len(config["sources"])
 
 # Repository information
-repository = os.environ.get(
-    "GITHUB_REPOSITORY",
-    "westridaz/adguard-dns-list"
-)
-
-server = os.environ.get(
-    "GITHUB_SERVER_URL",
-    "https://github.com"
-)
-
+repository = os.environ.get("GITHUB_REPOSITORY", "westridaz/adguard-dns-list")
+server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
 homepage = f"{server}/{repository}"
-
-updated = datetime.now(timezone.utc).strftime(
-    "%Y-%m-%d %H:%M:%S UTC"
-)
+updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
 # Detect compiler version
 compiler = "Unknown"
-
 for line in lines:
-    match = re.search(
-        r"Compiled by @adguard/hostlist-compiler (.+)",
-        line
-    )
-
+    match = re.search(r"Compiled by @adguard/hostlist-compiler (.+)", line)
     if match:
         compiler = match.group(1)
         break
 
 # Identify existing header
 header_end = next(
-    (
-        i for i, line in enumerate(lines)
-        if line.strip()
-        and not line.lstrip().startswith(("!", "#"))
-    ),
+    (i for i, line in enumerate(lines)
+     if line.strip() and not line.lstrip().startswith(("!", "#"))),
     len(lines)
 )
 
 # Remove previously generated metadata
 metadata_prefixes = (
-    "! Homepage:",
-    "! Expires:",
-    "! Total blocked domains:",
-    "! Total blocking rules:",
-    "! Total allowlist rules:",
-    "! Total rules:",
-    "! Unique rules:",
-    "! Duplicate rules:",
-    "! Sources:"
+    "! Homepage:", "! Expires:", "! Total blocked domains:",
+    "! Total blocking rules:", "! Total allowlist rules:",
+    "! Total rules:", "! Unique rules:", "! Duplicate rules:", "! Sources:"
 )
-
-header = [
-    line for line in lines[:header_end]
-    if not line.startswith(metadata_prefixes)
-]
-
+header = [line for line in lines[:header_end]
+          if not line.startswith(metadata_prefixes)]
 body = lines[header_end:]
 
 # Generate custom metadata
@@ -153,27 +101,16 @@ metadata = [
     f"! Duplicate rules: {duplicate_rules:,}",
     f"! Sources: {source_count}"
 ]
-
 insert_at = next(
-    (
-        i + 1 for i, line in enumerate(header)
-        if line.startswith("! Description:")
-    ),
-    0
+    (i + 1 for i, line in enumerate(header)
+     if line.startswith("! Description:")), 0
 )
-
 header[insert_at:insert_at] = metadata
-
-# Save blocklist
-blocklist_path.write_text(
-    "\n".join(header + body) + "\n",
-    encoding="utf-8"
-)
+blocklist_path.write_text("\n".join(header + body) + "\n", encoding="utf-8")
 
 # Calculate file size
 size_bytes = blocklist_path.stat().st_size
 size_mib = size_bytes / (1024 * 1024)
-
 if size_bytes < 1024:
     readable_size = f"{size_bytes:,} B"
 elif size_bytes < 1024 * 1024:
@@ -198,17 +135,11 @@ statistics = {
     "compiler": compiler,
     "last_updated": updated
 }
-
-# Save machine-readable statistics
-stats_path.write_text(
-    json.dumps(statistics, indent=4) + "\n",
-    encoding="utf-8"
-)
+stats_path.write_text(json.dumps(statistics, indent=4) + "\n", encoding="utf-8")
 
 # Generate HTML README statistics table
 start = "<!-- STATS_START -->"
 end = "<!-- STATS_END -->"
-
 section = f"""\
 {start}
 <table>
@@ -232,74 +163,86 @@ section = f"""\
 {end}"""
 
 # Load README
-readme = (
-    readme_path.read_text(encoding="utf-8")
-    if readme_path.exists()
-    else f"# {config['name']}\n"
-)
+readme = (readme_path.read_text(encoding="utf-8")
+          if readme_path.exists() else f"# {config['name']}\n")
 
 # Update statistics section
 if start in readme and end in readme:
-    readme = re.sub(
-        re.escape(start) + r".*?" + re.escape(end),
-        lambda _: section,
-        readme,
-        count=1,
-        flags=re.DOTALL
-    )
+    readme = re.sub(re.escape(start) + r".*?" + re.escape(end),
+                    lambda _: section, readme, count=1, flags=re.DOTALL)
 else:
-    readme += (
-        "\n\n## Statistics\n\n"
-        + section
-        + "\n"
-    )
+    readme += "\n\n## Statistics\n\n" + section + "\n"
 
-# Generate automatic source table
+# Generate automatic source tables
 sources_start = "<!-- SOURCES_START -->"
 sources_end = "<!-- SOURCES_END -->"
+private_websites = {
+    "sources/private/threatfox.txt": "https://threatfox.abuse.ch/",
+    "sources/private/urlhaus.txt": "https://urlhaus.abuse.ch/"
+}
+private_sources = []
+other_sources = []
+for source in config["sources"]:
+    location = source["source"]
+    if location.startswith("sources/private/"):
+        private_sources.append(source)
+    else:
+        other_sources.append(source)
 
+
+def table_text(value):
+    return escape(str(value)).replace("|", "&#124;").replace("\n", " ")
+
+
+def source_row(source, private=False):
+    name = table_text(source.get("name", "Unknown"))
+    source_type = table_text(source.get("type", "adblock"))
+    location = source["source"]
+    if private:
+        website = private_websites.get(location)
+        link = f"[Official website]({website})" if website else "Authenticated source"
+        name = f"**🔒 Private — {name}**"
+    else:
+        link = f"[View source]({quote(location, safe=':/?&=%@+#~!$*,;[]')})"
+    return f"| {name} | {source_type} | {link} |"
+
+
+table_header = ["| Source | Type | Location |", "|---|---|---|"]
 source_rows = [
     sources_start,
-    "| Source | Type | Location |",
-    "|---|---|---|"
+    f"**Total sources: {source_count:,}** · "
+    f"**Private: {len(private_sources):,}** · "
+    f"**Other: {len(other_sources):,}**",
+    ""
 ]
-
-for source in config["sources"]:
-    name = source.get("name", "Unknown")
-    location = source["source"]
-    source_type = source.get("type", "adblock")
-
-    source_rows.append(
-        f"| {name} | {source_type} | "
-        f"[View source]({location}) |"
-    )
-
+if private_sources:
+    source_rows.extend(["### 🔒 Private Sources", ""] + table_header)
+    source_rows.extend(source_row(source, private=True) for source in private_sources)
+    source_rows.extend([
+        "", "*Authenticated sources use credentials stored in GitHub Actions Secrets.*", ""
+    ])
+if other_sources:
+    source_rows.extend([
+        "<details>",
+        f"<summary><strong>View all {len(other_sources):,} other blocklist sources</strong></summary>",
+        ""
+    ] + table_header)
+    source_rows.extend(source_row(source) for source in other_sources)
+    source_rows.extend(["", "</details>", ""])
 source_rows.append(sources_end)
 source_section = "\n".join(source_rows)
 
 # Update source table
 if sources_start in readme and sources_end in readme:
     readme = re.sub(
-        re.escape(sources_start)
-        + r".*?"
-        + re.escape(sources_end),
-        lambda _: source_section,
-        readme,
-        count=1,
-        flags=re.DOTALL
+        re.escape(sources_start) + r".*?" + re.escape(sources_end),
+        lambda _: source_section, readme, count=1, flags=re.DOTALL
     )
 else:
-    readme += (
-        "\n\n## Sources\n\n"
-        + source_section
-        + "\n"
-    )
+    readme += "\n\n## Sources\n\n" + source_section + "\n"
 
 # Save README
-readme_path.write_text(
-    readme,
-    encoding="utf-8"
-)
+readme_path.write_text(readme, encoding="utf-8")
 
 # Print statistics to GitHub Actions
 print(json.dumps(statistics, indent=4))
