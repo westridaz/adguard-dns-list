@@ -19,9 +19,10 @@
 
 ![License](https://img.shields.io/github/license/westridaz/adguard-dns-list)
 ![AdGuard Home](https://img.shields.io/badge/AdGuard%20Home-compatible-68bc71)
+[![Last Commit](https://img.shields.io/github/last-commit/westridaz/adguard-dns-list/main)](https://github.com/westridaz/adguard-dns-list/commits/main/)
+
 [![Stars](https://img.shields.io/github/stars/westridaz/adguard-dns-list)](https://github.com/westridaz/adguard-dns-list/stargazers)
 [![Forks](https://img.shields.io/github/forks/westridaz/adguard-dns-list)](https://github.com/westridaz/adguard-dns-list/forks)
-[![Last Commit](https://img.shields.io/github/last-commit/westridaz/adguard-dns-list/main)](https://github.com/westridaz/adguard-dns-list/commits/main/)
 
 A curated DNS blocklist project for privacy, security
 and advertisement blocking.
@@ -60,7 +61,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Source lists</td><td align="right">4</td></tr>
 <tr><td>File size</td><td align="right">97.05 KiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 21:05:09 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:47:13 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -85,7 +86,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">13</td></tr>
+<tr><td>Historical records</td><td align="right">9</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
