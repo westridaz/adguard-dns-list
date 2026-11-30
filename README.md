@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 <tr><td>Source lists</td><td align="right">4</td></tr>
 <tr><td>File size</td><td align="right">97.05 KiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 20:29:01 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:29:26 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -186,17 +186,22 @@ respective licenses and attribution requirements.
 ## Compilation Changes
 
 <!-- CHANGES_START -->
-| Compilation changes | Value |
-|---|---:|
-| Previous blocking rules | 4,276 |
-| Current blocking rules | 4,276 |
-| Added rules | +0 |
-| Removed rules | -0 |
-| Net change | +0 |
-| Rule-count drop | 0.00% |
-| Maximum allowed drop | 20% |
-| Safety status | Passed |
-| Historical records | 3 |
+<table>
+<thead>
+<tr><th>Compilation changes</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Previous blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Current blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Added rules</td><td align="right">+0</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+0</td></tr>
+<tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
+<tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
+<tr><td>Safety status</td><td align="right">Passed</td></tr>
+<tr><td>Historical records</td><td align="right">4</td></tr>
+</tbody>
+</table>
 <!-- CHANGES_END -->
 
 [View historical statistics](history.json)
