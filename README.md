@@ -48,19 +48,24 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 ## Statistics
 
 <!-- STATS_START -->
-| Statistic | Value |
-|---|---:|
-| Unique blocked domains | 4,276 |
-| Total blocking rules | 4,276 |
-| Allowlist rules | 2 |
-| Total rules | 4,278 |
-| Unique rules | 4,278 |
-| Duplicate rules | 0 |
-| Source lists | 4 |
-| File size | 97.05 KiB |
-| Compiler | v3.0.0 |
-| Last updated | 2026-11-30 20:23:27 UTC |
-| Update frequency | Daily |
+<table>
+<thead>
+<tr><th>Statistic</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Unique blocked domains</td><td align="right">4,276</td></tr>
+<tr><td>Total blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Allowlist rules</td><td align="right">2</td></tr>
+<tr><td>Total rules</td><td align="right">4,278</td></tr>
+<tr><td>Unique rules</td><td align="right">4,278</td></tr>
+<tr><td>Duplicate rules</td><td align="right">0</td></tr>
+<tr><td>Source lists</td><td align="right">4</td></tr>
+<tr><td>File size</td><td align="right">97.05 KiB</td></tr>
+<tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:29:01 UTC</td></tr>
+<tr><td>Update frequency</td><td align="right">Daily</td></tr>
+</tbody>
+</table>
 <!-- STATS_END -->
 
 ## Blocklist Sources
@@ -191,7 +196,7 @@ respective licenses and attribution requirements.
 | Rule-count drop | 0.00% |
 | Maximum allowed drop | 20% |
 | Safety status | Passed |
-| Historical records | 2 |
+| Historical records | 3 |
 <!-- CHANGES_END -->
 
 [View historical statistics](history.json)
