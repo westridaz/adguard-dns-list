@@ -1,0 +1,34 @@
+
+name: Check Blocklist Sources
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'configuration.json'
+      - 'sources/**'
+      - 'scripts/check_sources.py'
+      - '.github/workflows/check-sources.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check-sources:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Validate configuration
+        run: |
+          python3 -m json.tool configuration.json > /dev/null
+
+      - name: Check blocklist sources
+        run: |
+          python3 scripts/check_sources.py
