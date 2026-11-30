@@ -1,0 +1,107 @@
+'use strict';
+const repo = 'https://github.com/westridaz/adguard-dns-list';
+const raw = 'https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/';
+const byId = id => document.getElementById(id);
+const numberFormat = new Intl.NumberFormat('en-US');
+async function getJSON(path) {
+  const response = await fetch(raw + path, {cache: 'no-store', credentials: 'omit'});
+  if (!response.ok) throw new Error('Public data unavailable');
+  return response.json();
+}
+async function loadStats() {
+  try {
+    const stats = await getJSON('statistics.json');
+    document.querySelectorAll('[data-stat]').forEach(node => {
+      const value = stats[node.dataset.stat];
+      node.textContent = typeof value === 'number' ? numberFormat.format(value) : typeof value === 'string' ? value : '—';
+    });
+    byId('data-status').textContent = 'Latest published statistics · ' + (stats.last_updated || 'Timestamp unavailable');
+    const version = encodeURIComponent(stats.last_updated || Date.now());
+    byId('growth').src = raw + 'assets/blocklist-growth.svg?v=' + version;
+    byId('changes').src = raw + 'assets/compilation-changes.svg?v=' + version;
+  } catch {
+    byId('data-status').textContent = 'Live statistics unavailable. See the GitHub repository for published data.';
+    byId('growth').src = raw + 'assets/blocklist-growth.svg';
+    byId('changes').src = raw + 'assets/compilation-changes.svg';
+  }
+}
+const privateSites = new Map([
+  ['sources/private/threatfox.txt', 'https://threatfox.abuse.ch/'],
+  ['sources/private/urlhaus.txt', 'https://urlhaus.abuse.ch/']
+]);
+function renderSources(id, entries) {
+  const list = byId(id);
+  list.replaceChildren();
+  for (const entry of entries) {
+    const li = document.createElement('li');
+    const info = document.createElement('div');
+    info.textContent = entry.name;
+    const type = document.createElement('small');
+    type.textContent = entry.type;
+    info.append(type);
+    li.append(info);
+    if (entry.href) {
+      const link = document.createElement('a');
+      link.href = entry.href;
+      link.textContent = entry.label;
+      li.append(link);
+    }
+    list.append(li);
+  }
+  if (!entries.length) {
+    const item = document.createElement('li');
+    item.textContent = 'No matching sources.';
+    list.append(item);
+  }
+}
+async function loadSources() {
+  try {
+    const config = await getJSON('configuration.json');
+    if (!Array.isArray(config.sources)) throw new Error('Invalid public configuration');
+    const groups = {private: [], public: [], external: []};
+    for (const source of config.sources) {
+      const path = String(source.source || '').replace(/^\.\//, '');
+      const entry = {name: String(source.name || 'Unnamed source'), type: String(source.type || 'adblock')};
+      if (path.startsWith('sources/private/')) {
+        entry.href = privateSites.get(path);
+        entry.label = 'Official website ↗';
+        groups.private.push(entry);
+      } else if (path.startsWith('sources/') && !path.includes('..')) {
+        entry.href = repo + '/blob/main/' + path.split('/').map(encodeURIComponent).join('/');
+        entry.label = 'View source ↗';
+        groups.public.push(entry);
+      } else {
+        // Do not expose arbitrary download URLs on the website.
+        groups.external.push(entry);
+      }
+    }
+    byId('private-count').textContent = groups.private.length;
+    byId('public-count').textContent = groups.public.length;
+    byId('external-title').textContent = `View all ${groups.external.length} external blocklist sources`;
+    byId('source-status').textContent = `Configured sources: ${config.sources.length} · Private: ${groups.private.length} · Public: ${groups.public.length} · External: ${groups.external.length}`;
+    renderSources('private-sources', groups.private);
+    renderSources('public-sources', groups.public);
+    renderSources('external-sources', groups.external);
+    byId('source-search').addEventListener('input', event => {
+      const query = event.target.value.trim().toLowerCase();
+      renderSources('external-sources', groups.external.filter(entry => entry.name.toLowerCase().includes(query)));
+    });
+  } catch {
+    byId('source-status').textContent = 'Source information unavailable. See configuration.json on GitHub.';
+  }
+}
+byId('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(byId('subscription').textContent.trim());
+    byId('copy-status').textContent = 'Subscription URL copied.';
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(byId('subscription'));
+    selection.removeAllRanges();
+    selection.addRange(range);
+    byId('copy-status').textContent = 'URL selected. Press Ctrl+C or Cmd+C to copy.';
+  }
+});
+loadStats();
+loadSources();
