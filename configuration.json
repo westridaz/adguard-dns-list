@@ -23,6 +23,11 @@
             "name": "AdAway Hosts",
             "source": "https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt",
             "type": "hosts"
+        },
+        {
+            "name": "ABP Anti-Circumvention Filters",
+            "source": "https://easylist-downloads.adblockplus.org/abp-filters-anti-cv.txt",
+            "type": "adblock"
         }
     ],
     "transformations": [
