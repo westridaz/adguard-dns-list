@@ -1,8 +1,8 @@
-
 # Westridaz AdGuard DNS List
 
 [![Compile DNS Blocklist](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 [![Check Sources](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml)
+[![Automated Checks](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml/badge.svg?branch=main)](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml)
 ![License](https://img.shields.io/github/license/westridaz/adguard-dns-list)
 ![Updates](https://img.shields.io/badge/updates-daily-blue)
 ![AdGuard Home](https://img.shields.io/badge/AdGuard%20Home-compatible-68bc71)
@@ -115,6 +115,10 @@ configured in [configuration.json](configuration.json).
 - Personal custom blocklist
 - Personal custom allowlist
 - Automatic daily compilation
+- Automated pre-commit quality checks
+- Dependabot dependency update pull requests
+- Reproducible npm installations using `npm ci`
+- Automatic npm security audits
 - Manual compilation
 - Automatic source availability checks
 - DNS rule validation
@@ -178,6 +182,9 @@ using GitHub Actions.
 | Task | Schedule (UTC) |
 |---|---|
 | Source availability checks | Daily at 02:00 |
+| Dependency update checks | Monthly via Dependabot |
+| Automated quality checks | On eligible pushes and pull requests to `main` |
+| npm security audit | Before compilation |
 | Blocklist compilation | Daily at 03:15 |
 | DNS rule validation | During compilation |
 | Duplicate removal | During compilation |
@@ -197,6 +204,8 @@ Manual compilation is available through
 Every compilation includes:
 
 - Configuration validation
+- Locked npm dependency installation
+- npm security audit (moderate or higher vulnerabilities stop publication)
 - Source availability verification
 - Whitespace normalization
 - Empty line removal
@@ -211,6 +220,36 @@ Every compilation includes:
 
 The previously published blocklist remains available
 if compilation or validation fails.
+
+### Automated Repository Checks
+
+The [Automated Checks workflow](.github/workflows/automated-checks.yml)
+uses [pre-commit](https://pre-commit.com/) with the hooks defined in
+[.pre-commit-config.yaml](.pre-commit-config.yaml).
+
+Checks cover JSON and YAML syntax, Python syntax, debugging statements,
+merge conflicts, filename conflicts, symlinks, private keys,
+trailing whitespace, final newlines and line endings.
+Generated blocklist and statistics files are excluded from these hooks.
+
+Checks report failures without automatically committing formatting fixes.
+They only block pull request merges if configured as required status checks.
+
+## Dependency Management and Security
+
+[Dependabot](.github/dependabot.yml) checks GitHub Actions and npm
+dependencies monthly and proposes updates through pull requests.
+Updates should be reviewed before merging.
+
+- [package.json](package.json) defines the compiler dependency and npm scripts.
+- [package-lock.json](package-lock.json) locks the resolved dependency versions.
+- `npm ci` installs the locked dependencies reproducibly.
+- `npm audit --audit-level=moderate` checks dependencies before compilation.
+- Dependency overrides in `package.json` address incompatible transitive
+  dependency requirements and should be reviewed when upgrading the compiler.
+
+A failed security audit stops the compilation workflow before publication.
+The previously published blocklist remains available.
 
 ## Compilation Safety
 
@@ -295,9 +334,11 @@ Raw history URL:
 
     adguard-dns-list/
     ├── .github/
+    │   ├── dependabot.yml
     │   └── workflows/
     │       ├── compile.yml
-    │       └── check-sources.yml
+    │       ├── check-sources.yml
+    │       └── automated-checks.yml
     ├── scripts/
     │   ├── statistics.py
     │   ├── check_sources.py
@@ -306,6 +347,10 @@ Raw history URL:
     │   ├── hosts.txt
     │   ├── custom-blocklist.txt
     │   └── custom-allowlist.txt
+    ├── .gitignore
+    ├── .pre-commit-config.yaml
+    ├── package.json
+    ├── package-lock.json
     ├── configuration.json
     ├── blocklist.txt
     ├── statistics.json
