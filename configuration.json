@@ -683,6 +683,16 @@
                 "Compress",
                 "RemoveComments"
             ]
+        },
+        {
+            "name": "ThreatFox Malware Domains",
+            "source": "sources/private/threatfox.txt",
+            "type": "hosts"
+        },
+        {
+            "name": "URLhaus Malware Domains",
+            "source": "sources/private/urlhaus.txt",
+            "type": "hosts"
         }
     ],
     "transformations": [
