@@ -50,16 +50,16 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 <!-- STATS_START -->
 | Statistic | Value |
 |---|---:|
-| Unique blocked domains | 9 |
-| Total blocking rules | 9 |
+| Unique blocked domains | 4,276 |
+| Total blocking rules | 4,276 |
 | Allowlist rules | 2 |
-| Total rules | 11 |
-| Unique rules | 11 |
+| Total rules | 4,278 |
+| Unique rules | 4,278 |
 | Duplicate rules | 0 |
-| Source lists | 3 |
-| File size | 728 B |
+| Source lists | 4 |
+| File size | 97.05 KiB |
 | Compiler | v3.0.0 |
-| Last updated | 2026-11-30 20:17:10 UTC |
+| Last updated | 2026-11-30 20:19:41 UTC |
 | Update frequency | Daily |
 <!-- STATS_END -->
 
@@ -71,6 +71,7 @@ https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 | Westridaz Test Hosts | hosts | [View source](sources/hosts.txt) |
 | Westridaz Custom Blocklist | adblock | [View source](sources/custom-blocklist.txt) |
 | Westridaz Custom Allowlist | adblock | [View source](sources/custom-allowlist.txt) |
+| AdAway Hosts | hosts | [View source](https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt) |
 <!-- SOURCES_END -->
 
 All sources are configured in
