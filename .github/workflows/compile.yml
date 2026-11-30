@@ -1,0 +1,87 @@
+
+name: Compile DNS Blocklist
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 3 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'configuration.json'
+      - 'sources/**'
+      - 'scripts/**'
+      - '.github/workflows/compile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compile-blocklist
+  cancel-in-progress: false
+
+env:
+  CONFIG_FILE: configuration.json
+  OUTPUT_FILE: blocklist.txt
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Check required files
+        run: |
+          echo "Repository: $GITHUB_REPOSITORY"
+          echo "Branch: $GITHUB_REF_NAME"
+
+          test -f "$CONFIG_FILE"
+          test -f scripts/statistics.py
+          test -f scripts/check_sources.py
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Validate configuration
+        run: |
+          python3 -m json.tool "$CONFIG_FILE" > /dev/null
+
+      - name: Check blocklist sources
+        run: |
+          python3 scripts/check_sources.py
+
+      - name: Install Hostlist Compiler
+        run: |
+          npm install -g @adguard/hostlist-compiler@3.0.0
+
+      - name: Compile blocklist
+        run: |
+          hostlist-compiler -c "$CONFIG_FILE" -o "$OUTPUT_FILE"
+
+      - name: Verify output
+        run: |
+          test -s "$OUTPUT_FILE"
+          grep -q '^||' "$OUTPUT_FILE"
+
+      - name: Verify duplicates and generate statistics
+        run: |
+          python3 scripts/statistics.py
+
+      - name: Commit and publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add "$OUTPUT_FILE" statistics.json README.md
+
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update DNS blocklist and statistics"
+            git push
+          fi
