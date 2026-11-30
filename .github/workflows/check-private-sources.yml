@@ -1,0 +1,71 @@
+name: Check Private Sources
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check-private-sources:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test authenticated hosts feeds
+        env:
+          THREATFOX: ${{ secrets.THREATFOX }}
+          URLHAUS_ABUSE: ${{ secrets.URLHAUS_ABUSE }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          import sys
+          from urllib.parse import urlsplit
+          from urllib.request import (
+              Request, HTTPRedirectHandler, build_opener
+          )
+
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+
+          opener = build_opener(NoRedirect())
+          feeds = {
+              'THREATFOX': {'threatfox-api.abuse.ch', 'threatfox.abuse.ch'},
+              'URLHAUS_ABUSE': {'urlhaus-api.abuse.ch', 'urlhaus.abuse.ch'},
+          }
+          limit = 50 * 1024 * 1024
+          domain = re.compile(
+              r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+'
+              r'[a-z](?:[a-z0-9-]{0,61}[a-z0-9])?', re.I
+          )
+          failed = False
+          for name, hosts in feeds.items():
+              try:
+                  url = os.environ.get(name, '')
+                  parsed = urlsplit(url)
+                  if (parsed.scheme != 'https' or parsed.hostname not in hosts
+                          or parsed.username or parsed.password
+                          or parsed.port not in (None, 443)):
+                      raise ValueError('Invalid endpoint')
+                  request = Request(url, headers={'User-Agent': 'Westridaz-DNS-List'})
+                  with opener.open(request, timeout=60) as response:
+                      raw = response.read(limit + 1)
+                  if len(raw) > limit:
+                      raise ValueError('Size limit exceeded')
+                  count = 0
+                  for line in raw.decode('utf-8-sig').splitlines():
+                      fields = line.split('#', 1)[0].split()
+                      if (len(fields) >= 2 and fields[0] in ('0.0.0.0', '127.0.0.1', '::', '::1')
+                              and domain.fullmatch(fields[1].rstrip('.'))):
+                          count += 1
+                  if count == 0:
+                      raise ValueError('No hosts rules found')
+                  print(f'{name}: OK ({count} hosts entries)')
+              except Exception:
+                  # Never print exception details: they may include the URL.
+                  print(f'::error::{name}: Download or hosts-format validation failed.')
+                  failed = True
+          sys.exit(1 if failed else 0)
+          PY
