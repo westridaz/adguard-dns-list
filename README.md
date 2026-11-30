@@ -61,7 +61,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Source lists</td><td align="right">4</td></tr>
 <tr><td>File size</td><td align="right">97.05 KiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 21:07:41 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 21:12:09 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -86,7 +86,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">14</td></tr>
+<tr><td>Historical records</td><td align="right">15</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
