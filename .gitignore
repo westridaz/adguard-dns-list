@@ -1,4 +1,3 @@
-
 # Node.js
 node_modules/
 npm-debug.log*
@@ -17,3 +16,6 @@ __pycache__/
 # Environment files
 .env
 .env.local
+
+# Authenticated source downloads
+/sources/private/
