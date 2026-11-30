@@ -13,9 +13,6 @@
 ![File Size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.file_size_human&label=file%20size&color=blue)
 ![Safety](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.safety_status&label=last%20published%20safety&color=blue)
 
-[![Potential Duplicates](https://github.com/westridaz/adguard-dns-list/actions/workflows/potential-duplicates.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/potential-duplicates.yml)
-
-
 A curated DNS blocklist project for privacy, security
 and advertisement blocking.
 
@@ -53,7 +50,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Source lists</td><td align="right">4</td></tr>
 <tr><td>File size</td><td align="right">97.05 KiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 20:58:14 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:47:13 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -78,7 +75,7 @@ Add the following URL to AdGuard Home:
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">11</td></tr>
+<tr><td>Historical records</td><td align="right">9</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -119,6 +116,7 @@ configured in [configuration.json](configuration.json).
 - Personal custom allowlist
 - Automatic daily compilation
 - Automated pre-commit quality checks
+- Automatic detection of potentially duplicate GitHub issues
 - Dependabot dependency update pull requests
 - Reproducible npm installations using `npm ci`
 - Automatic npm security audits
@@ -188,6 +186,7 @@ using GitHub Actions.
 | Dependency update checks | Monthly via Dependabot |
 | Automated quality checks | On eligible pushes and pull requests to `main` |
 | npm security audit | Before compilation |
+| Duplicate issue detection | When an issue is opened or edited |
 | Blocklist compilation | Daily at 03:15 |
 | DNS rule validation | During compilation |
 | Duplicate removal | During compilation |
@@ -341,7 +340,8 @@ Raw history URL:
     │   └── workflows/
     │       ├── compile.yml
     │       ├── check-sources.yml
-    │       └── automated-checks.yml
+    │       ├── automated-checks.yml
+    │       └── potential-duplicates.yml
     ├── scripts/
     │   ├── statistics.py
     │   ├── check_sources.py
@@ -371,6 +371,27 @@ other problems through GitHub Issues.
 
 [Report an issue](https://github.com/westridaz/adguard-dns-list/issues/new)
 
+### Potential Duplicate Issues
+
+The [Potential Duplicates workflow](.github/workflows/potential-duplicates.yml)
+uses [wow-actions/potential-duplicates](https://github.com/wow-actions/potential-duplicates)
+to identify potentially related GitHub issues when a report is opened or edited.
+
+| Setting | Value |
+|---|---|
+| Similarity threshold | 60% |
+| Issues compared | Open and closed |
+| Label | `potential-duplicate` |
+| Reaction | Eyes |
+| Automatic comment | Links to potentially related issues |
+| Automatic issue closure | No |
+
+Please review any suggested issues before submitting additional reports.
+A similarity match is a suggestion, not proof that two issues are identical.
+
+This workflow does not modify the DNS blocklist and is independent of
+compiled rule deduplication.
+
 ## Credits
 
 Special thanks to:
@@ -378,6 +399,7 @@ Special thanks to:
 - [AdGuard Team](https://github.com/AdguardTeam)
 - [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler)
 - [AdAway](https://github.com/AdAway/adaway.github.io)
+- [wow-actions/potential-duplicates](https://github.com/wow-actions/potential-duplicates)
 - All upstream blocklist maintainers and contributors
 
 ## Disclaimer
