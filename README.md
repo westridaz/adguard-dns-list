@@ -13,6 +13,9 @@
 ![File Size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.file_size_human&label=file%20size&color=blue)
 ![Safety](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.safety_status&label=last%20published%20safety&color=blue)
 
+[![Potential Duplicates](https://github.com/westridaz/adguard-dns-list/actions/workflows/potential-duplicates.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/potential-duplicates.yml)
+
+
 A curated DNS blocklist project for privacy, security
 and advertisement blocking.
 
