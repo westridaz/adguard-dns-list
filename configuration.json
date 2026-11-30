@@ -34,8 +34,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -44,8 +43,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -54,8 +52,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -64,8 +61,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -74,8 +70,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -84,8 +79,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -94,8 +88,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -104,8 +97,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -114,8 +106,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -124,8 +115,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -134,8 +124,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -144,8 +133,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -154,8 +142,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -164,8 +151,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -174,8 +160,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -184,8 +169,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -194,8 +178,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -204,8 +187,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -214,8 +196,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -224,8 +205,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -234,8 +214,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -244,8 +223,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -254,8 +232,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -264,8 +241,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -274,8 +250,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -284,8 +259,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -294,8 +268,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -304,8 +277,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -314,8 +286,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -324,8 +295,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -334,8 +304,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -344,8 +313,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -354,8 +322,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -364,8 +331,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -374,8 +340,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -384,8 +349,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -394,8 +358,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -404,8 +367,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -414,8 +376,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -424,8 +385,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -434,8 +394,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -444,8 +403,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -454,8 +412,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -464,8 +421,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -474,8 +430,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -484,8 +439,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -494,8 +448,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -504,8 +457,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -514,8 +466,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -524,8 +475,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -534,8 +484,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -544,8 +493,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -554,8 +502,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -564,8 +511,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -574,8 +520,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -584,8 +529,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -594,8 +538,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -604,8 +547,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -614,8 +556,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -624,8 +565,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -634,8 +574,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -644,8 +583,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -654,8 +592,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -663,8 +600,7 @@
             "source": "https://raw.githubusercontent.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/master/hosts",
             "type": "hosts",
             "transformations": [
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -673,8 +609,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -683,8 +618,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -693,8 +627,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -703,8 +636,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -713,8 +645,7 @@
             "type": "adblock",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -723,8 +654,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -733,8 +663,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -743,8 +672,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         },
         {
@@ -753,8 +681,7 @@
             "type": "hosts",
             "transformations": [
                 "Compress",
-                "RemoveComments",
-                "Validate"
+                "RemoveComments"
             ]
         }
     ],
