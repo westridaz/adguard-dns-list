@@ -1,0 +1,6 @@
+
+! Westridaz Custom Allowlist
+! Personal DNS exceptions
+
+@@||analytics.example.org^
+@@||tracking.example.com^
