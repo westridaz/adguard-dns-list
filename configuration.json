@@ -18,6 +18,11 @@
             "name": "Westridaz Custom Allowlist",
             "source": "sources/custom-allowlist.txt",
             "type": "adblock"
+        },
+        {
+            "name": "AdAway Hosts",
+            "source": "https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt",
+            "type": "hosts"
         }
     ],
     "transformations": [
