@@ -181,13 +181,16 @@ private_websites = {
     "sources/private/urlhaus.txt": "https://urlhaus.abuse.ch/"
 }
 private_sources = []
-other_sources = []
+public_sources = []
+external_sources = []
 for source in config["sources"]:
     location = source["source"]
     if location.startswith("sources/private/"):
         private_sources.append(source)
+    elif location.startswith("sources/"):
+        public_sources.append(source)
     else:
-        other_sources.append(source)
+        external_sources.append(source)
 
 
 def table_text(value):
@@ -212,22 +215,25 @@ source_rows = [
     sources_start,
     f"**Total sources: {source_count:,}** · "
     f"**Private: {len(private_sources):,}** · "
-    f"**Other: {len(other_sources):,}**",
+    f"**Public: {len(public_sources):,}** · "
+    f"**External: {len(external_sources):,}**",
     ""
 ]
 if private_sources:
     source_rows.extend(["### 🔒 Private Sources", ""] + table_header)
     source_rows.extend(source_row(source, private=True) for source in private_sources)
-    source_rows.extend([
-        "", "*Authenticated sources use credentials stored in GitHub Actions Secrets.*", ""
-    ])
-if other_sources:
+    source_rows.append("")
+if public_sources:
+    source_rows.extend(["### 🌐 Public Sources", ""] + table_header)
+    source_rows.extend(source_row(source) for source in public_sources)
+    source_rows.append("")
+if external_sources:
     source_rows.extend([
         "<details>",
-        f"<summary><strong>View all {len(other_sources):,} other blocklist sources</strong></summary>",
+        f"<summary><strong>View all {len(external_sources):,} external blocklist sources</strong></summary>",
         ""
     ] + table_header)
-    source_rows.extend(source_row(source) for source in other_sources)
+    source_rows.extend(source_row(source) for source in external_sources)
     source_rows.extend(["", "</details>", ""])
 source_rows.append(sources_end)
 source_section = "\n".join(source_rows)
