@@ -1,0 +1,47 @@
+
+# Detect potentially duplicate GitHub issues.
+# https://github.com/wow-actions/potential-duplicates
+
+name: Potential Duplicates
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  potential-duplicates:
+    name: Check Potential Duplicate Issues
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Detect potential duplicates
+        uses: wow-actions/potential-duplicates@v1
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+          filter: ''
+          exclude: ''
+
+          label: potential-duplicate
+
+          state: all
+
+          threshold: 0.6
+
+          reactions: 'eyes'
+
+          comment: |
+            Thank you for reporting an issue!
+
+            The following issues may be related to your report:
+
+            {{#issues}}
+            - #{{ number }} - {{ title }} ({{ accuracy }}% similarity)
+            {{/issues}}
+
+            Please review these issues to see if your problem
+            has already been reported or resolved.
