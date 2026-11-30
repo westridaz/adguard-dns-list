@@ -7,6 +7,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 from datetime import datetime, timezone
+from html import escape
 
 # Repository paths
 root = Path(__file__).resolve().parent.parent
@@ -198,38 +199,46 @@ statistics = {
     "last_updated": updated
 }
 
+# Save machine-readable statistics
 stats_path.write_text(
     json.dumps(statistics, indent=4) + "\n",
     encoding="utf-8"
 )
 
-# Generate README statistics
+# Generate HTML README statistics table
 start = "<!-- STATS_START -->"
 end = "<!-- STATS_END -->"
 
 section = f"""\
 {start}
-| Statistic | Value |
-|---|---:|
-| Unique blocked domains | {len(domains):,} |
-| Total blocking rules | {blocking_rules:,} |
-| Allowlist rules | {allowlist_rules:,} |
-| Total rules | {len(rules):,} |
-| Unique rules | {unique_rules:,} |
-| Duplicate rules | {duplicate_rules:,} |
-| Source lists | {source_count} |
-| File size | {readable_size} |
-| Compiler | {compiler} |
-| Last updated | {updated} |
-| Update frequency | Daily |
+<table>
+<thead>
+<tr><th>Statistic</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Unique blocked domains</td><td align="right">{len(domains):,}</td></tr>
+<tr><td>Total blocking rules</td><td align="right">{blocking_rules:,}</td></tr>
+<tr><td>Allowlist rules</td><td align="right">{allowlist_rules:,}</td></tr>
+<tr><td>Total rules</td><td align="right">{len(rules):,}</td></tr>
+<tr><td>Unique rules</td><td align="right">{unique_rules:,}</td></tr>
+<tr><td>Duplicate rules</td><td align="right">{duplicate_rules:,}</td></tr>
+<tr><td>Source lists</td><td align="right">{source_count}</td></tr>
+<tr><td>File size</td><td align="right">{readable_size}</td></tr>
+<tr><td>Compiler</td><td align="right">{escape(compiler)}</td></tr>
+<tr><td>Last updated</td><td align="right">{updated}</td></tr>
+<tr><td>Update frequency</td><td align="right">Daily</td></tr>
+</tbody>
+</table>
 {end}"""
 
+# Load README
 readme = (
     readme_path.read_text(encoding="utf-8")
     if readme_path.exists()
     else f"# {config['name']}\n"
 )
 
+# Update statistics section
 if start in readme and end in readme:
     readme = re.sub(
         re.escape(start) + r".*?" + re.escape(end),
@@ -268,6 +277,7 @@ for source in config["sources"]:
 source_rows.append(sources_end)
 source_section = "\n".join(source_rows)
 
+# Update source table
 if sources_start in readme and sources_end in readme:
     readme = re.sub(
         re.escape(sources_start)
