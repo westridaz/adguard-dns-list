@@ -2,6 +2,8 @@
 """Generate README SVG charts from successful compilation history."""
 
 import json
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -11,6 +13,19 @@ LEFT, RIGHT, TOP, BOTTOM = 92, 28, 62, 70
 PW = WIDTH - LEFT - RIGHT
 PH = HEIGHT - TOP - BOTTOM
 BASE = TOP + PH
+LOCAL_TZ = ZoneInfo("Europe/Amsterdam")
+
+
+def parse_timestamp(value):
+    value = str(value).strip()
+    if value.endswith(" UTC"):
+        value = value[:-4] + "+00:00"
+    elif value.endswith("Z"):
+        value = value[:-1] + "+00:00"
+    dt = datetime.fromisoformat(value)
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
 
 
 def load_history():
@@ -26,7 +41,7 @@ def load_history():
                           if record.get(k)), None)
         if timestamp is None:
             raise ValueError('History record has no recognized timestamp field')
-        rows.append((str(timestamp), int(record['blocked_domains']),
+        rows.append((parse_timestamp(timestamp), int(record['blocked_domains']),
                      int(record['added_rules']), abs(int(record['removed_rules']))))
     return sorted(rows, key=lambda row: row[0])[-365:]
 
@@ -58,7 +73,7 @@ def render(rows, changes=False):
            f'<title>{title}</title>',
            '<rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#cbd5e1"/>',
            text(LEFT, 29, title, 20, color='#0f172a', weight='bold'),
-           text(LEFT, 48, f'Last {n} successful compilation(s) | UTC | chronological order', 12)]
+           text(LEFT, 48, f'Last {n} successful compilation(s) | Europe/Amsterdam | chronological order', 12)]
     for i in range(5):
         v = i * step
         yy = y(v)
@@ -81,8 +96,9 @@ def render(rows, changes=False):
         svg.append(text(LEFT, HEIGHT-16, f'Latest: {rows[-1][1]:,} blocked domains', color='#0969da', weight='bold'))
     ticks = sorted({round(i * (n-1) / 4) for i in range(5)})
     for i in ticks:
-        svg.append(text(x(i), BASE+20, rows[i][0][:10], 11, 'middle'))
-        svg.append(text(x(i), BASE+35, rows[i][0][11:16] + ' UTC' if len(rows[i][0]) >= 16 else 'Time unavailable', 10, 'middle'))
+        local = rows[i][0].astimezone(LOCAL_TZ)
+        svg.append(text(x(i), BASE+20, local.strftime('%Y-%m-%d'), 11, 'middle'))
+        svg.append(text(x(i), BASE+35, local.strftime('%H:%M %Z'), 10, 'middle'))
     svg.append('</svg>')
     return '\n'.join(svg) + '\n'
 
