@@ -1,0 +1,22 @@
+
+{
+    "name": "Westridaz AdGuard DNS List",
+    "description": "A curated DNS blocklist for privacy, security and advertisement blocking.",
+    "license": "GPL-3.0",
+    "sources": [
+        {
+            "name": "Westridaz Test Hosts",
+            "source": "sources/hosts.txt",
+            "type": "hosts"
+        }
+    ],
+    "transformations": [
+        "RemoveComments",
+        "RemoveEmptyLines",
+        "TrimLines",
+        "Compress",
+        "Validate",
+        "Deduplicate",
+        "InsertFinalNewLine"
+    ]
+}
