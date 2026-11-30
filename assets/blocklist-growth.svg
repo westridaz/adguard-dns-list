@@ -2,46 +2,47 @@
 <title>Unique blocked domains</title>
 <rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
 <text x="92.00" y="29.00" font-size="20" text-anchor="start" fill="#0f172a" font-weight="bold">Unique blocked domains</text>
-<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 19 successful compilation(s) | UTC | chronological order</text>
+<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 20 successful compilation(s) | UTC | chronological order</text>
 <path d="M 92 270.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="274.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">0</text>
 <path d="M 92 218.00 H 932" stroke="#e2e8f0"/>
-<text x="82.00" y="222.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">2,000</text>
+<text x="82.00" y="222.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">1,000,000</text>
 <path d="M 92 166.00 H 932" stroke="#e2e8f0"/>
-<text x="82.00" y="170.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">4,000</text>
+<text x="82.00" y="170.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">2,000,000</text>
 <path d="M 92 114.00 H 932" stroke="#e2e8f0"/>
-<text x="82.00" y="118.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">6,000</text>
+<text x="82.00" y="118.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">3,000,000</text>
 <path d="M 92 62.00 H 932" stroke="#e2e8f0"/>
-<text x="82.00" y="66.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">8,000</text>
-<polyline points="114.11,158.82 158.32,158.82 202.53,158.82 246.74,158.82 290.95,158.82 335.16,158.82 379.37,158.82 423.58,158.82 467.79,158.82 512.00,158.82 556.21,158.82 600.42,158.82 644.63,158.82 688.84,158.82 733.05,158.82 777.26,113.61 821.47,113.61 865.68,113.61 909.89,113.61" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="114.11" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="158.32" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="202.53" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="246.74" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="290.95" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="335.16" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="379.37" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="423.58" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="467.79" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="512.00" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="556.21" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="600.42" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="644.63" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="688.84" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="733.05" cy="158.82" r="3" fill="#0969da"/>
-<circle cx="777.26" cy="113.61" r="3" fill="#0969da"/>
-<circle cx="821.47" cy="113.61" r="3" fill="#0969da"/>
-<circle cx="865.68" cy="113.61" r="3" fill="#0969da"/>
-<circle cx="909.89" cy="113.61" r="3" fill="#0969da"/>
-<text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#0969da" font-weight="bold">Latest: 6,015 blocked domains</text>
-<text x="114.11" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="114.11" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#1</text>
-<text x="290.95" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="290.95" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#5</text>
-<text x="512.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="512.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#10</text>
-<text x="733.05" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="733.05" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#15</text>
-<text x="909.89" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="909.89" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#19</text>
+<text x="82.00" y="66.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">4,000,000</text>
+<polyline points="113.00,269.78 155.00,269.78 197.00,269.78 239.00,269.78 281.00,269.78 323.00,269.78 365.00,269.78 407.00,269.78 449.00,269.78 491.00,269.78 533.00,269.78 575.00,269.78 617.00,269.78 659.00,269.78 701.00,269.78 743.00,269.69 785.00,269.69 827.00,269.69 869.00,269.69 911.00,193.37" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="113.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="155.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="197.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="239.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="281.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="323.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="365.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="407.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="449.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="491.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="533.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="575.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="617.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="659.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="701.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="743.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="785.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="827.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="869.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="911.00" cy="193.37" r="3" fill="#0969da"/>
+<text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#0969da" font-weight="bold">Latest: 1,473,608 blocked domains</text>
+<text x="113.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="113.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#1</text>
+<text x="323.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="323.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#6</text>
+<text x="533.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="533.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#11</text>
+<text x="701.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="701.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#15</text>
+<text x="911.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="911.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">#20</text>
 </svg>
