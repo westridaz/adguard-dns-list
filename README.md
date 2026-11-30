@@ -36,7 +36,24 @@ Add the following URL to AdGuard Home:
 <h3>Statistics</h3>
 
 <!-- STATS_START -->
-Statistics will appear after the next compilation.
+<table>
+<thead>
+<tr><th>Statistic</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Unique blocked domains</td><td align="right">4,276</td></tr>
+<tr><td>Total blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Allowlist rules</td><td align="right">2</td></tr>
+<tr><td>Total rules</td><td align="right">4,278</td></tr>
+<tr><td>Unique rules</td><td align="right">4,278</td></tr>
+<tr><td>Duplicate rules</td><td align="right">0</td></tr>
+<tr><td>Source lists</td><td align="right">4</td></tr>
+<tr><td>File size</td><td align="right">97.05 KiB</td></tr>
+<tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 20:30:03 UTC</td></tr>
+<tr><td>Update frequency</td><td align="right">Daily</td></tr>
+</tbody>
+</table>
 <!-- STATS_END -->
 
 </td>
@@ -45,7 +62,22 @@ Statistics will appear after the next compilation.
 <h3>Compilation Changes</h3>
 
 <!-- CHANGES_START -->
-Changes will appear after the next compilation.
+<table>
+<thead>
+<tr><th>Compilation changes</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Previous blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Current blocking rules</td><td align="right">4,276</td></tr>
+<tr><td>Added rules</td><td align="right">+0</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+0</td></tr>
+<tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
+<tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
+<tr><td>Safety status</td><td align="right">Passed</td></tr>
+<tr><td>Historical records</td><td align="right">5</td></tr>
+</tbody>
+</table>
 <!-- CHANGES_END -->
 
 <p><a href="history.json">View historical statistics</a></p>
@@ -64,7 +96,12 @@ subdomain covered by those rules.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-Sources will appear after the next compilation.
+| Source | Type | Location |
+|---|---|---|
+| Westridaz Test Hosts | hosts | [View source](sources/hosts.txt) |
+| Westridaz Custom Blocklist | adblock | [View source](sources/custom-blocklist.txt) |
+| Westridaz Custom Allowlist | adblock | [View source](sources/custom-allowlist.txt) |
+| AdAway Hosts | hosts | [View source](https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt) |
 <!-- SOURCES_END -->
 
 All blocklist sources and compiler transformations are
