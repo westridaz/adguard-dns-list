@@ -73,6 +73,21 @@ jobs:
         run: |
           python3 scripts/statistics.py
 
+      - name: Verify generated README
+        run: |
+          if grep -Fq "Statistics will appear" README.md; then
+            echo "::error::README statistics were not generated."
+            exit 1
+          fi
+
+          if grep -Fq "Sources will appear" README.md; then
+            echo "::error::README sources were not generated."
+            exit 1
+          fi
+
+          echo "README verification successful."
+          git diff --stat
+
       - name: Commit and publish
         run: |
           git config user.name "github-actions[bot]"
