@@ -52,16 +52,16 @@ Add the following URL to AdGuard Home:
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">1,473,608</td></tr>
-<tr><td>Total blocking rules</td><td align="right">1,475,176</td></tr>
+<tr><td>Unique blocked domains</td><td align="right">1,486,711</td></tr>
+<tr><td>Total blocking rules</td><td align="right">1,488,279</td></tr>
 <tr><td>Allowlist rules</td><td align="right">364</td></tr>
-<tr><td>Total rules</td><td align="right">1,475,540</td></tr>
-<tr><td>Unique rules</td><td align="right">1,475,540</td></tr>
+<tr><td>Total rules</td><td align="right">1,488,643</td></tr>
+<tr><td>Unique rules</td><td align="right">1,488,643</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Source lists</td><td align="right">78</td></tr>
-<tr><td>File size</td><td align="right">30.90 MiB</td></tr>
+<tr><td>Source lists</td><td align="right">80</td></tr>
+<tr><td>File size</td><td align="right">31.22 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 21:33:06 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 22:08:58 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -78,15 +78,15 @@ Add the following URL to AdGuard Home:
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">6,020</td></tr>
-<tr><td>Current blocking rules</td><td align="right">1,475,176</td></tr>
-<tr><td>Added rules</td><td align="right">+1,472,123</td></tr>
-<tr><td>Removed rules</td><td align="right">-2,605</td></tr>
-<tr><td>Net change</td><td align="right">+1,469,518</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">1,475,176</td></tr>
+<tr><td>Current blocking rules</td><td align="right">1,488,279</td></tr>
+<tr><td>Added rules</td><td align="right">+13,198</td></tr>
+<tr><td>Removed rules</td><td align="right">-95</td></tr>
+<tr><td>Net change</td><td align="right">+13,103</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">20</td></tr>
+<tr><td>Historical records</td><td align="right">21</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -198,6 +198,8 @@ Added and removed rules include exceptions as well as blocking rules.
 | VNM: ABPVN List | hosts | [View source](https://abpvn.com/android/abpvn.txt) |
 | WindowsSpyBlocker - Hosts spy rules | hosts | [View source](https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt) |
 | Winhelp MVPS Hosts | hosts | [View source](https://winhelp2002.mvps.org/hosts.txt) |
+| ThreatFox Malware Domains | hosts | [View source](sources/private/threatfox.txt) |
+| URLhaus Malware Domains | hosts | [View source](sources/private/urlhaus.txt) |
 <!-- SOURCES_END -->
 
 All blocklist sources and compiler transformations are
