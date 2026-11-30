@@ -11,21 +11,72 @@
 ![Duplicates](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.duplicate_rules&label=duplicates&color=brightgreen)
 ![Sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.sources&label=sources&color=blue)
 ![File Size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.file_size_human&label=file%20size&color=blue)
+![Safety](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.safety_status&label=last%20published%20safety&color=blue)
 
 A curated DNS blocklist project for privacy, security
 and advertisement blocking.
 
-Automatically compiled using the official
+Automatically compiled and maintained using the official
 [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler).
 
-## Project Status
+## Subscription URL
 
-This project currently uses a small test hosts file.
-Additional production blocklists will be introduced
-after successful testing.
+Add the following URL to AdGuard Home:
+
+    https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
+
+[View / Download Blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt)
+
+## Statistics and Compilation Changes
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+<h3>Statistics</h3>
+
+<!-- STATS_START -->
+Statistics will appear after the next compilation.
+<!-- STATS_END -->
+
+</td>
+<td valign="top" width="50%">
+
+<h3>Compilation Changes</h3>
+
+<!-- CHANGES_START -->
+Changes will appear after the next compilation.
+<!-- CHANGES_END -->
+
+<p><a href="history.json">View historical statistics</a></p>
+
+</td>
+</tr>
+</table>
+
+Statistics are automatically updated after every successful
+compilation.
+
+The domain count represents unique explicit standard
+domain blocking rules. It does not include every possible
+subdomain covered by those rules.
+
+## Blocklist Sources
+
+<!-- SOURCES_START -->
+Sources will appear after the next compilation.
+<!-- SOURCES_END -->
+
+All blocklist sources and compiler transformations are
+configured in [configuration.json](configuration.json).
 
 ## Features
 
+- Advertisement blocking
+- Tracker and telemetry blocking
+- Support for local and external blocklists
+- Personal custom blocklist
+- Personal custom allowlist
 - Automatic daily compilation
 - Manual compilation
 - Automatic source availability checks
@@ -36,51 +87,12 @@ after successful testing.
 - Automatic blocklist statistics
 - Automatic README updates
 - Dynamic statistics badges
+- Compilation change tracking
+- Rule-count drop protection
+- Manual safety override
+- Historical compilation statistics
 - Machine-readable JSON statistics
-- Preservation of the previous blocklist when validation fails
-
-## Subscription URL
-
-https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
-
-[View / Download Blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt)
-
-## Statistics
-
-<!-- STATS_START -->
-<table>
-<thead>
-<tr><th>Statistic</th><th>Value</th></tr>
-</thead>
-<tbody>
-<tr><td>Unique blocked domains</td><td align="right">4,276</td></tr>
-<tr><td>Total blocking rules</td><td align="right">4,276</td></tr>
-<tr><td>Allowlist rules</td><td align="right">2</td></tr>
-<tr><td>Total rules</td><td align="right">4,278</td></tr>
-<tr><td>Unique rules</td><td align="right">4,278</td></tr>
-<tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Source lists</td><td align="right">4</td></tr>
-<tr><td>File size</td><td align="right">97.05 KiB</td></tr>
-<tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-11-30 20:29:26 UTC</td></tr>
-<tr><td>Update frequency</td><td align="right">Daily</td></tr>
-</tbody>
-</table>
-<!-- STATS_END -->
-
-## Blocklist Sources
-
-<!-- SOURCES_START -->
-| Source | Type | Location |
-|---|---|---|
-| Westridaz Test Hosts | hosts | [View source](sources/hosts.txt) |
-| Westridaz Custom Blocklist | adblock | [View source](sources/custom-blocklist.txt) |
-| Westridaz Custom Allowlist | adblock | [View source](sources/custom-allowlist.txt) |
-| AdAway Hosts | hosts | [View source](https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt) |
-<!-- SOURCES_END -->
-
-All sources are configured in
-[configuration.json](configuration.json).
+- Preservation of the previous blocklist if validation fails
 
 ## Installation
 
@@ -94,7 +106,37 @@ All sources are configured in
 6. Paste the subscription URL.
 7. Save and update your filters.
 
+## Custom Rules
+
+Personal blocking and exception rules are maintained
+in the following files:
+
+| File | Purpose |
+|---|---|
+| [hosts.txt](sources/hosts.txt) | Local hosts list |
+| [custom-blocklist.txt](sources/custom-blocklist.txt) | Custom blocking rules |
+| [custom-allowlist.txt](sources/custom-allowlist.txt) | Custom exception rules |
+
+### Blocking Rules
+
+Standard AdGuard DNS blocking syntax:
+
+    ||ads.example.com^
+    ||tracking.example.com^
+
+### Allowlist Rules
+
+Standard AdGuard DNS exception syntax:
+
+    @@||allowed.example.com^
+
+Changes to these files automatically trigger
+a new compilation.
+
 ## Automatic Updates
+
+The blocklist is automatically compiled and published
+using GitHub Actions.
 
 | Task | Schedule (UTC) |
 |---|---|
@@ -104,10 +146,14 @@ All sources are configured in
 | Duplicate removal | During compilation |
 | Duplicate verification | After compilation |
 | Statistics generation | After compilation |
-| README update | After compilation |
+| Compilation change tracking | After compilation |
+| Safety verification | Before publication |
+| Historical statistics | After safety verification |
+| README update | Before publication |
 | Publication | After successful validation |
 
-Manual compilation is available through GitHub Actions.
+Manual compilation is available through
+[GitHub Actions](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml).
 
 ## Quality Control
 
@@ -116,15 +162,97 @@ Every compilation includes:
 - Configuration validation
 - Source availability verification
 - Whitespace normalization
-- Empty line and comment removal
+- Empty line removal
+- Comment removal
 - DNS rule validation
 - Duplicate removal
 - Subdomain compression
 - Independent duplicate checking
 - Empty blocklist protection
+- Rule-count drop protection
+- README verification
 
 The previously published blocklist remains available
 if compilation or validation fails.
+
+## Compilation Safety
+
+The compilation workflow compares the newly generated
+blocklist with the previously published version.
+
+Publication is automatically stopped if the total number
+of unique blocking rules decreases by more than the
+configured safety threshold.
+
+| Setting | Value |
+|---|---|
+| Maximum allowed rule-count drop | 20% |
+| Empty blocklist protection | Enabled |
+| Duplicate protection | Enabled |
+| Manual override | Available |
+| Historical records retained | 365 compilations |
+
+The safety check helps protect against unexpected
+reductions caused by unavailable or incomplete sources.
+
+It does not guarantee detection of every upstream
+content problem.
+
+### Manual Safety Override
+
+If a large rule-count reduction is intentional:
+
+1. Open **GitHub Actions**.
+2. Select **Compile DNS Blocklist**.
+3. Click **Run workflow**.
+4. Select the `main` branch.
+5. Enable **Allow intentional large rule-count reductions**.
+6. Run the workflow.
+
+The override applies only to that particular run.
+Other validation checks remain active.
+
+## Historical Statistics
+
+Historical statistics are recorded after successful
+compilations.
+
+The latest 365 compilation records are retained.
+
+Each historical record includes:
+
+- Compilation timestamp
+- Unique blocked domains
+- Total blocking rules
+- Allowlist rules
+- Total rules
+- Duplicate rules
+- Number of sources
+- Blocklist file size
+- Added rules
+- Removed rules
+- Net change
+- Safety status
+
+[View historical statistics](history.json)
+
+## Machine-Readable Statistics
+
+The latest compilation statistics are available
+in JSON format.
+
+| File | Description |
+|---|---|
+| [statistics.json](statistics.json) | Latest published compilation statistics |
+| [history.json](history.json) | Historical compilation statistics |
+
+Raw statistics URL:
+
+    https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/statistics.json
+
+Raw history URL:
+
+    https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/history.json
 
 ## Repository Structure
 
@@ -135,24 +263,21 @@ if compilation or validation fails.
     │       └── check-sources.yml
     ├── scripts/
     │   ├── statistics.py
-    │   └── check_sources.py
+    │   ├── check_sources.py
+    │   └── safety.py
     ├── sources/
-    │   └── hosts.txt
+    │   ├── hosts.txt
+    │   ├── custom-blocklist.txt
+    │   └── custom-allowlist.txt
     ├── configuration.json
     ├── blocklist.txt
     ├── statistics.json
+    ├── history.json
     ├── README.md
     └── LICENSE
 
-## Machine-Readable Statistics
-
-[View statistics.json](statistics.json)
-
-https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/statistics.json
-
-The domain count represents unique explicit standard
-domain blocking rules. It does not include every
-possible subdomain covered by those rules.
+The compiled blocklist, statistics and historical
+records are generated automatically.
 
 ## Reporting Issues
 
@@ -163,13 +288,21 @@ other problems through GitHub Issues.
 
 ## Credits
 
+Special thanks to:
+
 - [AdGuard Team](https://github.com/AdguardTeam)
 - [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler)
-- All future upstream blocklist maintainers
+- [AdAway](https://github.com/AdAway/adaway.github.io)
+- All upstream blocklist maintainers and contributors
 
 ## Disclaimer
 
 This blocklist is provided without warranty.
+Some domains may be blocked unintentionally.
+
+Always maintain appropriate allowlist exceptions
+for services required in your environment.
+
 Use at your own discretion.
 
 ## License
@@ -181,27 +314,3 @@ See [LICENSE](LICENSE) for details.
 
 External blocklist sources remain subject to their
 respective licenses and attribution requirements.
-
-
-## Compilation Changes
-
-<!-- CHANGES_START -->
-<table>
-<thead>
-<tr><th>Compilation changes</th><th>Value</th></tr>
-</thead>
-<tbody>
-<tr><td>Previous blocking rules</td><td align="right">4,276</td></tr>
-<tr><td>Current blocking rules</td><td align="right">4,276</td></tr>
-<tr><td>Added rules</td><td align="right">+0</td></tr>
-<tr><td>Removed rules</td><td align="right">-0</td></tr>
-<tr><td>Net change</td><td align="right">+0</td></tr>
-<tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
-<tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
-<tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">4</td></tr>
-</tbody>
-</table>
-<!-- CHANGES_END -->
-
-[View historical statistics](history.json)
