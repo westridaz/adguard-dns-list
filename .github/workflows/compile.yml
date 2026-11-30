@@ -71,13 +71,13 @@ jobs:
         run: |
           python3 scripts/check_sources.py
 
+
       - name: Install dependencies
         run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
+          npm install
+          npm ls jsonpointer
+          npm audit --audit-level=moderate
+
 
       - name: Compile blocklist
         run: |
