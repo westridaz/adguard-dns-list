@@ -67,7 +67,7 @@ allowlist is provided for inspection or optional use; it is not required.
 <tr><td>Sources</td><td align="right">80</td></tr>
 <tr><td>File size</td><td align="right">31.35 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 02:48:50 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 02:55:53 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -84,15 +84,15 @@ allowlist is provided for inspection or optional use; it is not required.
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">1,489,373</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">1,489,425</td></tr>
 <tr><td>Current blocking rules</td><td align="right">1,489,425</td></tr>
-<tr><td>Added rules</td><td align="right">+54</td></tr>
-<tr><td>Removed rules</td><td align="right">-2</td></tr>
-<tr><td>Net change</td><td align="right">+52</td></tr>
+<tr><td>Added rules</td><td align="right">+0</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+0</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">37</td></tr>
+<tr><td>Historical records</td><td align="right">38</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
