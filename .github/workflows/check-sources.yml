@@ -1,33 +1,65 @@
+
 name: Check Blocklist Sources
 
 on:
   workflow_dispatch:
+
   schedule:
     - cron: '0 2 * * *'
+
   push:
     branches:
       - main
     paths:
+      - 'blocklist/**'
+      - 'allowlist/**'
+      - 'source-settings.json'
       - 'configuration.json'
+      - 'scripts/generate_config.py'
       - 'scripts/check_sources.py'
       - 'scripts/download_private_sources.py'
+      - '.gitignore'
       - '.github/workflows/check-sources.yml'
 
 permissions:
   contents: read
 
+concurrency:
+  group: check-blocklist-sources
+  cancel-in-progress: false
+
 jobs:
   check-sources:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
           persist-credentials: false
 
+      - name: Check required files
+        run: |
+          echo "Repository: $GITHUB_REPOSITORY"
+          echo "Branch: $GITHUB_REF_NAME"
+
+          test -f source-settings.json
+          test -f scripts/generate_config.py
+          test -f scripts/check_sources.py
+          test -f scripts/download_private_sources.py
+          test -d blocklist
+          test -d allowlist
+
+      - name: Generate configuration from lists
+        run: |
+          python3 scripts/generate_config.py
+          test -s configuration.json
+
       - name: Validate configuration
-        run: python3 -m json.tool configuration.json > /dev/null
+        run: |
+          python3 -m json.tool configuration.json > /dev/null
+          python3 -m json.tool source-settings.json > /dev/null
 
       - name: Download authenticated sources
         env:
