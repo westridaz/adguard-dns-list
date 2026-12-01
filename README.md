@@ -62,16 +62,16 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Blocked domains</td><td align="right">419,645</td></tr>
-<tr><td>Blocking rules</td><td align="right">419,749</td></tr>
+<tr><td>Blocked domains</td><td align="right">2,220,615</td></tr>
+<tr><td>Blocking rules</td><td align="right">2,220,724</td></tr>
 <tr><td>Exception rules</td><td align="right">3,477</td></tr>
-<tr><td>Total rules</td><td align="right">423,226</td></tr>
-<tr><td>Unique rules</td><td align="right">423,226</td></tr>
+<tr><td>Total rules</td><td align="right">2,224,201</td></tr>
+<tr><td>Unique rules</td><td align="right">2,224,201</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Sources</td><td align="right">120</td></tr>
-<tr><td>File size</td><td align="right">9.43 MiB</td></tr>
+<tr><td>Sources</td><td align="right">139</td></tr>
+<tr><td>File size</td><td align="right">49.44 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 17:36:41 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 18:23:25 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -88,15 +88,15 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">289,730</td></tr>
-<tr><td>Current blocking rules</td><td align="right">419,749</td></tr>
-<tr><td>Added rules</td><td align="right">+130,180</td></tr>
-<tr><td>Removed rules</td><td align="right">-152</td></tr>
-<tr><td>Net change</td><td align="right">+130,028</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">419,749</td></tr>
+<tr><td>Current blocking rules</td><td align="right">2,220,724</td></tr>
+<tr><td>Added rules</td><td align="right">+1,816,767</td></tr>
+<tr><td>Removed rules</td><td align="right">-15,792</td></tr>
+<tr><td>Net change</td><td align="right">+1,800,975</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">58</td></tr>
+<tr><td>Historical records</td><td align="right">59</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -122,7 +122,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 120** · **Private: 2** · **Public: 67** · **External blocklists: 32** · **External allowlists: 19**
+**Total sources: 139** · **Private: 2** · **Public: 67** · **External blocklists: 51** · **External allowlists: 19**
 
 ### 🔒 Private Sources
 
@@ -204,7 +204,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Westridaz allowlist/custom/url-shorteners.txt | adblock | [View source](allowlist/custom/url-shorteners.txt) |
 
 <details>
-<summary><strong>View all 32 external blocklist sources</strong></summary>
+<summary><strong>View all 51 external blocklist sources</strong></summary>
 
 | Source | Type | Location |
 |---|---|---|
@@ -240,6 +240,25 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt | adblock | [View source](https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt) |
 | adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt | adblock | [View source](https://adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt) |
 | raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt | adblock | [View source](https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt) |
+| adaway.org/hosts.txt | adblock | [View source](https://adaway.org/hosts.txt) |
+| pgl.yoyo.org/adservers/serverlist.php | adblock | [View source](https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext) |
+| raw.githubusercontent.com/FadeMind/hosts.extras/master/CoinBlockerList/hosts | adblock | [View source](https://raw.githubusercontent.com/FadeMind/hosts.extras/master/CoinBlockerList/hosts) |
+| raw.githubusercontent.com/FadeMind/hosts.extras/master/GoodbyeAds-YouTube-Adblock-Extension/hosts | adblock | [View source](https://raw.githubusercontent.com/FadeMind/hosts.extras/master/GoodbyeAds-YouTube-Adblock-Extension/hosts) |
+| raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Dead/hosts | adblock | [View source](https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Dead/hosts) |
+| raw.githubusercontent.com/anudeepND/blacklist/master/CoinMiner.txt | adblock | [View source](https://raw.githubusercontent.com/anudeepND/blacklist/master/CoinMiner.txt) |
+| raw.githubusercontent.com/Yhonay/antipopads/master/hosts | adblock | [View source](https://raw.githubusercontent.com/Yhonay/antipopads/master/hosts) |
+| raw.githubusercontent.com/FadeMind/hosts.extras/master/antipopads-re/hosts | adblock | [View source](https://raw.githubusercontent.com/FadeMind/hosts.extras/master/antipopads-re/hosts) |
+| blocklistproject.github.io/Lists/ads.txt | adblock | [View source](https://blocklistproject.github.io/Lists/ads.txt) |
+| blocklistproject.github.io/Lists/piracy.txt | adblock | [View source](https://blocklistproject.github.io/Lists/piracy.txt) |
+| blocklistproject.github.io/Lists/ransomware.txt | adblock | [View source](https://blocklistproject.github.io/Lists/ransomware.txt) |
+| blocklistproject.github.io/Lists/tracking.txt | adblock | [View source](https://blocklistproject.github.io/Lists/tracking.txt) |
+| blocklistproject.github.io/Lists/scam.txt | adblock | [View source](https://blocklistproject.github.io/Lists/scam.txt) |
+| blocklistproject.github.io/Lists/phishing.txt | adblock | [View source](https://blocklistproject.github.io/Lists/phishing.txt) |
+| blocklistproject.github.io/Lists/abuse.txt | adblock | [View source](https://blocklistproject.github.io/Lists/abuse.txt) |
+| blocklistproject.github.io/Lists/fraud.txt | adblock | [View source](https://blocklistproject.github.io/Lists/fraud.txt) |
+| blocklistproject.github.io/Lists/porn.txt | adblock | [View source](https://blocklistproject.github.io/Lists/porn.txt) |
+| hblock.molinero.dev/hosts_domains.txt | adblock | [View source](https://hblock.molinero.dev/hosts_domains.txt) |
+| raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/refs/heads/master/data/hosts/spy.txt | adblock | [View source](https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/refs/heads/master/data/hosts/spy.txt) |
 
 </details>
 

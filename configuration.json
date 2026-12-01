@@ -325,6 +325,101 @@
             "type": "adblock"
         },
         {
+            "name": "adaway.org/hosts.txt",
+            "source": "https://adaway.org/hosts.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "pgl.yoyo.org/adservers/serverlist.php",
+            "source": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/FadeMind/hosts.extras/master/CoinBlockerList/hosts",
+            "source": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/CoinBlockerList/hosts",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/FadeMind/hosts.extras/master/GoodbyeAds-YouTube-Adblock-Extension/hosts",
+            "source": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/GoodbyeAds-YouTube-Adblock-Extension/hosts",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Dead/hosts",
+            "source": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Dead/hosts",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/anudeepND/blacklist/master/CoinMiner.txt",
+            "source": "https://raw.githubusercontent.com/anudeepND/blacklist/master/CoinMiner.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/Yhonay/antipopads/master/hosts",
+            "source": "https://raw.githubusercontent.com/Yhonay/antipopads/master/hosts",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/FadeMind/hosts.extras/master/antipopads-re/hosts",
+            "source": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/antipopads-re/hosts",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/ads.txt",
+            "source": "https://blocklistproject.github.io/Lists/ads.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/piracy.txt",
+            "source": "https://blocklistproject.github.io/Lists/piracy.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/ransomware.txt",
+            "source": "https://blocklistproject.github.io/Lists/ransomware.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/tracking.txt",
+            "source": "https://blocklistproject.github.io/Lists/tracking.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/scam.txt",
+            "source": "https://blocklistproject.github.io/Lists/scam.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/phishing.txt",
+            "source": "https://blocklistproject.github.io/Lists/phishing.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/abuse.txt",
+            "source": "https://blocklistproject.github.io/Lists/abuse.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/fraud.txt",
+            "source": "https://blocklistproject.github.io/Lists/fraud.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "blocklistproject.github.io/Lists/porn.txt",
+            "source": "https://blocklistproject.github.io/Lists/porn.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "hblock.molinero.dev/hosts_domains.txt",
+            "source": "https://hblock.molinero.dev/hosts_domains.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/refs/heads/master/data/hosts/spy.txt",
+            "source": "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/refs/heads/master/data/hosts/spy.txt",
+            "type": "adblock"
+        },
+        {
             "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/ipfs_whitelist.txt",
             "source": ".compiler-inputs/external-allowlist/89824846a2be500b573de220f07d41df450aa970dd3ad10ee80b8a4e560f2c5c.txt",
             "type": "adblock"
