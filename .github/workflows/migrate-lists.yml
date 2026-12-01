@@ -1,0 +1,23 @@
+name: Migrate Source Lists
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: compile-blocklist
+  cancel-in-progress: false
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Migrate existing source files
+        run: python3 scripts/generate_config.py --bootstrap
+      - name: Commit maintained lists
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add blocklist/ allowlist/ source-settings.json configuration.json
+          git commit -m 'Migrate DNS source lists to maintainable folders'
+          git push
