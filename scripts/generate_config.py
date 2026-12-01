@@ -104,6 +104,13 @@ def fetch_allowlist(url):
         if normalized != entry:
             print(f'Normalized exception whitespace: {url}, line {number}: {normalized}')
             entry = normalized
+        # Normalize a lone root slash on a hostname-only exception.
+        # DNS cannot distinguish the root URL from other URLs on that host.
+        # Never strip non-root paths, queries, or fragments.
+        root_slash = re.fullmatch(r'(@@\|(?:https?://)?)([A-Za-z0-9.-]+)[ \t]*/[ \t]*\^(\$important)?', entry)
+        if root_slash and DOMAIN.fullmatch(root_slash.group(2)):
+            entry = root_slash.group(1) + root_slash.group(2) + '^' + (root_slash.group(3) or '')
+            print(f'Normalized root-slash exception: {url}, line {number}: {entry}')
         # Convert only scheme-anchored, host-only exceptions; never strip paths.
         match = re.fullmatch(r'@@\|https?://([A-Za-z0-9.-]+)\^(\$important)?', entry)
         if match and DOMAIN.fullmatch(match.group(1)):
