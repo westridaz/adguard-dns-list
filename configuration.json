@@ -432,6 +432,21 @@
             "type": "adblock"
         },
         {
+            "name": "Westridaz allowlist/custom/services/ccm.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/ccm.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/coinbase.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/coinbase.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/debian.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/debian.txt.txt",
+            "type": "adblock"
+        },
+        {
             "name": "Westridaz allowlist/custom/url-shorteners.txt",
             "source": ".compiler-inputs/allowlist/custom/url-shorteners.txt.txt",
             "type": "adblock"
