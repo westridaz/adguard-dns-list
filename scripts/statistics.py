@@ -266,9 +266,13 @@ if private_sources:
     source_rows.extend(source_row(source, private=True) for source in private_sources)
     source_rows.append("")
 if public_sources:
-    source_rows.extend(["### 🌐 Public Sources", ""] + table_header)
+    source_rows.extend([
+        "<details>",
+        f"<summary><strong>View all {len(public_sources):,} public internal sources</strong></summary>",
+        ""
+    ] + table_header)
     source_rows.extend(source_row(source) for source in public_sources)
-    source_rows.append("")
+    source_rows.extend(["", "</details>", ""])
 if external_sources:
     source_rows.extend([
         "<details>",
