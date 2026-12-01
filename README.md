@@ -67,7 +67,7 @@ allowlist is provided for inspection or optional use; it is not required.
 <tr><td>Source lists</td><td align="right">80</td></tr>
 <tr><td>File size</td><td align="right">31.34 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 01:42:43 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 01:48:46 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -92,7 +92,7 @@ allowlist is provided for inspection or optional use; it is not required.
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">32</td></tr>
+<tr><td>Historical records</td><td align="right">33</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
