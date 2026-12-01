@@ -2,7 +2,7 @@
 <title>Unique blocked domains</title>
 <rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
 <text x="92.00" y="29.00" font-size="20" text-anchor="start" fill="#0f172a" font-weight="bold">Unique blocked domains</text>
-<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 34 successful compilation(s) | Europe/Amsterdam | chronological order</text>
+<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 35 successful compilation(s) | Europe/Amsterdam | chronological order</text>
 <path d="M 92 270.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="274.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">0</text>
 <path d="M 92 218.00 H 932" stroke="#e2e8f0"/>
@@ -13,50 +13,51 @@
 <text x="82.00" y="118.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">3,000,000</text>
 <path d="M 92 62.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="66.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">4,000,000</text>
-<polyline points="104.35,269.78 129.06,269.78 153.76,269.78 178.47,269.78 203.18,269.78 227.88,269.78 252.59,269.78 277.29,269.78 302.00,269.78 326.71,269.78 351.41,269.78 376.12,269.78 400.82,269.78 425.53,269.78 450.24,269.78 474.94,269.69 499.65,269.69 524.35,269.69 549.06,269.69 573.76,193.37 598.47,192.69 623.18,192.69 647.88,192.69 672.59,192.69 697.29,192.69 722.00,192.69 746.71,192.65 771.41,192.63 796.12,192.63 820.82,192.63 845.53,192.63 870.24,192.63 894.94,192.63 919.65,192.63" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="104.35" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="129.06" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="153.76" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="178.47" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="203.18" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="227.88" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="252.59" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="277.29" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="302.00" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="326.71" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="351.41" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="376.12" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="400.82" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="425.53" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="450.24" cy="269.78" r="3" fill="#0969da"/>
-<circle cx="474.94" cy="269.69" r="3" fill="#0969da"/>
-<circle cx="499.65" cy="269.69" r="3" fill="#0969da"/>
-<circle cx="524.35" cy="269.69" r="3" fill="#0969da"/>
-<circle cx="549.06" cy="269.69" r="3" fill="#0969da"/>
-<circle cx="573.76" cy="193.37" r="3" fill="#0969da"/>
-<circle cx="598.47" cy="192.69" r="3" fill="#0969da"/>
-<circle cx="623.18" cy="192.69" r="3" fill="#0969da"/>
-<circle cx="647.88" cy="192.69" r="3" fill="#0969da"/>
-<circle cx="672.59" cy="192.69" r="3" fill="#0969da"/>
-<circle cx="697.29" cy="192.69" r="3" fill="#0969da"/>
-<circle cx="722.00" cy="192.69" r="3" fill="#0969da"/>
-<circle cx="746.71" cy="192.65" r="3" fill="#0969da"/>
-<circle cx="771.41" cy="192.63" r="3" fill="#0969da"/>
-<circle cx="796.12" cy="192.63" r="3" fill="#0969da"/>
-<circle cx="820.82" cy="192.63" r="3" fill="#0969da"/>
-<circle cx="845.53" cy="192.63" r="3" fill="#0969da"/>
-<circle cx="870.24" cy="192.63" r="3" fill="#0969da"/>
-<circle cx="894.94" cy="192.63" r="3" fill="#0969da"/>
-<circle cx="919.65" cy="192.63" r="3" fill="#0969da"/>
+<polyline points="104.00,269.78 128.00,269.78 152.00,269.78 176.00,269.78 200.00,269.78 224.00,269.78 248.00,269.78 272.00,269.78 296.00,269.78 320.00,269.78 344.00,269.78 368.00,269.78 392.00,269.78 416.00,269.78 440.00,269.78 464.00,269.69 488.00,269.69 512.00,269.69 536.00,269.69 560.00,193.37 584.00,192.69 608.00,192.69 632.00,192.69 656.00,192.69 680.00,192.69 704.00,192.69 728.00,192.65 752.00,192.63 776.00,192.63 800.00,192.63 824.00,192.63 848.00,192.63 872.00,192.63 896.00,192.63 920.00,192.63" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="104.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="128.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="152.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="176.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="200.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="224.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="248.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="272.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="296.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="320.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="344.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="368.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="392.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="416.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="440.00" cy="269.78" r="3" fill="#0969da"/>
+<circle cx="464.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="488.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="512.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="536.00" cy="269.69" r="3" fill="#0969da"/>
+<circle cx="560.00" cy="193.37" r="3" fill="#0969da"/>
+<circle cx="584.00" cy="192.69" r="3" fill="#0969da"/>
+<circle cx="608.00" cy="192.69" r="3" fill="#0969da"/>
+<circle cx="632.00" cy="192.69" r="3" fill="#0969da"/>
+<circle cx="656.00" cy="192.69" r="3" fill="#0969da"/>
+<circle cx="680.00" cy="192.69" r="3" fill="#0969da"/>
+<circle cx="704.00" cy="192.69" r="3" fill="#0969da"/>
+<circle cx="728.00" cy="192.65" r="3" fill="#0969da"/>
+<circle cx="752.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="776.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="800.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="824.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="848.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="872.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="896.00" cy="192.63" r="3" fill="#0969da"/>
+<circle cx="920.00" cy="192.63" r="3" fill="#0969da"/>
 <text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#0969da" font-weight="bold">Latest: 1,487,800 blocked domains</text>
-<text x="104.35" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="104.35" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
-<text x="302.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="302.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:47 CET</text>
-<text x="499.65" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="499.65" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:21 CET</text>
-<text x="722.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="722.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">00:01 CET</text>
-<text x="919.65" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="919.65" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">03:00 CET</text>
+<text x="104.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="104.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
+<text x="296.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="296.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:47 CET</text>
+<text x="512.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="512.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:21 CET</text>
+<text x="728.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="728.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">01:25 CET</text>
+<text x="920.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="920.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">03:04 CET</text>
 </svg>
