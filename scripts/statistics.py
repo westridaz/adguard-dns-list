@@ -211,6 +211,8 @@ def source_row(source, private=False):
             ".compiler-inputs/custom-blocklist.txt": "blocklist/internal/blocklist.internal.domains.list",
             ".compiler-inputs/custom-allowlist.txt": "allowlist/internal/allowlist.internal.domains.list",
         }.get(location, location)
+        if location.startswith(('.compiler-inputs/blocklist/', '.compiler-inputs/allowlist/')) and location.endswith(('.list.txt', '.txt.txt')):
+            location = location.removeprefix('.compiler-inputs/').removesuffix('.txt')
         link = f"[View source]({quote(location, safe=':/?&=%@+#~!$*,;[]')})"
     return f"| {name} | {source_type} | {link} |"
 

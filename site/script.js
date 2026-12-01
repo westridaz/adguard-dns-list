@@ -68,7 +68,8 @@ async function loadSources() {
         groups.private.push(entry);
       } else if (path.startsWith('.compiler-inputs/') && !path.includes('..')) {
         const maintained = {'.compiler-inputs/hosts.txt':'blocklist/internal/blocklist.internal.hosts.list','.compiler-inputs/custom-blocklist.txt':'blocklist/internal/blocklist.internal.domains.list','.compiler-inputs/custom-allowlist.txt':'allowlist/internal/allowlist.internal.domains.list'};
-        entry.href = repo + '/blob/main/' + (maintained[path] || path).split('/').map(encodeURIComponent).join('/');
+        const discovered = /^\.compiler-inputs\/(blocklist|allowlist)\/.*\.(list|txt)\.txt$/.test(path) ? path.slice('.compiler-inputs/'.length, -4) : path;
+        entry.href = repo + '/blob/main/' + (maintained[path] || discovered).split('/').map(encodeURIComponent).join('/');
         entry.label = 'View source ↗';
         groups.public.push(entry);
       } else {
