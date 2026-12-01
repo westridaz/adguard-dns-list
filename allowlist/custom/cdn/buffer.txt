@@ -1,2 +1,2 @@
-# Buffer CDN 
+# Buffer CDN
 @@||bufferapp.com^$important
