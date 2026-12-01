@@ -3,15 +3,15 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 1,487,828
-! Total blocking rules: 1,489,399
+! Total blocked domains: 1,487,841
+! Total blocking rules: 1,489,412
 ! Total allowlist rules: 3,249
-! Total rules: 1,492,648
-! Unique rules: 1,492,648
+! Total rules: 1,492,661
+! Unique rules: 1,492,661
 ! Duplicate rules: 0
 ! Sources: 80
 ! License: GPL-3.0
-! Last modified: 2026-12-01T00:42:58.195Z
+! Last modified: 2026-12-01T01:19:58.997Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1414189,6 +1414189,7 @@ butikksoslo.com^
 ||9377ne.com^
 ||9377os.com^
 ||93h1lz.codesandbox.io^
+||93lk38rezerwacja.top^
 ||93qdr5.super.spx.co.uk^
 ||9505.com^
 ||95638295.cfd^
@@ -1416028,6 +1416029,7 @@ butikksoslo.com^
 ||aldi.humidbreeze.shop^
 ||aldi.icemeteor.shop^
 ||aldi.ipemagnesite.shop^
+||aldi.ivoraultra.shop^
 ||aldi.ivorycarving.shop^
 ||aldi.jasmineabsolute.shop^
 ||aldi.jetjewelry.shop^
@@ -1416081,6 +1416083,7 @@ butikksoslo.com^
 ||aldi.projectorlamp.shop^
 ||aldi.proudshark.shop^
 ||aldi.prowlinglion.shop^
+||aldi.qrlnwtj.shop^
 ||aldi.quackingduck.shop^
 ||aldi.quehtnvia.shop^
 ||aldi.quickcrow.shop^
@@ -1416271,6 +1416274,7 @@ butikksoslo.com^
 ||allegrolokalnie.0ferta-23943-2026.sbs^
 ||allegrolokalnie.23784236237363.rest^
 ||allegrolokalnie.527396111.shop^
+||allegrolokalnie.621342.cfd^
 ||allegrolokalnie.712461246129124.rest^
 ||allegrolokalnie.75593479.sbs^
 ||allegrolokalnie.757185151.click^
@@ -1416329,7 +1416333,6 @@ butikksoslo.com^
 ||allegrolokalnie.oferta38be29o8bwg38.cfd^
 ||allegrolokalnie.oferta3wbq936jw638b2bs8.cfd^
 ||allegrolokalnie.oferta523459.shop^
-||allegrolokalnie.oferta6831.cfd^
 ||allegrolokalnie.oferta7128.icu^
 ||allegrolokalnie.oferta7b2xi938ue1q3s7bs.cfd^
 ||allegrolokalnie.oferta8374172.sbs^
@@ -1417175,6 +1417178,7 @@ butikksoslo.com^
 ||auglysingar.vinnustofan.is^
 ||august-stanley.github.io^
 ||auitf.vercel.app^
+||aukcja-1952375.cfd^
 ||aukcja-2411586.cfd^
 ||auntenticar-2-pasos--revision36593.replit.app^
 ||auracorp.cc^
@@ -1417382,7 +1417386,6 @@ butikksoslo.com^
 ||b53n91.jik.thetreecentre.com^
 ||b59307fdacf7b2db12ec4bd5ca1caba8-dot-oo0-987.appspot.com^
 ||b6w1j9r4.lat^
-||b7n4w1v.pics^
 ||b8439r.w3spaces.com^
 ||babao.twhl.net^
 ||babatundes12.wixstudio.io^
@@ -1418298,6 +1418301,7 @@ butikksoslo.com^
 ||brevicellularis.regencylodge.com^
 ||brevondraxonlabmotion.com^
 ||brezoralubre.shop^
+||bricstorede.com^
 ||bridge-trezr.wixstudio.com^
 ||bridge-uses.wixstudio.com^
 ||bridge.managing-results.com^
@@ -1418773,6 +1418777,7 @@ butikksoslo.com^
 ||car-care-porsche.nl^
 ||car.all-productz.com^
 ||caramel-galaxy-274213.uc.r.appspot.com^
+||caraminorg.casa^
 ||caramxxelises.info^
 ||carbonforce.ru^
 ||carderprofit.ws^
@@ -1419712,8 +1419717,6 @@ butikksoslo.com^
 ||coluhe.ddns.net^
 ||com-exodus-wallet.wasmer.app^
 ||com-issueinfo.com^
-||com-maxis.my.id^
-||com-maxis.web.id^
 ||com-numerbiletu10392131.sbs^
 ||com-numerbiletu182391239.sbs^
 ||com-numerbiletu1831239123.sbs^
@@ -1420465,7 +1420468,6 @@ butikksoslo.com^
 ||d2t.pages.dev^
 ||d4.cumshots.ws^
 ||d4d9f1c32082697d.griis.net^
-||d4w7k3m.pics^
 ||d5o585.moargaems.com^
 ||d625631d90eadd335a3ad6e924d7fced-dot-cloud-365-000.el.r.appspot.com^
 ||d712ef13ce1c18e7a5153d9ba45cee6f-dot-cloud-365-000.el.r.appspot.com^
@@ -1421114,6 +1421116,7 @@ butikksoslo.com^
 ||discretebid.pro^
 ||discurd.js.org^
 ||dish-africa.co.za^
+||dismedessi.casa^
 ||disneychannel-france.firebaseapp.com^
 ||disneychannel-france.web.app^
 ||disponivelja.vercel.app^
@@ -1421161,6 +1421164,7 @@ butikksoslo.com^
 ||dk-dowieziemy92752.cyou^
 ||dk-fk0238gc.sbs^
 ||dk-fk4074gc.sbs^
+||dk-fk6230.sbs^
 ||dk-fk7285gc.sbs^
 ||dk-fk7896gc.sbs^
 ||dk-fk9313gc.sbs^
@@ -1421943,8 +1421947,10 @@ butikksoslo.com^
 ||elliota5937.diowebhost.com^
 ||elliottotelt.diowebhost.com^
 ||elmundix.top^
+||elmundodr.pro^
 ||elmundoly.top^
 ||elmundora.top^
+||elmundot.info^
 ||elontrixtrader71-ai.com^
 ||eloquent-thompson-93ac4c.netlify.com^
 ||elqurin.com^
@@ -1422326,6 +1422332,7 @@ butikksoslo.com^
 ||ex-web3-xdous.teachable.com^
 ||ex.technor.com^
 ||exaf.jp^
+||examiuzzol.casa^
 ||example.brookviewassociates.com^
 ||examples2.pages.dev^
 ||excavajo67.gimmeporn.xyz^
@@ -1423503,9 +1423510,6 @@ butikksoslo.com^
 ||fv99.com^
 ||fwcauses.com^
 ||fwpgw1.surf-town.net^
-||fwqfsaf.cfd^
-||fwqfsal.pics^
-||fwqfsaz.cfd^
 ||fwt0.com^
 ||fx-exchange-rates.top^
 ||fx02.ddns.net^
@@ -1424057,7 +1424061,6 @@ butikksoslo.com^
 ||gostream.us^
 ||gostudyhq.com^
 ||got.k12insight.org^
-||gotkgo.l.cd^
 ||gotlinks.co^
 ||gotoagreen.pl^
 ||gotodaddymarketplace.weebly.com^
@@ -1425056,7 +1425059,6 @@ butikksoslo.com^
 ||id-gnfjk92fhj6.rest^
 ||id-jkf8fgh3ib.rest^
 ||id-kfdh7bnfi2.rest^
-||id-maxis.web.id^
 ||id-metamask.app^
 ||id-review-case-10004285.firebaseapp.com^
 ||id-review-case-10004285.web.app^
@@ -1426022,6 +1426024,7 @@ butikksoslo.com^
 ||jumpft.de^
 ||jun8811.com^
 ||junfull.com^
+||juniperfieldgrocer.shop^
 ||juniperfjord.click^
 ||juniperstave.com^
 ||juniperthread.digital^
@@ -1427887,14 +1427890,7 @@ butikksoslo.com^
 ||maxi-wealth.org^
 ||maxifile.com^
 ||maxiformation.freedynamicdns.org^
-||maxis-ai.my.id^
-||maxis-ai.web.id^
-||maxis-id.my.id^
-||maxis-id.web.id^
 ||maxis-ms.biz.id^
-||maxis-one.my.id^
-||maxis-top.my.id^
-||maxis-top.web.id^
 ||maxisoft.co.uk^
 ||maxlityu.firebaseapp.com^
 ||maxlityu.web.app^
@@ -1430968,6 +1430964,7 @@ butikksoslo.com^
 ||pelzer4.de^
 ||pemblokiran214.webnode.com^
 ||pemblokiran566.webnode.com^
+||pemex.tech^
 ||pemiduv.top^
 ||pencabcetelem.firebaseapp.com^
 ||pencabcetelem.web.app^
@@ -1433433,6 +1433430,7 @@ butikksoslo.com^
 ||rayhomeloan.com^
 ||raymasac.com^
 ||raytox-vault.com^
+||razemdlaizy.pl^
 ||razerbets.com^
 ||rb37.com^
 ||rbbvohixkvsfn.com^
@@ -1434241,8 +1434239,6 @@ butikksoslo.com^
 ||s.srabwiroq.com^
 ||s.team-zl.com^
 ||s.teamdj.world^
-||s.teamrg.homes^
-||s.teamrs.homes^
 ||s.teamze.world^
 ||s.update.entertainow.com^
 ||s.update.media.mtvnservices.com^
@@ -1435259,7 +1435255,6 @@ butikksoslo.com^
 ||skeayfpoliyhn.com^
 ||skeech.com^
 ||skegeegurll.wixstudio.io^
-||skfjaiw.cfd^
 ||skill-game-ifood.vercel.app^
 ||skillcheats.com^
 ||skimsoutlets.top^
@@ -1435330,6 +1435325,7 @@ butikksoslo.com^
 ||smalt-fascia.shop^
 ||smanespect.store^
 ||smanvox-linhe.firebaseapp.com^
+||smar0192102-1219.help^
 ||smaragdine-clasp.shop^
 ||smart-95762.cfd^
 ||smart-iptv-france.fr^
@@ -1437365,7 +1437361,6 @@ butikksoslo.com^
 ||toothsomeeely.info^
 ||top-illuminate-854421.framer.app^
 ||top-lifeinsurance.com^
-||top-maxis.my.id^
 ||top.lauritaexcavating.info^
 ||top.mykiddi.com^
 ||topcioski.mk^
@@ -1437645,6 +1437640,8 @@ butikksoslo.com^
 ||truerebuy.com^
 ||truesearchengine.com^
 ||trukalogia.blogspot.com^
+||truly4-harum85.cfd^
+||truly8-quasi59.cfd^
 ||trumpcasino.click^
 ||trust-soft.cc^
 ||trustaris.co.uk^
@@ -1441256,7 +1441253,6 @@ butikksoslo.com^
 ||allegrolokalnie.523581rr.top^
 ||allegrolokalnie.562341ge.top^
 ||allegrolokalnie.5781852.lat^
-||allegrolokalnie.621342.cfd^
 ||allegrolokalnie.632656fa.top^
 ||allegrolokalnie.63963724261563.sbs^
 ||allegrolokalnie.6574325.top^
@@ -1441313,6 +1441309,7 @@ butikksoslo.com^
 ||allegrolokalnie.oferta3922910273.cfd^
 ||allegrolokalnie.oferta423442.lat^
 ||allegrolokalnie.oferta4825.cfd^
+||allegrolokalnie.oferta6831.cfd^
 ||allegrolokalnie.oferta858493024928.cfd^
 ||allegrolokalnie.oferta92938938402.cfd^
 ||allegrolokalnie.oferta95804928403.cfd^
@@ -1441450,6 +1441447,7 @@ butikksoslo.com^
 ||awwww.palpay-ltd.xyz^
 ||axionixtools.shop^
 ||aza.scia-a-roma.it^
+||b7n4w1v.pics^
 ||b9x5c2m.cyou^
 ||backblackfirday.com^
 ||backoffice.dhlthprivilege.com^
@@ -1441591,6 +1441589,8 @@ butikksoslo.com^
 ||cnhauwr.casa^
 ||coaufu.com^
 ||coincraddle.cc^
+||com-maxis.my.id^
+||com-maxis.web.id^
 ||com-vmore-8687960070.imagelinetech.com^
 ||commentunaware.com^
 ||commerz.mein-bereich.sbs^
@@ -1441649,6 +1441649,7 @@ butikksoslo.com^
 ||cyrexmods.cc^
 ||cyrexmods.to^
 ||d2esportsmode.com^
+||d4w7k3m.pics^
 ||darreiruye.channel^
 ||darrellrussell.net^
 ||dasowin.com^
@@ -1441883,6 +1441884,9 @@ butikksoslo.com^
 ||frostapp.fr^
 ||frostpubgm.com^
 ||fun-jay-039407.instawp.xyz^
+||fwqfsaf.cfd^
+||fwqfsal.pics^
+||fwqfsaz.cfd^
 ||fxwywj4587-34789183983-diegcbqzec-hxkjtzez-y1w078sxj.pages.dev^
 ||gamechallange.com^
 ||gamermode.world^
@@ -1442051,6 +1442055,7 @@ butikksoslo.com^
 ||icloud.signin-web.com^
 ||icloudvsmapalocaliza.click^
 ||icpvn.com^
+||id-maxis.web.id^
 ||idsface.com^
 ||idstx-rmo-edcm-g0c7m-11-10-2026-hh.pages.dev^
 ||iecohuanbao.com^
@@ -1442281,6 +1442286,8 @@ butikksoslo.com^
 ||maxic.ink^
 ||maxiiscore.info^
 ||maxios.top^
+||maxis-ai.my.id^
+||maxis-ai.web.id^
 ||maxis-al.biz.id^
 ||maxis-an.top^
 ||maxis-cc.web.id^
@@ -1442289,13 +1442296,18 @@ butikksoslo.com^
 ||maxis-h.biz.id^
 ||maxis-h.web.id^
 ||maxis-hot.web.id^
+||maxis-id.my.id^
+||maxis-id.web.id^
 ||maxis-ki.biz.id^
 ||maxis-ly.biz.id^
 ||maxis-my.help^
 ||maxis-my.ink^
 ||maxis-my.web.id^
+||maxis-one.my.id^
 ||maxis-org.biz.id^
 ||maxis-ss.biz.id^
+||maxis-top.my.id^
+||maxis-top.web.id^
 ||maxis.lat^
 ||maxis1.vip^
 ||maxisap.com^
@@ -1442839,6 +1442851,7 @@ butikksoslo.com^
 ||site54f9e71cq.kig0.com^
 ||sjh-o37ew1-xu7l9z-32yhgg.pages.dev^
 ||sketchfab1581.autos^
+||skfjaiw.cfd^
 ||smbac-japanlogincheck.index0001.guldsmycken24.com^
 ||smbc-cuard.82banlk-co-jp.com^
 ||smbca.wiki^
@@ -1442989,6 +1443002,7 @@ butikksoslo.com^
 ||tn.vfggbhj.cyou^
 ||todocanje.click^
 ||tokenimnet-cdn-gw-hk27.cfd^
+||top-maxis.my.id^
 ||tqonx5.info^
 ||track1580s.m75971686.pro^
 ||trackingservice.monday.com^
@@ -1488733,7 +1488747,6 @@ butikksoslo.com^
 ||quuikiecgwuseqai.xyz^
 ||quuwucmyquiegyqy.xyz^
 ||quvf.sansekerta.org^
-||quwmvbk.ismailnas.com^
 ||quwoaeowmqeoqukw.xyz^
 ||quwyymgakyuqueks.xyz^
 ||quxzw2zz.bossbeyvipcenter.click^
@@ -1489067,6 +1489080,7 @@ butikksoslo.com^
 ||roblxexecutors.com^
 ||robodomain.sbs^
 ||robotpi8812.buzz^
+||robotretrofitters.com^
 ||robsnson.lol^
 ||robsoncidadao.com.br^
 ||rock.betweenthebunz.co^
@@ -1492594,7 +1492608,6 @@ butikksoslo.com^
 ||zqyjau8o.melbetofficial.in^
 ||zqzlac.vezaratshart.com^
 ||zrbhitjy.hugugmadanikatouzian.xyz^
-||zrcvuwg.ismailnas.com^
 ||zrdxgajy.thevallartasrestaurants.com^
 ||zrgxhan.alternatifdekorasyon.com^
 ||zrnj.1pishbini.com^
