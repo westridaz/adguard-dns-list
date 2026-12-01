@@ -1,4 +1,0 @@
-# Github
-@@||github.com^$important
-@@||github.io^$important
-@@||githubusercontent.com^$important
