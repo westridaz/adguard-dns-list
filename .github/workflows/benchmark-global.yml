@@ -1,0 +1,70 @@
+name: Benchmark Global Transformations
+
+on:
+  workflow_dispatch:
+    inputs:
+      skip_global:
+        description: Optional global transformation to omit in a third experimental pass
+        type: choice
+        default: none
+        options:
+          - none
+          - RemoveComments
+          - Deduplicate
+          - TrimLines
+          - RemoveEmptyLines
+
+permissions:
+  contents: read
+
+concurrency:
+  group: benchmark-global-transformations
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install and verify dependencies
+        run: |
+          npm ci --prefer-offline
+          npm ls ajv jsonpointer lodash --all
+          npm audit --audit-level=moderate
+
+      - name: Generate configuration and external allowlists
+        run: |
+          python3 scripts/generate_config.py
+          python3 -m json.tool configuration.json > /dev/null
+
+      - name: Download authenticated sources
+        env:
+          THREATFOX: ${{ secrets.THREATFOX }}
+          URLHAUS_ABUSE: ${{ secrets.URLHAUS_ABUSE }}
+        run: python3 scripts/download_private_sources.py
+
+      - name: Check sources
+        run: python3 scripts/check_sources.py
+
+      - name: Profile global transformations
+        env:
+          BENCHMARK_SKIP_GLOBAL: ${{ inputs.skip_global }}
+        run: |
+          if [ "$BENCHMARK_SKIP_GLOBAL" = none ]; then unset BENCHMARK_SKIP_GLOBAL; fi
+          node benchmarks/global-transformations.cjs
+
+      - name: Remove temporary compiler inputs
+        if: always()
+        run: rm -rf -- .compiler-inputs
