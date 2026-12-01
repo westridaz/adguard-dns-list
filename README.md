@@ -1,17 +1,17 @@
 # Westridaz AdGuard DNS List
 
 [![Website](https://img.shields.io/badge/website-online-39ff9a?style=for-the-badge&logo=githubpages&logoColor=00150d)](https://westridaz.github.io/adguard-dns-list/)
-[![Blocklist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocking_rules&label=Blocklist&color=blue&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/blocklist.txt)
-[![Allowlist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules&label=Allowlist&color=brightgreen&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/allowlist.txt)
+[![Blocking rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocking_rules_formatted&label=Blocking%20rules&color=blue&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/blocklist.txt)
+[![Exception rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules_formatted&label=Exception%20rules&color=brightgreen&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/allowlist.txt)
 
 [![Compile DNS Blocklist](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 [![Check Sources](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml)
 [![Automated Checks](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml/badge.svg?branch=main)](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml)
 
-![Blocked Domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocked_domains&label=blocked%20domains&color=blue)
-![Total Rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.total_rules&label=total%20rules&color=blue)
-![Duplicates](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.duplicate_rules&label=duplicates&color=brightgreen)
-![Sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.sources&label=sources&color=blue)
+![Blocked domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocked_domains_formatted&label=blocked%20domains&color=blue)
+![Total rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.total_rules_formatted&label=total%20rules&color=blue)
+![Duplicate rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.duplicate_rules_formatted&label=duplicate%20rules&color=brightgreen)
+![Sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.sources_formatted&label=sources&color=blue)
 ![File Size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.file_size_human&label=file%20size&color=blue)
 
 ![Compiler](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.compiler&label=compiler&color=8957e5)
@@ -58,16 +58,16 @@ allowlist is provided for inspection or optional use; it is not required.
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">1,487,800</td></tr>
-<tr><td>Total blocking rules</td><td align="right">1,489,371</td></tr>
-<tr><td>Allowlist rules</td><td align="right">3,249</td></tr>
+<tr><td>Blocked domains</td><td align="right">1,487,800</td></tr>
+<tr><td>Blocking rules</td><td align="right">1,489,371</td></tr>
+<tr><td>Exception rules</td><td align="right">3,249</td></tr>
 <tr><td>Total rules</td><td align="right">1,492,620</td></tr>
 <tr><td>Unique rules</td><td align="right">1,492,620</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Source lists</td><td align="right">80</td></tr>
+<tr><td>Sources</td><td align="right">80</td></tr>
 <tr><td>File size</td><td align="right">31.34 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 01:48:46 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 02:00:37 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -92,7 +92,7 @@ allowlist is provided for inspection or optional use; it is not required.
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">33</td></tr>
+<tr><td>Historical records</td><td align="right">34</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
