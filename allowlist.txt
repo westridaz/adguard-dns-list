@@ -6,7 +6,7 @@
 ! Total rules: 3,093
 ! Unique rules: 3,093
 ! Duplicate rules: 0
-! Last modified: 2026-12-01 17:07:53 CET
+! Last modified: 2026-12-01 17:09:23 CET
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 
 @@||analytics.example.org^
@@ -27,7 +27,6 @@
 @@||account.groupeseb.com^$important
 @@||account.xiaomi.com^$important
 @@||acdn.adnxs.com^$important
-@@||activate.adobe.com^$important
 @@||ae01.alicdn.com^$important
 @@||ajax.googleapis.com^$important
 @@||aka.ms^$important
@@ -278,7 +277,6 @@
 @@||live-video.net^$important
 @@||live.com^$important
 @@||livepassdl.conviva.com^$important
-@@||lm.licenses.adobe.com^$important
 @@||loganalytics.io^$important
 @@||loganalytics.us^$important
 @@||login.live.com^$important
@@ -300,7 +298,6 @@
 @@||microsoftonline.com^$important
 @@||microsoftonline.us^$important
 @@||mid4.linkedin.com^$important
-@@||mktoresp.com^$important
 @@||mobile-ap.spotify.com^$important
 @@||mqtt-mini.facebook.com^$important
 @@||mqtt.c10r.facebook.com^$important
@@ -328,7 +325,6 @@
 @@||office365.com^$important
 @@||officeclient.microsoft.com^$important
 @@||om.cbsi.com^$important
-@@||omtrdc.net^$important
 @@||onedrive.live.com^$important
 @@||open.spotify.com^$important
 @@||origin-apple.com.akadns.net^$important
@@ -3082,6 +3078,10 @@
 @@||c.woopic.com^$important
 @@||akadns.net^$important
 @@||no-ip.com^$important
+@@||lm.licenses.adobe.com^$important
+@@||activate.adobe.com^$important
+@@||omtrdc.net^$important
+@@||mktoresp.com^$important
 @@||adf.ly^$important
 @@||www.adf.ly^$important
 @@||bit.ly^$important
