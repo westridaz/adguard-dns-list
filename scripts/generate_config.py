@@ -98,6 +98,12 @@ def fetch_allowlist(url):
             continue
         if DOMAIN.fullmatch(entry):
             entry = '@@||' + entry + '^'
+        # Normalize whitespace immediately before the DNS separator only.
+        # Do not remove arbitrary spaces or change modifiers or URL paths.
+        normalized = re.sub(r'^(@@\|{0,2}(?:https?://)?[A-Za-z0-9.-]+)[ \t]+(?=\^)', r'\1', entry)
+        if normalized != entry:
+            print(f'Normalized exception whitespace: {url}, line {number}: {normalized}')
+            entry = normalized
         # Convert only scheme-anchored, host-only exceptions; never strip paths.
         match = re.fullmatch(r'@@\|https?://([A-Za-z0-9.-]+)\^(\$important)?', entry)
         if match and DOMAIN.fullmatch(match.group(1)):
