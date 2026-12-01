@@ -1,4 +1,5 @@
 """Generate compiler configuration from maintained lists."""
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import ipaddress
 import urllib.request
@@ -140,30 +141,50 @@ def generate():
     active = {}
     legacy_paths = {path: loc for loc, (path, _) in INTERNAL.items()}
     pending = {}
+    remote_allowlists = {}
+    seen = {}
+
+    def register(key, category, kind, path):
+        previous = seen.get(key)
+        if previous is not None:
+            previous_category, previous_kind, previous_path = previous
+            if (category, kind) != (previous_category, previous_kind):
+                raise ValueError(
+                    f'Conflicting external source: {key} | '
+                    f'{previous_path} ({previous_category}/{previous_kind}) vs '
+                    f'{path} ({category}/{kind})'
+                )
+            print(f'Skipping duplicate source: {key} | {previous_path} and {path}')
+            return False
+        seen[key] = (category, kind, path)
+        return True
+
     for category, external, path in discover():
         entries = lines(path)
         local_entries = []
         for entry in entries:
             kind, url = remote_entry(entry)
             if entry in PRIVATE and category == 'blocklist':
-                if entry in active:
-                    raise ValueError('Duplicate private source identifier')
+                if not register(entry, category, 'private', path):
+                    continue
                 active[entry] = {**old.get(entry, {'name': entry}), 'source': PRIVATE[entry], 'type': 'hosts'}
             elif url.startswith(('https://', 'http://')) or kind is not None or external:
                 public_url(url)
-                if url in active:
-                    raise ValueError('Duplicate external source URL')
                 if category == 'allowlist':
                     if kind == 'hosts':
                         raise ValueError('External allowlists must contain domains or AdGuard exceptions')
+                    if not register(url, category, 'adblock', path):
+                        continue
                     loc = '.compiler-inputs/external-allowlist/' + hashlib.sha256(url.encode()).hexdigest() + '.txt'
-                    pending[loc] = fetch_allowlist(url)
+                    remote_allowlists[loc] = url
                     # Name carries public provenance without adding unsupported compiler fields.
                     active[url] = {'name': 'External allowlist: ' + url, 'source': loc, 'type': 'adblock'}
                 else:
                     kind = kind or old.get(url, {}).get('type') or ('hosts' if path.endswith('.hosts.list') else 'adblock')
                     if kind not in ('hosts', 'adblock'):
                         raise ValueError(f'Unsupported external source type in {path}')
+                    if not register(url, category, kind, path):
+                        continue
                     active[url] = {**old.get(url, {'name': urlsplit(url).hostname + urlsplit(url).path}), 'source': url, 'type': kind}
             else:
                 local_entries.append(entry)
@@ -199,6 +220,10 @@ def generate():
     config = {**settings['config'], 'sources': ordered}
     transforms = config.pop('transformations', [])
     config['transformations'] = transforms
+    # Fetch independently, but retain deterministic configuration and input order.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for loc, text in zip(remote_allowlists, pool.map(fetch_allowlist, remote_allowlists.values())):
+            pending[loc] = text
     for loc, text in pending.items():
         write(ROOT / loc, text)
     write(CONFIG, json.dumps(config, indent=4, ensure_ascii=False) + '\n')
