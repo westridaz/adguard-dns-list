@@ -98,14 +98,19 @@ def fetch_allowlist(url):
             continue
         if DOMAIN.fullmatch(entry):
             entry = '@@||' + entry + '^'
+        # Convert only scheme-anchored, host-only exceptions; never strip paths.
+        match = re.fullmatch(r'@@\|https?://([A-Za-z0-9.-]+)\^(\$important)?', entry)
+        if match and DOMAIN.fullmatch(match.group(1)):
+            entry = '@@|' + match.group(1) + '^' + (match.group(2) or '')
+            print(f'Converted host-only URL exception: {url}, line {number}: {entry}')
         # Accept DNS exception patterns, including exact-domain anchors,
         # wildcards and modifiers. Reject blocking rules and HTML/error pages.
         if not re.fullmatch(r'@@\|{0,2}[A-Za-z0-9_*.-]+\^?\|?(?:\$[^\s]+)?', entry) or '.' not in entry.split('$', 1)[0]:
-            raise ValueError(f'Invalid external DNS exception at {parsed.hostname}, line {number}')
+            raise ValueError(f'Invalid external DNS exception at {url}, line {number}: {entry!r}')
         rules.append(entry)
     if not rules:
         raise ValueError(f'Empty external allowlist: {parsed.hostname}')
-    print(f'Validated external allowlist: {parsed.hostname} ({len(rules)} rules)')
+    print(f'Validated external allowlist: {url} ({len(rules)} rules)')
     return '\n'.join(rules) + '\n'
 
 
