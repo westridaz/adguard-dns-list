@@ -3,15 +3,15 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 1,487,841
-! Total blocking rules: 1,489,412
+! Total blocked domains: 1,487,800
+! Total blocking rules: 1,489,371
 ! Total allowlist rules: 3,249
-! Total rules: 1,492,661
-! Unique rules: 1,492,661
+! Total rules: 1,492,620
+! Unique rules: 1,492,620
 ! Duplicate rules: 0
 ! Sources: 80
 ! License: GPL-3.0
-! Last modified: 2026-12-01T01:23:26.806Z
+! Last modified: 2026-12-01T01:31:21.353Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1479818,7 +1479818,6 @@ butikksoslo.com^
 ||35quvguj.banko90bet.com^
 ||35su8ccd.favarzesh.ir^
 ||360-solutions.com.au^
-||365media.vn^
 ||36996.xyz^
 ||379721.ddns.net^
 ||38.tcp.vip.cpolar.cn^
@@ -1479980,7 +1479979,6 @@ butikksoslo.com^
 ||57b0rv7c.sansekerta.org^
 ||57ikdje6.en-us-us-lipogummy.com^
 ||583848.clmonth.nyashteam.top^
-||58657467.ru^
 ||58shz66o.tahlilsazeha.xyz^
 ||59k3ql4x.akhlagvaahkam.xyz^
 ||59qxatd0.gtacauto.com^
@@ -1480593,7 +1480591,6 @@ butikksoslo.com^
 ||aipmmwm.bet1forward.com^
 ||aiqikqayagwuswgg.xyz^
 ||aiqv.interfe7ewith.garden^
-||airconditioncapetown.co.za^
 ||airticket.cargolink.mn^
 ||aisckkoygksoeiwk.xyz^
 ||aisowckweggqyuoo.xyz^
@@ -1480724,7 +1480721,6 @@ butikksoslo.com^
 ||amanahtotokeren.uk.com^
 ||amanahtotolust.us.com^
 ||amanlay.org^
-||amarta89.org^
 ||amati.org.uk^
 ||amav5d.org^
 ||amazom.my^
@@ -1480738,14 +1480734,10 @@ butikksoslo.com^
 ||americanclayworks.com^
 ||americasnurse.com^
 ||amigo.mexicocentral.cloudapp.azure.com^
-||amin90.org^
 ||amirieh.ir^
 ||amm-frosty.lol^
-||amor76.com^
 ||amorimcoutinho.com.br^
 ||amosolutions.xyz^
-||amoy323.org^
-||ampelbet.org^
 ||amper888.net^
 ||ampfrr.shop-lipogummy.com^
 ||amphionforum.com^
@@ -1482106,7 +1482098,6 @@ butikksoslo.com^
 ||cho4uj96.bet303iran.org^
 ||chocolatemilf.fun^
 ||chocolaterie-gayraud.live^
-||choi-co-caro-di.netlify.app^
 ||choufernews.com^
 ||christopherandcojewelry.com^
 ||chronicle5-diachiha.digital^
@@ -1482431,7 +1482422,6 @@ butikksoslo.com^
 ||creativemind.website^
 ||creativex5.cc^
 ||creator.cutehair.com^
-||creditofiel.com^
 ||creepersandcupcakes.com^
 ||crehmoqz.bekabet.casino^
 ||crestmarkhq.com^
@@ -1482674,7 +1482664,6 @@ butikksoslo.com^
 ||datasurge-bot.info^
 ||datasurge-bot.online^
 ||datasurge-bot.store^
-||dav88.org^
 ||davalnd.top^
 ||davidameyer.com^
 ||davidsprinklerrepair.com^
@@ -1482807,7 +1482796,6 @@ butikksoslo.com^
 ||dgvrvb.healthfoodzone.com^
 ||dgxbf5rv.onexfa.com^
 ||dhaafy3l.thevallartasrestaurants.com^
-||dhawa.net^
 ||dhdhro456.gleeze.com^
 ||dheya.dheya.workers.dev^
 ||dhig.logiccascade.top^
@@ -1482820,7 +1482808,6 @@ butikksoslo.com^
 ||dhwmtu.icu^
 ||dhzbii.usa--echoxen.com^
 ||diabetesandendocrineinstitute.org^
-||diariodeestoicos.com^
 ||dice.1467dd4e407bdff28460ad05765f04e0.workers.dev^
 ||dickfpg.mgfurnituretampa.com^
 ||diddyparty.click^
@@ -1482864,7 +1482851,6 @@ butikksoslo.com^
 ||diyr2bnty7iktyxfd4kz65uigcfappjvux73dpgkkeocp3fmlgnuzyyd.onion^
 ||diyt2xb5.blooddarmor.com^
 ||dj-vide.be^
-||djbandcamp.com^
 ||djbpmstudio.com^
 ||djdfav.villas-restaurant.com^
 ||djeffker.cloud^
@@ -1483225,6 +1483211,7 @@ butikksoslo.com^
 ||edhabqne.taktikkbet.com^
 ||edheqw.eng--keyslimdrops.com^
 ||edit.wiwgf.workers.dev^
+||editorajocum.com^
 ||edixil2z.healthfoodzone.com^
 ||edmon.engineering^
 ||edrazzzm-30939.portmap.host^
@@ -1483249,7 +1483236,6 @@ butikksoslo.com^
 ||efesg5.space^
 ||efev6d2j.bossbeyvip3.xyz^
 ||effgtty.ar888starz.bet^
-||eflower.vn^
 ||efunmilowoonline.top^
 ||egbofo.jamjahani.cash^
 ||egg-crusade.com^
@@ -1483329,7 +1483315,6 @@ butikksoslo.com^
 ||embalafacil.es^
 ||emberhaven.cfd^
 ||embermeshnode.florenth.garden^
-||embi-translations.com^
 ||embvx.hazaratbet.bet^
 ||emdnfl2fv32jhssxcbxlo6dzg2at4d7qbw2md6inz63qzdfgyln5cwyd.onion^
 ||emeraldyachtship.com^
@@ -1483400,7 +1483385,6 @@ butikksoslo.com^
 ||encorenetwork.org^
 ||encryption5hadow.digital^
 ||endorse8767.lrndn.workers.dev^
-||endoscopicsleevegastroplasty.co.nz^
 ||ener--flow.com^
 ||enerflaw.us^
 ||energedia.com^
@@ -1483514,7 +1483498,6 @@ butikksoslo.com^
 ||eoubkysl.psgnewsiran.com^
 ||eoy6mamg.bettrend.vip^
 ||epal.jadoou.lol^
-||epcinstalls.com^
 ||epe20s1q.behtarin-site-shartbandi.com^
 ||epexecutivecoaching.it.com^
 ||epicspoon.com^
@@ -1484602,7 +1484585,6 @@ butikksoslo.com^
 ||grove-kaee-j4jgh.lol^
 ||grove-satin.com^
 ||growpactkenya.com^
-||growplaycreateot.com.au^
 ||growthflo.ima8invika.garden^
 ||grs-50-250.ru^
 ||grupodecoraegido.com^
@@ -1485004,7 +1484986,6 @@ butikksoslo.com^
 ||htftvttj.1xyek.net^
 ||htk.arizonafamilylawfirm.com^
 ||htro.site-shartbandi-khareji.com^
-||htxvanthanhphat.vn^
 ||hu406sua.ozabet.promo^
 ||huangqing.net^
 ||hub4.cdndock.click^
@@ -1485281,7 +1485262,6 @@ butikksoslo.com^
 ||indoggalpha.space^
 ||indoslotride.icu^
 ||indoslots.click^
-||indotranshome.net.id^
 ||ineditas.top^
 ||inelloelectric.com^
 ||infiht.biz^
@@ -1486521,7 +1486501,6 @@ butikksoslo.com^
 ||lunarnoapfleon.pro^
 ||lunarwaveunit.grovessa.garden^
 ||lunazh.ec-sky.click^
-||lunchlinkwp.csgofinland.fi^
 ||lunza.store^
 ||luqiuid91.com^
 ||lurxrx.spirosnet.com^
@@ -1486671,7 +1486650,6 @@ butikksoslo.com^
 ||malekos.pro^
 ||malekras.pro^
 ||malenko.net^
-||maleon.rf.gd^
 ||maletoks.pro^
 ||maletosr.world^
 ||mallaak.mom^
@@ -1487243,7 +1487221,6 @@ butikksoslo.com^
 ||nana-market.com^
 ||nanacccoz.hopto.org^
 ||nandhini-pearl.in^
-||napuhanci-skocko.com^
 ||naqsigxg.masaelmohandesi.xyz^
 ||nasilgidicem.com^
 ||natachalockwood.com^
@@ -1488807,7 +1488784,6 @@ butikksoslo.com^
 ||radiant7path.petalune.garden^
 ||radiantprospera.digital^
 ||radio-legitdown.digital^
-||radiosandviken.se^
 ||raerazl.abcdbro.com^
 ||rafastandfurious.es^
 ||raft.asyoulike.nyc^
@@ -1489090,14 +1489066,11 @@ butikksoslo.com^
 ||rockytomholland.casacam.net^
 ||rodscones.com^
 ||rofsaw.snaptigen.com^
-||rogersroaddental.ca^
 ||roland.uscourt.online^
 ||roljpcp.hectortm-plumbing.com^
 ||romance.aasya.workers.dev^
 ||rooertson.top^
 ||rosebiel.com^
-||roselandhotel.com^
-||roselinebailly.com^
 ||rosierclub.online^
 ||roster.mk^
 ||roswell.inhumanencounters.org^
@@ -1489306,7 +1489279,6 @@ butikksoslo.com^
 ||satinett.pics^
 ||satta-king-11.site^
 ||satyavijayi.com^
-||save-money-explore-future.netlify.app^
 ||savelogs.ooguy.com^
 ||sawiahig.lol^
 ||sax166rh.funkboi.com^
@@ -1489644,7 +1489616,6 @@ butikksoslo.com^
 ||skoch-wif67.in^
 ||skugdro.en-usa-bpzone.com^
 ||skullcode1.myddns.me^
-||skullriders.com.br^
 ||sky.dolcefantasia.us^
 ||skynet1488.mywire.org^
 ||skynetdabest.linkpc.net^
@@ -1489891,7 +1489862,6 @@ butikksoslo.com^
 ||staffchest.cc^
 ||stafflistings254654.info^
 ||stage-cat.dev-process.work^
-||staging.lisadegen.de^
 ||stanfords.edu.pl^
 ||stanrdardreserve.xyz^
 ||starelementrestoration.com^
@@ -1489923,7 +1489893,6 @@ butikksoslo.com^
 ||steel-evar-yes-valence.digital^
 ||steelsupplier.in^
 ||stek-moldova.com^
-||stellalellouche-psychotherapie.fr^
 ||stellar-sync.to^
 ||stellar5bit.petalune.garden^
 ||stenchmaxx.study^
@@ -1489934,7 +1489903,6 @@ butikksoslo.com^
 ||stfgfw.drubenginecologo.com^
 ||sth4xz5f.pacificcrestforaging.com^
 ||stickcloth.xyz^
-||stiltzfranchise.com^
 ||stnltenberg.lol^
 ||sto.1001gacor.org^
 ||stoneaged.ddns.net^
@@ -1490084,7 +1490052,6 @@ butikksoslo.com^
 ||sync4logicway.nexo2ran.bet^
 ||sync8bergzeit.exmeshlogic.garden^
 ||syncgrab.cc^
-||synchro-vasq.unidermaperu.com^
 ||synctime.australiaeast.cloudapp.azure.com^
 ||synergysurveys.online^
 ||synnfjellporten.no.datasenter.no^
@@ -1490243,7 +1490210,6 @@ butikksoslo.com^
 ||teaspor.cloud^
 ||tech0204vercelapp.vercel.app^
 ||techcontrol-lg.ru^
-||techieblogging.com^
 ||technobrando.com^
 ||technocalfindersda.bounceme.net^
 ||techwizzardz.com^
@@ -1490323,7 +1490289,6 @@ butikksoslo.com^
 ||thegrillbible.com^
 ||thegrillinglab.com^
 ||thehakevent.net^
-||theoptimaemhltd.com^
 ||thepowersofconnection.com^
 ||therippleeffectcollc.com^
 ||theriveroaks1603.com^
@@ -1490371,7 +1490336,6 @@ butikksoslo.com^
 ||tilt.wiwgf.workers.dev^
 ||time.austriaeast.cloudapp.azure.com^
 ||timecommittee.space^
-||timenews247.com^
 ||timesync.westus2.cloudapp.azure.com^
 ||timpwpomohungn.site^
 ||tinitrol.us^
@@ -1491165,7 +1491129,6 @@ butikksoslo.com^
 ||vote-lido.finance^
 ||vote-markets.com^
 ||votes-flaregovernance.com^
-||votetirrell.com^
 ||voting-unipeg.art^
 ||votings-etherfi.xyz^
 ||voucher-01-static.com^
@@ -1491362,7 +1491325,6 @@ butikksoslo.com^
 ||webdocusign.viewportal.es^
 ||webdot.ddns.net^
 ||webexpress.cl^
-||webfischerei.de^
 ||webflare.beer^
 ||webfloweu.com^
 ||webforq.cc^
@@ -1491765,7 +1491727,6 @@ butikksoslo.com^
 ||www.local7.it^
 ||www.manazel-altareek.infinityfreeapp.com^
 ||www.marvelousnpinjector.com^
-||www.meizoun.it^
 ||www.mfmni.shop^
 ||www.milikikasricleanersandmovers.co.ke^
 ||www.mountpharma.com^
@@ -1491832,7 +1491793,6 @@ butikksoslo.com^
 ||www.sphuatomotivebacku.com^
 ||www.sphuatomotivebacku1.com^
 ||www.stlghana.com^
-||www.strappete.it^
 ||www.streetculture.nu^
 ||www.stuf5-qqrange1.net^
 ||www.sxrust.com^
@@ -1491878,7 +1491838,6 @@ butikksoslo.com^
 ||www.xmmtbxbackup2.com^
 ||www.xmmtbxbackup3.com^
 ||www.xmmtbxbackup4.com^
-||www.yaliistanbul.com^
 ||www.yinboxops.co^
 ||www.yuceldds.com^
 ||www.zavixaro.shop^
