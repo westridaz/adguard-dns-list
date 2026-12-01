@@ -347,6 +347,301 @@
             "type": "adblock"
         },
         {
+            "name": "Westridaz allowlist/custom/cdn/akamai.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/akamai.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/aliexpress.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/aliexpress.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/amazon.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/amazon.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/buffer.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/buffer.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/cloudflare.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/cloudflare.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/embedly.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/embedly.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/fastly.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/fastly.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/https-everywhere.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/https-everywhere.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/jsdelivr.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/jsdelivr.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/optimizely.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/optimizely.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/runescape.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/runescape.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/woopic.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/woopic.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/dns/akadns.txt",
+            "source": ".compiler-inputs/allowlist/custom/dns/akadns.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/dns/no-ip.txt",
+            "source": ".compiler-inputs/allowlist/custom/dns/no-ip.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/government/fr.txt",
+            "source": ".compiler-inputs/allowlist/custom/government/fr.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/adobe.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/adobe.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/amazon.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/amazon.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/apple.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/apple.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/ccm.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/ccm.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/coinbase.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/coinbase.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/debian.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/debian.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/disney-plus.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/disney-plus.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/dropbox.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/dropbox.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/facebook.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/facebook.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/giphy.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/giphy.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/github.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/github.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/google.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/google.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/gravatar.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/gravatar.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/groupeseb.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/groupeseb.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/ipify.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/ipify.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/jeux-video-com.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/jeux-video-com.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/lets-encrypt.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/lets-encrypt.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/linkedin.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/linkedin.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/microsoft.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/microsoft.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/mozilla.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/mozilla.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/netflix.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/netflix.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/nintendo.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/nintendo.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/nvidia.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/nvidia.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/pinterest.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/pinterest.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/placeholder.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/placeholder.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/playstation.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/playstation.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/plex.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/plex.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/reddit.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/reddit.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/rockstargames.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/rockstargames.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/salesforce.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/salesforce.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/samsung.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/samsung.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/snapchat.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/snapchat.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/soundcloud.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/soundcloud.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/spotify.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/spotify.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/streamelements.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/streamelements.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/ted.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/ted.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/twitter.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/twitter.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/ubisoft.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/ubisoft.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/whatsapp.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/whatsapp.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/wikimedia.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/wikimedia.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/wordpress.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/wordpress.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/xiaomi.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/xiaomi.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/services/youtube.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/youtube.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/url-shorteners.txt",
+            "source": ".compiler-inputs/allowlist/custom/url-shorteners.txt.txt",
+            "type": "adblock"
+        },
+        {
             "name": "External allowlist: https://raw.githubusercontent.com/GoodnessJSON/PiHole-Whitelist/refs/heads/master/lists/whitelist.txt",
             "source": ".compiler-inputs/external-allowlist/02c279ace75f2d7651e6d6a7255c12d00a599b00bb6e2e7855d3089a61582e39.txt",
             "type": "adblock"
