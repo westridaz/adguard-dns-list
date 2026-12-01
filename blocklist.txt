@@ -10,7 +10,7 @@
 ! Unique rules: 292,821
 ! Duplicate rules: 0
 ! Sources: 63
-! Last modified: 2026-12-01 17:03:22 CET
+! Last modified: 2026-12-01 17:04:27 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
