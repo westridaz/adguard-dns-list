@@ -3,14 +3,14 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 1,656,861
-! Total blocking rules: 1,658,432
+! Total blocked domains: 1,656,862
+! Total blocking rules: 1,658,433
 ! Total allowlist rules: 3,249
-! Total rules: 1,661,681
-! Unique rules: 1,661,681
+! Total rules: 1,661,682
+! Unique rules: 1,661,682
 ! Duplicate rules: 0
 ! Sources: 80
-! Last modified: 2026-12-01 10:19:15 CET
+! Last modified: 2026-12-01 10:23:24 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -4606,6 +4606,7 @@ CV-4923
 ||angrilybefore.com^
 ||aroundsadly.com^
 ||aroundveinfixed.com^
+||artisticspice.pro^
 ||ash.automobile-catalog.com^
 ||asloader.merkur.de^
 ||asloader.tz.de^
@@ -4638,6 +4639,7 @@ CV-4923
 ||bravealto.com^
 ||brightrock.pro^
 ||browseteriyaki.com^
+||buffaloviolet.com^
 ||buticksplurge.com^
 ||butwhereverhabit.com^
 ||calmantler.com^
@@ -4665,6 +4667,7 @@ CV-4923
 ||crazychime.com^
 ||css-load.com^
 ||cuddlyruddy.com^
+||curiousbath.biz^
 ||curryheroine.com^
 ||d133n8jka28gzu.cloudfront.net^
 ||d37j8pfxu2iogi.cloudfront.net^
@@ -4835,6 +4838,7 @@ CV-4923
 ||loader.woxikon.se^
 ||longpsst.com^
 ||lovelyaura.info^
+||lovelycoast.pro^
 ||madoverpricey.com^
 ||magicalblouse.com^
 ||mashsedately.com^
@@ -4912,6 +4916,7 @@ CV-4923
 ||rigidlyhefty.com^
 ||ringwhen.com^
 ||ring.worldhistory.org^
+||robustbike.mobi^
 ||rogerouch.com^
 ||roundvast.com^
 ||rundowndeep.com^
@@ -623390,7 +623395,6 @@ localhost
 ||arthygeo.info^
 ||articspastore.com^
 ||articulatebreak.net^
-||artisticspice.pro^
 ||artistperhapscomfort.com^
 ||artmaxim.ru^
 ||artmusic.dk^
@@ -626854,7 +626858,6 @@ localhost
 ||curablehastilykoala.com^
 ||curaemocional.pt^
 ||curiescores.com^
-||curiousbath.biz^
 ||curledhexagrampatio.com^
 ||curlyhomes.com^
 ||curral.london^
@@ -634257,7 +634260,6 @@ localhost
 ||lovegg.club^
 ||loveiswe.net^
 ||loveju.net^
-||lovelycoast.pro^
 ||lovelycursve.com^
 ||lovelyinduced.com^
 ||loveonpurpose.com^
@@ -638984,7 +638986,6 @@ localhost
 ||roblox.tg^
 ||robmillerinjurylawyer.com^
 ||robocanvas.com^
-||robustbike.mobi^
 ||roccads.de^
 ||rochestercontemporary.org^
 ||rochestertrend.com^
