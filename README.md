@@ -62,16 +62,16 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Blocked domains</td><td align="right">1,487,854</td></tr>
-<tr><td>Blocking rules</td><td align="right">1,489,425</td></tr>
+<tr><td>Blocked domains</td><td align="right">1,656,861</td></tr>
+<tr><td>Blocking rules</td><td align="right">1,658,432</td></tr>
 <tr><td>Exception rules</td><td align="right">3,249</td></tr>
-<tr><td>Total rules</td><td align="right">1,492,674</td></tr>
-<tr><td>Unique rules</td><td align="right">1,492,674</td></tr>
+<tr><td>Total rules</td><td align="right">1,661,681</td></tr>
+<tr><td>Unique rules</td><td align="right">1,661,681</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
 <tr><td>Sources</td><td align="right">80</td></tr>
-<tr><td>File size</td><td align="right">31.35 MiB</td></tr>
+<tr><td>File size</td><td align="right">34.76 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 02:55:53 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 10:19:15 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -89,14 +89,14 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 </thead>
 <tbody>
 <tr><td>Previous blocking rules</td><td align="right">1,489,425</td></tr>
-<tr><td>Current blocking rules</td><td align="right">1,489,425</td></tr>
-<tr><td>Added rules</td><td align="right">+0</td></tr>
-<tr><td>Removed rules</td><td align="right">-0</td></tr>
-<tr><td>Net change</td><td align="right">+0</td></tr>
+<tr><td>Current blocking rules</td><td align="right">1,658,432</td></tr>
+<tr><td>Added rules</td><td align="right">+179,341</td></tr>
+<tr><td>Removed rules</td><td align="right">-10,334</td></tr>
+<tr><td>Net change</td><td align="right">+169,007</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">38</td></tr>
+<tr><td>Historical records</td><td align="right">39</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
