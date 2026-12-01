@@ -3,14 +3,14 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 289,730
-! Total blocking rules: 289,733
+! Total blocked domains: 289,729
+! Total blocking rules: 289,732
 ! Total allowlist rules: 3,093
-! Total rules: 292,826
-! Unique rules: 292,826
+! Total rules: 292,825
+! Unique rules: 292,825
 ! Duplicate rules: 0
 ! Sources: 69
-! Last modified: 2026-12-01 17:17:10 CET
+! Last modified: 2026-12-01 17:18:09 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -278013,7 +278013,6 @@
 ||jetbt7.online^
 ||jetbt8.online^
 ||jetbt9.online^
-||jetform.football^
 ||jetsurfch.com^
 ||jeuxdedragonballz.net^
 ||jewelsthecelebrant.com^
