@@ -3,14 +3,14 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 2,220,657
-! Total blocking rules: 2,220,766
+! Total blocked domains: 2,220,660
+! Total blocking rules: 2,220,769
 ! Total allowlist rules: 3,477
-! Total rules: 2,224,243
-! Unique rules: 2,224,243
+! Total rules: 2,224,246
+! Unique rules: 2,224,246
 ! Duplicate rules: 0
 ! Sources: 139
-! Last modified: 2026-12-01 19:33:16 CET
+! Last modified: 2026-12-01 19:49:16 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -375779,6 +375779,7 @@
 ||apk.obwhatsappdownload.com^
 ||apk.whatsplus.online^
 ||apk.whatsplusdownload.com^
+||apk.yxyunxigu.casa^
 ||aplustools.biz^
 ||aplustowingmn.com^
 ||apmlandscaping.com^
@@ -388251,6 +388252,7 @@
 ||potassium.vitacocoyougolocobecauseyouaresodamndeliciocobarampam.st^
 ||potassium1.vitacocoyougolocobecauseyouaresodamndeliciocobarampam.st^
 ||potassium2.vitacocoyougolocobecauseyouaresodamndeliciocobarampam.st^
+||potelka.potelka.com^
 ||potpb963.fubet24.net^
 ||poukazy.wellness-dablice.cz^
 ||pounddose.top^
@@ -395658,12 +395660,11 @@
 ||muniebiz.com^
 ||nagl.com.pg^
 ||nkrnl.cfd^
-||sajrtjcd.xyz^
-||sear-metall.de^
 ||vampstlr.xyz^
 ||visam.info^
 ||watchwithme.io^
 ||www.studiologosstp.it^
+||yektamehr.com^
 ||thirstacock.com^
 ||gujratiniduli.rest^
 ||contuselegator.com^
@@ -398504,6 +398505,7 @@
 ||entoticunaflowretape.qpon^
 ||entrapsviands.cyou^
 ||entwinepesach.cfd^
+||enugvpntagmgx.online^
 ||enuringunarmsunride.cfd^
 ||envayecyder.com^
 ||enviromentalspace.cyou^
@@ -404153,6 +404155,7 @@
 ||zanderaswirl.com^
 ||zanderschouser.cfd^
 ||zatrzmvlegbgu.website^
+||zdpbvsezywfvo.online^
 ||zduwgpvfgvhqm.space^
 ||zdwmrsvnpaykb.space^
 ||zdyvbnxbbmuct.site^
