@@ -31,7 +31,7 @@ async function loadStats() {
     });
     const localTimestamp = formatAmsterdamTimestamp(stats.last_updated);
     byId('data-status').textContent = 'Latest published statistics · ' +
-      (localTimestamp ? `${localTimestamp} (${stats.last_updated})` : stats.last_updated || 'Timestamp unavailable');
+      (localTimestamp || stats.last_updated || 'Timestamp unavailable');
     const version = encodeURIComponent(stats.last_updated || Date.now());
     byId('growth').src = raw + 'assets/blocklist-growth.svg?v=' + version;
     byId('changes').src = raw + 'assets/compilation-changes.svg?v=' + version;
