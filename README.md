@@ -68,10 +68,10 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><td>Total rules</td><td align="right">292,825</td></tr>
 <tr><td>Unique rules</td><td align="right">292,825</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Sources</td><td align="right">69</td></tr>
+<tr><td>Sources</td><td align="right">106</td></tr>
 <tr><td>File size</td><td align="right">6.29 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 17:18:09 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 17:22:03 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -88,15 +88,15 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">289,733</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">289,732</td></tr>
 <tr><td>Current blocking rules</td><td align="right">289,732</td></tr>
 <tr><td>Added rules</td><td align="right">+0</td></tr>
-<tr><td>Removed rules</td><td align="right">-1</td></tr>
-<tr><td>Net change</td><td align="right">-1</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+0</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">54</td></tr>
+<tr><td>Historical records</td><td align="right">55</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -122,7 +122,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 69** · **Private: 2** · **Public: 24** · **External blocklists: 27** · **External allowlists: 16**
+**Total sources: 106** · **Private: 2** · **Public: 61** · **External blocklists: 27** · **External allowlists: 16**
 
 ### 🔒 Private Sources
 
@@ -158,6 +158,43 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Westridaz allowlist/custom/services/ccm.txt | adblock | [View source](allowlist/custom/services/ccm.txt) |
 | Westridaz allowlist/custom/services/coinbase.txt | adblock | [View source](allowlist/custom/services/coinbase.txt) |
 | Westridaz allowlist/custom/services/debian.txt | adblock | [View source](allowlist/custom/services/debian.txt) |
+| Westridaz allowlist/custom/services/disney-plus.txt | adblock | [View source](allowlist/custom/services/disney-plus.txt) |
+| Westridaz allowlist/custom/services/dropbox.txt | adblock | [View source](allowlist/custom/services/dropbox.txt) |
+| Westridaz allowlist/custom/services/facebook.txt | adblock | [View source](allowlist/custom/services/facebook.txt) |
+| Westridaz allowlist/custom/services/giphy.txt | adblock | [View source](allowlist/custom/services/giphy.txt) |
+| Westridaz allowlist/custom/services/github.txt | adblock | [View source](allowlist/custom/services/github.txt) |
+| Westridaz allowlist/custom/services/google.txt | adblock | [View source](allowlist/custom/services/google.txt) |
+| Westridaz allowlist/custom/services/gravatar.txt | adblock | [View source](allowlist/custom/services/gravatar.txt) |
+| Westridaz allowlist/custom/services/groupeseb.txt | adblock | [View source](allowlist/custom/services/groupeseb.txt) |
+| Westridaz allowlist/custom/services/ipify.txt | adblock | [View source](allowlist/custom/services/ipify.txt) |
+| Westridaz allowlist/custom/services/jeux-video-com.txt | adblock | [View source](allowlist/custom/services/jeux-video-com.txt) |
+| Westridaz allowlist/custom/services/lets-encrypt.txt | adblock | [View source](allowlist/custom/services/lets-encrypt.txt) |
+| Westridaz allowlist/custom/services/linkedin.txt | adblock | [View source](allowlist/custom/services/linkedin.txt) |
+| Westridaz allowlist/custom/services/microsoft.txt | adblock | [View source](allowlist/custom/services/microsoft.txt) |
+| Westridaz allowlist/custom/services/mozilla.txt | adblock | [View source](allowlist/custom/services/mozilla.txt) |
+| Westridaz allowlist/custom/services/netflix.txt | adblock | [View source](allowlist/custom/services/netflix.txt) |
+| Westridaz allowlist/custom/services/nintendo.txt | adblock | [View source](allowlist/custom/services/nintendo.txt) |
+| Westridaz allowlist/custom/services/nvidia.txt | adblock | [View source](allowlist/custom/services/nvidia.txt) |
+| Westridaz allowlist/custom/services/pinterest.txt | adblock | [View source](allowlist/custom/services/pinterest.txt) |
+| Westridaz allowlist/custom/services/placeholder.txt | adblock | [View source](allowlist/custom/services/placeholder.txt) |
+| Westridaz allowlist/custom/services/playstation.txt | adblock | [View source](allowlist/custom/services/playstation.txt) |
+| Westridaz allowlist/custom/services/plex.txt | adblock | [View source](allowlist/custom/services/plex.txt) |
+| Westridaz allowlist/custom/services/reddit.txt | adblock | [View source](allowlist/custom/services/reddit.txt) |
+| Westridaz allowlist/custom/services/rockstargames.txt | adblock | [View source](allowlist/custom/services/rockstargames.txt) |
+| Westridaz allowlist/custom/services/salesforce.txt | adblock | [View source](allowlist/custom/services/salesforce.txt) |
+| Westridaz allowlist/custom/services/samsung.txt | adblock | [View source](allowlist/custom/services/samsung.txt) |
+| Westridaz allowlist/custom/services/snapchat.txt | adblock | [View source](allowlist/custom/services/snapchat.txt) |
+| Westridaz allowlist/custom/services/soundcloud.txt | adblock | [View source](allowlist/custom/services/soundcloud.txt) |
+| Westridaz allowlist/custom/services/spotify.txt | adblock | [View source](allowlist/custom/services/spotify.txt) |
+| Westridaz allowlist/custom/services/streamelements.txt | adblock | [View source](allowlist/custom/services/streamelements.txt) |
+| Westridaz allowlist/custom/services/ted.txt | adblock | [View source](allowlist/custom/services/ted.txt) |
+| Westridaz allowlist/custom/services/twitter.txt | adblock | [View source](allowlist/custom/services/twitter.txt) |
+| Westridaz allowlist/custom/services/ubisoft.txt | adblock | [View source](allowlist/custom/services/ubisoft.txt) |
+| Westridaz allowlist/custom/services/whatsapp.txt | adblock | [View source](allowlist/custom/services/whatsapp.txt) |
+| Westridaz allowlist/custom/services/wikimedia.txt | adblock | [View source](allowlist/custom/services/wikimedia.txt) |
+| Westridaz allowlist/custom/services/wordpress.txt | adblock | [View source](allowlist/custom/services/wordpress.txt) |
+| Westridaz allowlist/custom/services/xiaomi.txt | adblock | [View source](allowlist/custom/services/xiaomi.txt) |
+| Westridaz allowlist/custom/services/youtube.txt | adblock | [View source](allowlist/custom/services/youtube.txt) |
 | Westridaz allowlist/custom/url-shorteners.txt | adblock | [View source](allowlist/custom/url-shorteners.txt) |
 
 <details>
