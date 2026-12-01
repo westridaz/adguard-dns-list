@@ -28,6 +28,6 @@ header = [
 compiler_line = next((line for line in lines
                       if line.startswith('! Compiled by @adguard/hostlist-compiler ')), None)
 if compiler_line:
-    header.append(compiler_line)
+    header.extend(['!', compiler_line, '!'])
 (root / 'allowlist.txt').write_text('\n'.join(header + [''] + rules) + '\n', encoding='utf-8')
 print(f'Exported {len(rules):,} exception rules with matching metadata.')
