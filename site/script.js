@@ -3,6 +3,20 @@ const repo = 'https://github.com/westridaz/adguard-dns-list';
 const raw = 'https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/';
 const byId = id => document.getElementById(id);
 const numberFormat = new Intl.NumberFormat('en-US');
+// Format the published UTC timestamp in Amsterdam, including daylight saving time.
+function formatAmsterdamTimestamp(value) {
+  if (typeof value !== 'string') return null;
+  const match = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2}) UTC$/.exec(value);
+  const date = new Date(match ? `${match[1]}T${match[2]}Z` : value);
+  if (!Number.isFinite(date.getTime()) || (!match && !/(?:Z|[+-]\d{2}:\d{2})$/i.test(value))) return null;
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Amsterdam', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23', timeZoneName: 'shortOffset'
+  }).formatToParts(date);
+  const p = Object.fromEntries(parts.map(({type, value}) => [type, value]));
+  const zone = p.timeZoneName === 'GMT+2' ? 'CEST' : p.timeZoneName === 'GMT+1' ? 'CET' : p.timeZoneName;
+  return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}:${p.second} ${zone}`;
+}
 async function getJSON(path) {
   const response = await fetch(raw + path, {cache: 'no-store', credentials: 'omit'});
   if (!response.ok) throw new Error('Public data unavailable');
@@ -15,7 +29,9 @@ async function loadStats() {
       const value = stats[node.dataset.stat];
       node.textContent = typeof value === 'number' ? numberFormat.format(value) : typeof value === 'string' ? value : '—';
     });
-    byId('data-status').textContent = 'Latest published statistics · ' + (stats.last_updated || 'Timestamp unavailable');
+    const localTimestamp = formatAmsterdamTimestamp(stats.last_updated);
+    byId('data-status').textContent = 'Latest published statistics · ' +
+      (localTimestamp ? `${localTimestamp} (${stats.last_updated})` : stats.last_updated || 'Timestamp unavailable');
     const version = encodeURIComponent(stats.last_updated || Date.now());
     byId('growth').src = raw + 'assets/blocklist-growth.svg?v=' + version;
     byId('changes').src = raw + 'assets/compilation-changes.svg?v=' + version;
