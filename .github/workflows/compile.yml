@@ -10,6 +10,7 @@ on:
         type: boolean
   schedule:
     - cron: '15 3 * * *'
+      timezone: 'Europe/Amsterdam'
   push:
     branches:
       - main
@@ -46,112 +47,139 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
-
-      - name: Check required files
-        run: |
-          echo "Repository: $GITHUB_REPOSITORY"
-          echo "Branch: $GITHUB_REF_NAME"
-          test -f source-settings.json
-          test -f package.json
-          test -f package-lock.json
-          test -f scripts/generate_config.py
-          test -f scripts/statistics.py
-          test -f scripts/check_sources.py
-          test -f scripts/safety.py
-          test -f scripts/graphs.py
-          test -f scripts/download_private_sources.py
-          test -f scripts/export_allowlist.py
-
-      - name: Generate configuration from lists
-        run: |
-          python3 scripts/generate_config.py
-          test -s "$CONFIG_FILE"
+        with:
+          ref: main
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
           node-version: '24'
 
-      - name: Validate configuration
-        run: |
-          python3 -m json.tool "$CONFIG_FILE" > /dev/null
-          python3 -m json.tool package.json > /dev/null
-          python3 -m json.tool source-settings.json > /dev/null
-
-      - name: Download authenticated sources
+      - name: Compile and publish with bounded retries
+        shell: bash
         env:
           THREATFOX: ${{ secrets.THREATFOX }}
           URLHAUS_ABUSE: ${{ secrets.URLHAUS_ABUSE }}
-        run: python3 scripts/download_private_sources.py
-
-      - name: Check blocklist sources
-        run: python3 scripts/check_sources.py
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Verify dependencies
         run: |
-          npm ls ajv jsonpointer lodash --all
-          test -x node_modules/.bin/hostlist-compiler
+          set -euo pipefail
+          threatfox_secret="$THREATFOX"
+          urlhaus_secret="$URLHAUS_ABUSE"
+          unset THREATFOX URLHAUS_ABUSE
 
-      - name: Security audit
-        run: npm audit --audit-level=moderate
-
-      - name: Compile blocklist
-        run: npm run compile
-
-      - name: Verify output
-        run: |
-          test -s "$OUTPUT_FILE"
-          grep -q '^||' "$OUTPUT_FILE"
-
-      - name: Verify duplicates and generate statistics
-        run: python3 scripts/statistics.py
-
-      - name: Export compiled allowlist
-        run: |
-          python3 scripts/export_allowlist.py
-          test -f allowlist.txt
-
-      - name: Check compilation safety and record history
-        run: python3 scripts/safety.py
-
-      - name: Generate history graphs
-        run: |
-          python3 scripts/graphs.py
-          test -s assets/blocklist-growth.svg
-          test -s assets/compilation-changes.svg
-
-      - name: Verify generated README
-        run: |
-          for placeholder in 'Statistics will appear' 'Sources will appear' 'Changes will appear'; do
-            if grep -Fq "$placeholder" README.md; then
-              echo "::error::README section was not generated: $placeholder"
-              exit 1
-            fi
-          done
-          for marker in STATS_START STATS_END SOURCES_START SOURCES_END CHANGES_START CHANGES_END; do
-            grep -Fq "<!-- $marker -->" README.md
-          done
-          echo "README verification successful."
-          git diff --stat
-
-      - name: Commit and publish
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$CONFIG_FILE" \
-            "$OUTPUT_FILE" \
-            allowlist.txt \
-            statistics.json \
-            history.json \
-            README.md \
-            assets/blocklist-growth.svg \
-            assets/compilation-changes.svg
-          if git diff --cached --quiet; then
-            echo "No changes"
-          else
-            git commit -m "Update DNS blocklist and statistics"
-            git push
-          fi
+
+          for attempt in 1 2 3; do
+            echo "::group::Compilation attempt $attempt of 3"
+            git fetch --no-tags origin refs/heads/main
+            base=$(git rev-parse FETCH_HEAD)
+            git reset --hard "$base"
+            # Only clean disposable compiler inputs, never maintained lists.
+            rm -rf -- .compiler-inputs
+
+            echo 'Check required files'
+            echo "Repository: $GITHUB_REPOSITORY"
+            echo "Branch: $GITHUB_REF_NAME"
+            test -f source-settings.json
+            test -f package.json
+            test -f package-lock.json
+            test -f scripts/generate_config.py
+            test -f scripts/statistics.py
+            test -f scripts/check_sources.py
+            test -f scripts/safety.py
+            test -f scripts/graphs.py
+            test -f scripts/download_private_sources.py
+            test -f scripts/export_allowlist.py
+
+            echo 'Generate configuration from lists'
+            python3 scripts/generate_config.py
+            test -s "$CONFIG_FILE"
+
+            echo 'Validate configuration'
+            python3 -m json.tool "$CONFIG_FILE" > /dev/null
+            python3 -m json.tool package.json > /dev/null
+            python3 -m json.tool source-settings.json > /dev/null
+
+            echo 'Download authenticated sources'
+            THREATFOX="$threatfox_secret" URLHAUS_ABUSE="$urlhaus_secret" python3 scripts/download_private_sources.py
+
+            echo 'Check blocklist sources'
+            python3 scripts/check_sources.py
+
+            echo 'Install dependencies'
+            npm ci
+
+            echo 'Verify dependencies'
+            npm ls ajv jsonpointer lodash --all
+            test -x node_modules/.bin/hostlist-compiler
+
+            echo 'Security audit'
+            npm audit --audit-level=moderate
+
+            echo 'Compile blocklist'
+            npm run compile
+
+            echo 'Verify output'
+            test -s "$OUTPUT_FILE"
+            grep -q '^||' "$OUTPUT_FILE"
+
+            echo 'Verify duplicates and generate statistics'
+            python3 scripts/statistics.py
+
+            echo 'Export compiled allowlist'
+            python3 scripts/export_allowlist.py
+            test -f allowlist.txt
+
+            echo 'Check compilation safety and record history'
+            python3 scripts/safety.py
+
+            echo 'Generate history graphs'
+            python3 scripts/graphs.py
+            test -s assets/blocklist-growth.svg
+            test -s assets/compilation-changes.svg
+
+            echo 'Verify generated README'
+            for placeholder in 'Statistics will appear' 'Sources will appear' 'Changes will appear'; do
+              if grep -Fq "$placeholder" README.md; then
+                echo "::error::README section was not generated: $placeholder"
+                exit 1
+              fi
+            done
+            for marker in STATS_START STATS_END SOURCES_START SOURCES_END CHANGES_START CHANGES_END; do
+              grep -Fq "<!-- $marker -->" README.md
+            done
+            echo "README verification successful."
+            git diff --stat
+
+            git add "$CONFIG_FILE" "$OUTPUT_FILE" allowlist.txt statistics.json history.json README.md assets/blocklist-growth.svg assets/compilation-changes.svg
+            git fetch --no-tags origin refs/heads/main
+            if [[ $(git rev-parse FETCH_HEAD) != "$base" ]]; then
+              echo "::warning::main changed during compilation; rebuilding from latest main."
+            elif git diff --cached --quiet; then
+              echo "No changes"
+              echo "::endgroup::"
+              exit 0
+            else
+              git commit -m "Update DNS blocklist and statistics"
+              if git push origin HEAD:refs/heads/main; then
+                echo "::endgroup::"
+                exit 0
+              fi
+              git fetch --no-tags origin refs/heads/main
+              remote=$(git rev-parse FETCH_HEAD)
+              if [[ "$remote" == "$base" ]]; then
+                echo "::error::Push failed without a concurrent change; check permissions or connectivity."
+                exit 1
+              fi
+              if [[ "$remote" == $(git rev-parse HEAD) ]]; then
+                echo "Commit is already published."
+                echo "::endgroup::"
+                exit 0
+              fi
+              echo "::warning::main advanced during push; rebuilding from latest main."
+            fi
+            echo "::endgroup::"
+          done
+
+          echo "::error::main changed during all three attempts; no stale results published. Start a new run after edits finish."
+          exit 1
