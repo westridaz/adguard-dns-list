@@ -3,14 +3,14 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 2,220,688
-! Total blocking rules: 2,220,797
+! Total blocked domains: 2,220,696
+! Total blocking rules: 2,220,805
 ! Total allowlist rules: 3,477
-! Total rules: 2,224,274
-! Unique rules: 2,224,274
+! Total rules: 2,224,282
+! Unique rules: 2,224,282
 ! Duplicate rules: 0
 ! Sources: 139
-! Last modified: 2026-12-01 18:37:05 CET
+! Last modified: 2026-12-01 19:09:17 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -376722,6 +376722,7 @@
 ||beliefridge.xyz^
 ||belieftrack.cfd^
 ||beliefworks.cfd^
+||beliefworks.xyz^
 ||believedtobeclean.ddns.net^
 ||bellamacho.com^
 ||belldredgingpump.com^
@@ -382482,7 +382483,6 @@
 ||hfl413ch.geotechnictahuni.store^
 ||hfolz.bookdrive.xyz^
 ||hfpfhy7zytroclo.top^
-||hfsdguf.asyabet303.bet^
 ||hftplcnsns.beer^
 ||hfwex7a5.josephmichaelnh.com^
 ||hgbyapzpe.derbi.football^
@@ -382754,7 +382754,6 @@
 ||ht-trading.info^
 ||ht326ul6.hazaratbet.bet^
 ||htbwm97j.en-cardio-slimtea.us^
-||htcpvha.asyabet303.bet^
 ||htfll3q5.1x303.casino^
 ||htftvttj.1xyek.net^
 ||htk.arizonafamilylawfirm.com^
@@ -385316,6 +385315,7 @@
 ||maiden-england.co.uk^
 ||maidstoneremovals.co.uk^
 ||mail-cross3.acilkredi.ch^
+||mail.c1a2.top^
 ||mail.catsec.ink^
 ||mail.cope.st^
 ||mail.coping.ink^
@@ -395741,9 +395741,11 @@
 ||bosfiles.net^
 ||cdhp.mergeps.icu^
 ||chiptune.com^
+||chp.ekkere.icu^
 ||dd.kiptip.icu^
 ||dogedrop.fun^
 ||download.go-xlr.com^
+||fastpkg64.cc^
 ||firo.to^
 ||gboutros.howto.rocks^
 ||gestordeconfort.com^
@@ -398479,6 +398481,7 @@
 ||eggrollharmine.cyou^
 ||eggstraiked.cyou^
 ||egretmuddle.com^
+||ehpqrrixnijpt.website^
 ||ehzxvqyrxydqv.space^
 ||eidolicskinful.cyou^
 ||eijpukrdftqop.website^
@@ -399413,6 +399416,7 @@
 ||hammeroathsecurity.com^
 ||hammingpannam.rest^
 ||hammybashaw.com^
+||handierriley.click^
 ||handierslacksstria.cfd^
 ||handingsekhwanmanjel.cyou^
 ||handsabdal.com^
@@ -400327,6 +400331,7 @@
 ||lifersyoven.qpon^
 ||liftmenaliners.click^
 ||light-meaning.pro^
+||lightheartedcampaign.pro^
 ||likensdeludes.qpon^
 ||lillycaraco.com^
 ||limbaafirekenlore.cyou^
@@ -403256,6 +403261,7 @@
 ||toxaminhones.com^
 ||toxitymugil.cfd^
 ||toytownbriefed.com^
+||tozrjtrurrpwr.space^
 ||tpfoyllqpudvs.space^
 ||tpmr.com^
 ||tracking-aws-5.com^
@@ -403750,6 +403756,7 @@
 ||vitrialennui.cyou^
 ||vitrinaarya.click^
 ||vitritewhutter.com^
+||vivasdunlin.rest^
 ||vivrescomamie.com^
 ||vizardwelder.com^
 ||vjlckfkbcuswo.site^
@@ -404214,6 +404221,7 @@
 ||zitigammondhooti.cyou^
 ||zitternborghi.com^
 ||zitzitsora.cfd^
+||zkutqajlcwvej.online^
 ||zlmzvqoishrcb.store^
 ||zlvxofbqcjavh.space^
 ||znxifrpxsmuak.space^
