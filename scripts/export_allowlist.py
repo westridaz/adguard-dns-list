@@ -1,5 +1,7 @@
 """Export compiled exceptions with consistent, allowlist-specific metadata."""
 import json
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -8,6 +10,8 @@ lines = (root / 'blocklist.txt').read_text(encoding='utf-8').splitlines()
 rules = [line.strip() for line in lines if line.lstrip().startswith('@@')]
 if len(rules) != stats['allowlist_rules'] or len(set(rules)) != len(rules):
     raise SystemExit('Allowlist export does not match verified statistics')
+
+local_updated = datetime.strptime(stats["last_updated"], "%Y-%m-%d %H:%M:%S UTC").replace(tzinfo=timezone.utc).astimezone(ZoneInfo("Europe/Amsterdam")).strftime("%Y-%m-%d %H:%M:%S %Z")
 
 header = [
     '! Title: Westridaz AdGuard DNS Allowlist',
@@ -18,7 +22,7 @@ header = [
     f'! Total rules: {len(rules):,}',
     f'! Unique rules: {len(set(rules)):,}',
     '! Duplicate rules: 0',
-    f"! Last modified: {stats['last_updated']}",
+    f"! Last modified: {local_updated}",
 ]
 # Retain the actual compiler/version comment from the combined list.
 compiler_line = next((line for line in lines

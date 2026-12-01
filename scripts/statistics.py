@@ -6,6 +6,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from html import escape
 from urllib.parse import quote
 
@@ -62,7 +63,9 @@ source_count = len(config["sources"])
 repository = os.environ.get("GITHUB_REPOSITORY", "westridaz/adguard-dns-list")
 server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
 homepage = f"{server}/{repository}"
-updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+now = datetime.now(timezone.utc)
+updated = now.strftime("%Y-%m-%d %H:%M:%S UTC")
+local_updated = now.astimezone(ZoneInfo("Europe/Amsterdam")).strftime("%Y-%m-%d %H:%M:%S %Z")
 
 # Detect compiler version
 compiler = "Unknown"
@@ -81,7 +84,7 @@ header_end = next(
 
 # Remove previously generated metadata
 metadata_prefixes = (
-    "! Homepage:", "! Expires:", "! Total blocked domains:",
+    "! Last modified:", "! Last modified on:", "! Homepage:", "! Expires:", "! Total blocked domains:",
     "! Total blocking rules:", "! Total allowlist rules:",
     "! Total rules:", "! Unique rules:", "! Duplicate rules:", "! Sources:"
 )
@@ -99,7 +102,8 @@ metadata = [
     f"! Total rules: {len(rules):,}",
     f"! Unique rules: {unique_rules:,}",
     f"! Duplicate rules: {duplicate_rules:,}",
-    f"! Sources: {source_count}"
+    f"! Sources: {source_count}",
+    f"! Last modified: {local_updated}"
 ]
 insert_at = next(
     (i + 1 for i, line in enumerate(header)
@@ -160,7 +164,7 @@ section = f"""\
 <tr><td>Sources</td><td align="right">{source_count}</td></tr>
 <tr><td>File size</td><td align="right">{readable_size}</td></tr>
 <tr><td>Compiler</td><td align="right">{escape(compiler)}</td></tr>
-<tr><td>Last updated</td><td align="right">{updated}</td></tr>
+<tr><td>Last updated</td><td align="right">{local_updated}</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
