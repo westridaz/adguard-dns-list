@@ -114,18 +114,26 @@ async function loadSources() {
     byId('source-status').textContent = 'Source information unavailable. See configuration.json on GitHub.';
   }
 }
-byId('copy').addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(byId('subscription').textContent.trim());
-    byId('copy-status').textContent = 'Subscription URL copied.';
-  } catch {
-    const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(byId('subscription'));
-    selection.removeAllRanges();
-    selection.addRange(range);
-    byId('copy-status').textContent = 'URL selected. Press Ctrl+C or Cmd+C to copy.';
-  }
-});
+function bindCopy(buttonId, urlId, statusId) {
+  const button = byId(buttonId);
+  const url = byId(urlId);
+  const status = byId(statusId);
+  if (!button || !url || !status) return;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(url.textContent.trim());
+      status.textContent = 'Subscription URL copied.';
+    } catch {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(url);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'URL selected. Press Ctrl+C or Cmd+C to copy.';
+    }
+  });
+}
+bindCopy('copy', 'subscription', 'copy-status');
+bindCopy('copy-allowlist', 'allowlist-subscription', 'copy-allowlist-status');
 loadStats();
 loadSources();
