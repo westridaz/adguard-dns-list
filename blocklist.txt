@@ -9,8 +9,8 @@
 ! Total rules: 292,826
 ! Unique rules: 292,826
 ! Duplicate rules: 0
-! Sources: 64
-! Last modified: 2026-12-01 17:09:23 CET
+! Sources: 65
+! Last modified: 2026-12-01 17:10:45 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -52,7 +52,6 @@
 @@||ap.spotify.com^$important
 @@||api-global.netflix.com^$important
 @@||api.account.xiaomi.com^$important
-@@||api.amazonvideo.com^$important
 @@||api.coinbase.com^$important
 @@||api.facebook.com^$important
 @@||api.ipify.org^$important
@@ -60,7 +59,6 @@
 @@||api.rlje.net^$important
 @@||api.sbs.com.au^$important
 @@||api.snapchat.com^$important
-@@||api.twitch.tv^$important
 @@||api.xiaomi.com^$important
 @@||app-api.ted.com^$important
 @@||app.chat.global.xiaomi.net^$important
@@ -83,7 +81,6 @@
 @@||assets.adobedtm.com^$important
 @@||astatic.ccmbg.com^$important
 @@||attestation.xboxlive.com^$important
-@@||atv-ext-eu.amazon.com^$important
 @@||audio-ake.spotify.com.edgesuite.net^$important
 @@||authorisation.api.bunnings.com.au^$important
 @@||ax.phobos.apple.com.edgesuite.net^$important
@@ -123,11 +120,8 @@
 @@||clients4.google.com^$important
 @@||clients5.google.com^$important
 @@||clients6.google.com^$important
-@@||cloudfront.net^$important
-@@||cognito-identity.us-east-1.amazonaws.com^$important
 @@||coinbase.com^$important
 @@||community.playstation.net^$important
-@@||compute.amazonaws.com^$important
 @@||connectivitycheck.android.com^$important
 @@||connectivitycheck.gstatic.com^$important
 @@||continuum.dds.microsoft.com^$important
@@ -151,11 +145,9 @@
 @@||def-vef.xboxlive.com^$important
 @@||delivery.mp.microsoft.com^$important
 @@||delivery.vidible.tv^$important
-@@||det-ta-g7g.amazon.com^$important
 @@||detectportal.firefox.com^$important
 @@||dev.virtualearth.net^$important
 @@||developer.salesforce.com^$important
-@@||device-messaging-na.amazon.com^$important
 @@||device-metrics-us-2.amazon.com^$important
 @@||device-metrics-us.amazon.com^$important
 @@||device.auth.xboxlive.com^$important
@@ -233,8 +225,6 @@
 @@||fbcdn-creative-a.akamaihd.net^$important
 @@||fbcdn.net^$important
 @@||firebaselogging-pa.googleapis.com^$important
-@@||fls-eu.amazon.com^$important
-@@||fls-na.amazon.com^$important
 @@||fonts.gstatic.com^$important
 @@||forums.sonarr.tv^$important
 @@||fpdownload.adobe.com^$important
@@ -265,7 +255,6 @@
 @@||i1.ytimg.com^$important
 @@||ichnaea.netflix.com^$important
 @@||image.jeuxvideo.com^$important
-@@||images-amazon.com^$important
 @@||images.pluto.tv^$important
 @@||imagesak.secureserver.net^$important
 @@||img.vidible.tv^$important
@@ -334,7 +323,6 @@
 @@||o1.email.plex.tv^$important
 @@||o2.sg0.plex.tv^$important
 @@||ocsp.apple.com^$important
-@@||ocsp.rootg2.amazontrust.com^$important
 @@||office.com^$important
 @@||office.net^$important
 @@||office365.com^$important
@@ -385,8 +373,6 @@
 @@||s.zkcdn.net^$important
 @@||s1.wp.com^$important
 @@||s2.youtube.com^$important
-@@||s3-eu-west-1.amazonaws.com^$important
-@@||s3.amazonaws.com^$important
 @@||sa.symcb.com^$important
 @@||sbs.com.au^$important
 @@||sbsvodns-vh.akamaihd.net^$important
@@ -445,7 +431,6 @@
 @@||time.samsungcloudsolution.com^$important
 @@||title.auth.xboxlive.com^$important
 @@||title.mgt.xboxlive.com^$important
-@@||todo-ta-g7g.amazon.com^$important
 @@||track.ucas.com^$important
 @@||traffic.libsyn.com^$important
 @@||trafficmanager.net^$important
@@ -461,12 +446,10 @@
 @@||ubi.com^$important
 @@||ubisoft.com^$important
 @@||ui.skype.com^$important
-@@||unagi-na.amazon.com^$important
 @@||updates-http.cdn-apple.com^$important
 @@||updates.cdn-apple.com^$important
 @@||upgrade.scdn.com^$important
 @@||upload.facebook.com^$important
-@@||us-east-1.amazonaws.com^$important
 @@||usgovcloudapi.net^$important
 @@||usgovtrafficmanager.net^$important
 @@||v.firebog.net^$important
@@ -514,7 +497,6 @@
 @@||www.refersion.com^$important
 @@||www.salesforce.com^$important
 @@||www.sbs.com.au^$important
-@@||www.twitch.tv^$important
 @@||www.youtube-nocookie.com^$important
 @@||xbox.ipv6.microsoft.com^$important
 @@||xboxexperiencesprod.experimentation.xboxlive.com^$important
@@ -292821,6 +292803,24 @@
 @@||activate.adobe.com^$important
 @@||omtrdc.net^$important
 @@||mktoresp.com^$important
+@@||api.amazonvideo.com^$important
+@@||fls-eu.amazon.com^$important
+@@||atv-ext-eu.amazon.com^$important
+@@||www.twitch.tv^$important
+@@||api.twitch.tv^$important
+@@||cognito-identity.us-east-1.amazonaws.com^$important
+@@||unagi-na.amazon.com^$important
+@@||ocsp.rootg2.amazontrust.com^$important
+@@||det-ta-g7g.amazon.com^$important
+@@||todo-ta-g7g.amazon.com^$important
+@@||device-messaging-na.amazon.com^$important
+@@||s3-eu-west-1.amazonaws.com^$important
+@@||us-east-1.amazonaws.com^$important
+@@||s3.amazonaws.com^$important
+@@||compute.amazonaws.com^$important
+@@||fls-na.amazon.com^$important
+@@||cloudfront.net^$important
+@@||images-amazon.com^$important
 @@||adf.ly^$important
 @@||www.adf.ly^$important
 @@||bit.ly^$important

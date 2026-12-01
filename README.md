@@ -68,10 +68,10 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><td>Total rules</td><td align="right">292,826</td></tr>
 <tr><td>Unique rules</td><td align="right">292,826</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Sources</td><td align="right">64</td></tr>
+<tr><td>Sources</td><td align="right">65</td></tr>
 <tr><td>File size</td><td align="right">6.29 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 17:09:23 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 17:10:45 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -96,7 +96,7 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">49</td></tr>
+<tr><td>Historical records</td><td align="right">50</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -122,7 +122,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 64** · **Private: 2** · **Public: 19** · **External blocklists: 27** · **External allowlists: 16**
+**Total sources: 65** · **Private: 2** · **Public: 20** · **External blocklists: 27** · **External allowlists: 16**
 
 ### 🔒 Private Sources
 
@@ -153,6 +153,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Westridaz allowlist/custom/dns/akadns.txt | adblock | [View source](allowlist/custom/dns/akadns.txt) |
 | Westridaz allowlist/custom/dns/no-ip.txt | adblock | [View source](allowlist/custom/dns/no-ip.txt) |
 | Westridaz allowlist/custom/services/adobe.txt | adblock | [View source](allowlist/custom/services/adobe.txt) |
+| Westridaz allowlist/custom/services/amazon.txt | adblock | [View source](allowlist/custom/services/amazon.txt) |
 | Westridaz allowlist/custom/url-shorteners.txt | adblock | [View source](allowlist/custom/url-shorteners.txt) |
 
 <details>

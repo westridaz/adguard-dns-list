@@ -422,6 +422,11 @@
             "type": "adblock"
         },
         {
+            "name": "Westridaz allowlist/custom/services/amazon.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/amazon.txt.txt",
+            "type": "adblock"
+        },
+        {
             "name": "Westridaz allowlist/custom/url-shorteners.txt",
             "source": ".compiler-inputs/allowlist/custom/url-shorteners.txt.txt",
             "type": "adblock"
