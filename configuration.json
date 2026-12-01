@@ -265,6 +265,86 @@
             "name": "URLhaus Malware Domains",
             "source": ".compiler-inputs/private/urlhaus.txt",
             "type": "hosts"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/ipfs_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/89824846a2be500b573de220f07d41df450aa970dd3ad10ee80b8a4e560f2c5c.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/linux_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/a08be843730d67838299b919fcaeadebe8f0c26c32e027241a32c0419cb59c98.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/redirectors_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/97049c1275b8ca83979d4b0eff289904c2819e40d72812aef7a6c3c123ca1149.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/remote_access_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/09f4961a02c959f578fe2002a5fea58840626d3cedff223d6a28aeaf144ee291.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Apps/brave_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/3310ccc491c599e497a67c94a98e4578136c19d2599a91c3269a869083b434b0.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Apps/discord_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/4a5900a41258e0a21eb30c66ab0019f88bbeecce68c3bce1eff151b5f931e7ca.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Entertainment/games_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/c2b53c13dad3158877c6dab69985eab4099b91d28671952cd62c3857173ae5af.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Managers/password_managers_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/684b886ba08e5518b95b03f1fd180d1ae25e14ab3348b1cab92af8b14df8c78a.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/apple_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/56f9033523d41887b2849201f1c4132f2ad0ffedbe0939002bd3015e99c3028d.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/microsoft_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/b8d7762a38fb2bcc0b8d8534f72be6474d5a1072ebc027927c0584a2b6c4fb9d.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/mozilla_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/971f85aeb36146ddbfebd8180e264b0c72c5be8bf40f614993db53191125cdb8.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/nvidia_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/6d2f946341f66c008aad6f287a325dd3205b02a7e48056d80db51686a9eea83b.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Shopping/payment_providers_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/7978cebe69a2f535e543527d217760e490983001bedea1437967e0d60825c285.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/cloud_storage_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/c951436224b7554e3e4ad9bfdfbb9049ad37d67f5cebae8bc8236e131b4891f0.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/coding_whitelist.txt",
+            "source": ".compiler-inputs/external-allowlist/56b29ffec9daa1cce492db545f20cbc5ed387407a0d29d365bcc41565752b6ed.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "External allowlist: https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/refs/heads/master/Filters/exceptions.txt",
+            "source": ".compiler-inputs/external-allowlist/f251d93da1322f5ad24d8cbab5330599fce4f4061fe32b32b73785f985d2bbd3.txt",
+            "type": "adblock"
         }
     ],
     "transformations": [

@@ -62,16 +62,16 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Blocked domains</td><td align="right">289,723</td></tr>
-<tr><td>Blocking rules</td><td align="right">289,726</td></tr>
-<tr><td>Exception rules</td><td align="right">3,090</td></tr>
-<tr><td>Total rules</td><td align="right">292,816</td></tr>
-<tr><td>Unique rules</td><td align="right">292,816</td></tr>
+<tr><td>Blocked domains</td><td align="right">289,725</td></tr>
+<tr><td>Blocking rules</td><td align="right">289,728</td></tr>
+<tr><td>Exception rules</td><td align="right">3,093</td></tr>
+<tr><td>Total rules</td><td align="right">292,821</td></tr>
+<tr><td>Unique rules</td><td align="right">292,821</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Sources</td><td align="right">32</td></tr>
+<tr><td>Sources</td><td align="right">48</td></tr>
 <tr><td>File size</td><td align="right">6.29 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 16:42:00 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 16:54:25 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -88,15 +88,15 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">289,929</td></tr>
-<tr><td>Current blocking rules</td><td align="right">289,726</td></tr>
-<tr><td>Added rules</td><td align="right">+550</td></tr>
-<tr><td>Removed rules</td><td align="right">-753</td></tr>
-<tr><td>Net change</td><td align="right">-203</td></tr>
-<tr><td>Rule-count drop</td><td align="right">0.07%</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">289,726</td></tr>
+<tr><td>Current blocking rules</td><td align="right">289,728</td></tr>
+<tr><td>Added rules</td><td align="right">+5</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+5</td></tr>
+<tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">42</td></tr>
+<tr><td>Historical records</td><td align="right">43</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -122,7 +122,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 32** · **Private: 2** · **Public: 3** · **External: 27**
+**Total sources: 48** · **Private: 2** · **Public: 3** · **External blocklists: 27** · **External allowlists: 16**
 
 ### 🔒 Private Sources
 
@@ -171,6 +171,30 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | VNM: ABPVN List | hosts | [View source](https://abpvn.com/android/abpvn.txt) |
 | WindowsSpyBlocker - Hosts spy rules | hosts | [View source](https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt) |
 | Winhelp MVPS Hosts | hosts | [View source](https://winhelp2002.mvps.org/hosts.txt) |
+
+</details>
+
+<details>
+<summary><strong>View all 16 external allowlist sources</strong></summary>
+
+| Source | Type | Location |
+|---|---|---|
+| ipfs_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/ipfs_whitelist.txt) |
+| linux_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/linux_whitelist.txt) |
+| redirectors_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/redirectors_whitelist.txt) |
+| remote_access_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/remote_access_whitelist.txt) |
+| brave_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Apps/brave_whitelist.txt) |
+| discord_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Apps/discord_whitelist.txt) |
+| games_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Entertainment/games_whitelist.txt) |
+| password_managers_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Managers/password_managers_whitelist.txt) |
+| apple_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/apple_whitelist.txt) |
+| microsoft_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/microsoft_whitelist.txt) |
+| mozilla_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/mozilla_whitelist.txt) |
+| nvidia_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Organizations/nvidia_whitelist.txt) |
+| payment_providers_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Shopping/payment_providers_whitelist.txt) |
+| cloud_storage_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/cloud_storage_whitelist.txt) |
+| coding_whitelist.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/hl2guide/AdGuard-Home-Whitelist/main/Modules/Tech/coding_whitelist.txt) |
+| exceptions.txt | adblock (allowlist) | [View source](https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/refs/heads/master/Filters/exceptions.txt) |
 
 </details>
 
