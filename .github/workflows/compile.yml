@@ -22,7 +22,6 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - 'scripts/**'
-      - 'README.md'
       - '.gitignore'
       - '.github/workflows/compile.yml'
 
@@ -79,6 +78,14 @@ jobs:
             printf '| %s | %s | %dm %02ds |\n' "$attempt" "$label" "$((elapsed / 60))" "$((elapsed % 60))" >> "$GITHUB_STEP_SUMMARY"
           }
           printf '## Compilation timings\n\n| Attempt | Stage | Duration |\n|---|---|---|\n' >> "$GITHUB_STEP_SUMMARY"
+
+          # Only explicitly unrelated paths may reuse a completed build.
+          unrelated_changes_only() {
+            git merge-base --is-ancestor "$1" "$2" || return 1
+            local changed
+            changed=$(git diff --name-only --no-renames "$1" "$2" -- . ':!site/**' ':!README.md') || return 1
+            [[ -z "$changed" ]]
+          }
 
           for attempt in 1 2 3; do
             echo "::group::Compilation attempt $attempt of 3"
@@ -163,32 +170,67 @@ jobs:
             git diff --stat
 
             git add "$CONFIG_FILE" "$OUTPUT_FILE" allowlist.txt statistics.json history.json README.md assets/blocklist-growth.svg assets/compilation-changes.svg
-            git fetch --no-tags origin refs/heads/main
-            if [[ $(git rev-parse FETCH_HEAD) != "$base" ]]; then
-              echo "::warning::main changed during compilation; rebuilding from latest main."
-            elif git diff --cached --quiet; then
-              echo "No changes"
-              echo "::endgroup::"
-              exit 0
-            else
-              git commit -m "Update DNS blocklist and statistics"
-              if git push origin HEAD:refs/heads/main; then
+            if git diff --cached --quiet; then
+              git fetch --no-tags origin refs/heads/main
+              if [[ $(git rev-parse FETCH_HEAD) == "$base" ]]; then
+                echo "No changes"
                 echo "::endgroup::"
                 exit 0
               fi
+              echo "::warning::main changed; checking again from latest main."
+              echo "::endgroup::"
+              continue
+            fi
+            git commit -m "Update DNS blocklist and statistics"
+            generated=$(git rev-parse HEAD)
+
+            # Retry publication independently of expensive compilation.
+            for publish_attempt in 1 2 3; do
               git fetch --no-tags origin refs/heads/main
               remote=$(git rev-parse FETCH_HEAD)
-              if [[ "$remote" == "$base" ]]; then
-                echo "::error::Push failed without a concurrent change; check permissions or connectivity."
-                exit 1
-              fi
               if [[ "$remote" == $(git rev-parse HEAD) ]]; then
                 echo "Commit is already published."
                 echo "::endgroup::"
                 exit 0
               fi
-              echo "::warning::main advanced during push; rebuilding from latest main."
-            fi
+              if [[ "$remote" != "$base" ]]; then
+                if ! unrelated_changes_only "$base" "$remote"; then
+                  echo "::warning::Build inputs or other repository files changed; recompiling."
+                  break
+                fi
+                echo "Only website or README changes detected; reusing compiled results."
+                git reset --hard "$remote"
+                if ! git cherry-pick "$generated"; then
+                  git cherry-pick --abort
+                  echo "::warning::Generated README overlaps newer edits; recompiling safely."
+                  break
+                fi
+              else
+                git reset --hard "$generated"
+              fi
+              for marker in STATS_START STATS_END SOURCES_START SOURCES_END CHANGES_START CHANGES_END; do
+                if [[ $(grep -Fc "<!-- $marker -->" README.md) != 1 ]]; then
+                  echo "::error::README marker missing or duplicated: $marker"
+                  exit 1
+                fi
+              done
+              if git push origin HEAD:refs/heads/main; then
+                echo "::endgroup::"
+                exit 0
+              fi
+              git fetch --no-tags origin refs/heads/main
+              latest=$(git rev-parse FETCH_HEAD)
+              if [[ "$latest" == $(git rev-parse HEAD) ]]; then
+                echo "Commit is already published."
+                echo "::endgroup::"
+                exit 0
+              fi
+              if [[ "$latest" == "$remote" ]]; then
+                echo "::error::Push failed without a concurrent change; check permissions or connectivity."
+                exit 1
+              fi
+              echo "::warning::main advanced during publication; retrying safely."
+            done
             echo "::endgroup::"
           done
 
