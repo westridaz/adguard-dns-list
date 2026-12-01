@@ -29,17 +29,27 @@
 
 A DNS filter list for blocking ads, trackers and malicious domains, built with the [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler).
 
-## Subscription URL
+## Subscription URLs
+
+### Blocklist
 
 In AdGuard Home, open **Filters > DNS blocklists**, add a custom list and paste:
 
-```text
+```
 https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
+```
+
+### Allowlist (optional)
+
+In AdGuard Home, open **Filters > DNS allowlists**, add a custom list and paste:
+
+```
+https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/allowlist.txt
 ```
 
 [Download blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt) · [Download allowlist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/allowlist.txt)
 
-The blocklist already includes the exceptions; the separate allowlist is optional.
+The blocklist already includes all exception rules, so the separate allowlist is optional.
 
 ## Features
 
