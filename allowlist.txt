@@ -6,7 +6,7 @@
 ! Total rules: 3,090
 ! Unique rules: 3,090
 ! Duplicate rules: 0
-! Last modified: 2026-12-01 10:46:14 CET
+! Last modified: 2026-12-01 16:42:00 CET
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 
 @@||analytics.example.org^

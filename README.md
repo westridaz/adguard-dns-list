@@ -62,16 +62,16 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Blocked domains</td><td align="right">289,926</td></tr>
-<tr><td>Blocking rules</td><td align="right">289,929</td></tr>
+<tr><td>Blocked domains</td><td align="right">289,723</td></tr>
+<tr><td>Blocking rules</td><td align="right">289,726</td></tr>
 <tr><td>Exception rules</td><td align="right">3,090</td></tr>
-<tr><td>Total rules</td><td align="right">293,019</td></tr>
-<tr><td>Unique rules</td><td align="right">293,019</td></tr>
+<tr><td>Total rules</td><td align="right">292,816</td></tr>
+<tr><td>Unique rules</td><td align="right">292,816</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
 <tr><td>Sources</td><td align="right">32</td></tr>
-<tr><td>File size</td><td align="right">6.30 MiB</td></tr>
+<tr><td>File size</td><td align="right">6.29 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 10:46:14 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 16:42:00 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -88,15 +88,15 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">1,658,433</td></tr>
-<tr><td>Current blocking rules</td><td align="right">289,929</td></tr>
-<tr><td>Added rules</td><td align="right">+10,589</td></tr>
-<tr><td>Removed rules</td><td align="right">-1,379,252</td></tr>
-<tr><td>Net change</td><td align="right">-1,368,663</td></tr>
-<tr><td>Rule-count drop</td><td align="right">82.52%</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">289,929</td></tr>
+<tr><td>Current blocking rules</td><td align="right">289,726</td></tr>
+<tr><td>Added rules</td><td align="right">+550</td></tr>
+<tr><td>Removed rules</td><td align="right">-753</td></tr>
+<tr><td>Net change</td><td align="right">-203</td></tr>
+<tr><td>Rule-count drop</td><td align="right">0.07%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
-<tr><td>Safety status</td><td align="right">Overridden</td></tr>
-<tr><td>Historical records</td><td align="right">41</td></tr>
+<tr><td>Safety status</td><td align="right">Passed</td></tr>
+<tr><td>Historical records</td><td align="right">42</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
