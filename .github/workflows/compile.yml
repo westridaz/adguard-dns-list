@@ -14,6 +14,9 @@ on:
     branches:
       - main
     paths:
+      - 'blocklist/**'
+      - 'allowlist/**'
+      - 'source-settings.json'
       - 'configuration.json'
       - 'package.json'
       - 'package-lock.json'
@@ -39,6 +42,7 @@ jobs:
   compile:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -47,14 +51,21 @@ jobs:
         run: |
           echo "Repository: $GITHUB_REPOSITORY"
           echo "Branch: $GITHUB_REF_NAME"
-          test -f "$CONFIG_FILE"
+          test -f source-settings.json
           test -f package.json
           test -f package-lock.json
+          test -f scripts/generate_config.py
           test -f scripts/statistics.py
           test -f scripts/check_sources.py
           test -f scripts/safety.py
           test -f scripts/graphs.py
           test -f scripts/download_private_sources.py
+          test -f scripts/export_allowlist.py
+
+      - name: Generate configuration from lists
+        run: |
+          python3 scripts/generate_config.py
+          test -s "$CONFIG_FILE"
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
@@ -65,6 +76,7 @@ jobs:
         run: |
           python3 -m json.tool "$CONFIG_FILE" > /dev/null
           python3 -m json.tool package.json > /dev/null
+          python3 -m json.tool source-settings.json > /dev/null
 
       - name: Download authenticated sources
         env:
@@ -97,6 +109,11 @@ jobs:
       - name: Verify duplicates and generate statistics
         run: python3 scripts/statistics.py
 
+      - name: Export compiled allowlist
+        run: |
+          python3 scripts/export_allowlist.py
+          test -f allowlist.txt
+
       - name: Check compilation safety and record history
         run: python3 scripts/safety.py
 
@@ -124,7 +141,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$OUTPUT_FILE" statistics.json history.json README.md package-lock.json assets/blocklist-growth.svg assets/compilation-changes.svg
+          git add "$CONFIG_FILE" \
+            "$OUTPUT_FILE" \
+            allowlist.txt \
+            statistics.json \
+            history.json \
+            README.md \
+            assets/blocklist-growth.svg \
+            assets/compilation-changes.svg
           if git diff --cached --quiet; then
             echo "No changes"
           else
