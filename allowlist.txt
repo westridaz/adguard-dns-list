@@ -6,7 +6,7 @@
 ! Total rules: 3,093
 ! Unique rules: 3,093
 ! Duplicate rules: 0
-! Last modified: 2026-12-01 17:12:45 CET
+! Last modified: 2026-12-01 17:14:38 CET
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 
 @@||analytics.example.org^
@@ -50,9 +50,6 @@
 @@||app.plex.tv^$important
 @@||appboot.netflix.com^$important
 @@||appcenter.ms^$important
-@@||apple-dns.net^$important
-@@||apple.com.akadns.net^$important
-@@||apple.com.edgesuite.net^$important
 @@||appleid.apple.com^$important
 @@||applicationinsights.io^$important
 @@||applicationinsights.us^$important
@@ -82,7 +79,6 @@
 @@||c.msn.com^$important
 @@||c.s-microsoft.com^$important
 @@||c.salesforce.com^$important
-@@||cdn-apple.com^$important
 @@||cdn-mobile.api.pluto.tv^$important
 @@||cdn.discordapp.com^$important
 @@||cdn.fbsbx.com^$important
@@ -252,9 +248,6 @@
 @@||ipv6.msftconnecttest.com^$important
 @@||ipv6.msftncsi.com^$important
 @@||ipv64.net^$important
-@@||itunes-apple.com.akadns.net^$important
-@@||itunes.apple.com.edgesuite.net^$important
-@@||itunes.apple.com^$important
 @@||jquery.com^$important
 @@||js.maxmind.com^$important
 @@||jtvnw.net^$important
@@ -295,7 +288,6 @@
 @@||msftauth.net^$important
 @@||msftncsi.com^$important
 @@||my.plexapp.com^$important
-@@||mzstatic.com^$important
 @@||newslink.reuters.com^$important
 @@||nexusrules.officeapps.live.com^$important
 @@||nine.plugins.plexapp.com^$important
@@ -315,7 +307,6 @@
 @@||om.cbsi.com^$important
 @@||onedrive.live.com^$important
 @@||open.spotify.com^$important
-@@||origin-apple.com.akadns.net^$important
 @@||ota-downloads.nvidia.com^$important
 @@||outlook.live.com^$important
 @@||outlook.office365.com^$important
@@ -339,7 +330,6 @@
 @@||proxy02.pop.ord.plex.bz^$important
 @@||pubsub.plex.bz^$important
 @@||pubsub.plex.tv^$important
-@@||push-apple.com.akadns.net^$important
 @@||raw.githubusercontent.com^$important
 @@||reddit.com^$important
 @@||redditmedia.com^$important
@@ -399,9 +389,6 @@
 @@||steamusercontent.com^$important
 @@||stitcher.pluto.tv^$important
 @@||suggestqueries.google.com
-@@||swcdn.apple.com^$important
-@@||swdownload.apple.com^$important
-@@||swscan.apple.com^$important
 @@||sysctl.org^$important
 @@||t.co^$important
 @@||t.ly^$important
@@ -411,8 +398,6 @@
 @@||tedcdn.com^$important
 @@||themoviedb.com^$important
 @@||thetvdb.com^$important
-@@||time-ios.apple.com^$important
-@@||time.apple.com^$important
 @@||time.samsungcloudsolution.com^$important
 @@||title.auth.xboxlive.com^$important
 @@||title.mgt.xboxlive.com^$important
@@ -431,8 +416,6 @@
 @@||ubi.com^$important
 @@||ubisoft.com^$important
 @@||ui.skype.com^$important
-@@||updates-http.cdn-apple.com^$important
-@@||updates.cdn-apple.com^$important
 @@||upgrade.scdn.com^$important
 @@||upload.facebook.com^$important
 @@||usgovcloudapi.net^$important
@@ -463,14 +446,11 @@
 @@||wordpress.com^$important
 @@||wp.com^$important
 @@||ws.audioscrobbler.com^$important
-@@||www.apple.com^$important
 @@||www.dataplicity.com^$important
 @@||www.google-analytics.com^$important
 @@||www.google.com^$important
 @@||www.google.fr^$important
 @@||www.googleapis.com^$important
-@@||www.icloud.com^$important
-@@||www.itunes.com^$important
 @@||www.linkedin.com^$important
 @@||www.lotustalk.com^$important
 @@||www.mi.com^$important
@@ -487,7 +467,6 @@
 @@||xboxexperiencesprod.experimentation.xboxlive.com^$important
 @@||xflight.xboxlive.com^$important
 @@||xkms.xboxlive.com^$important
-@@||xp.apple.com^$important
 @@||xsts.auth.xboxlive.com^$important
 @@||youtu.be^$important
 @@||youtube-nocookie.com^$important
@@ -3082,6 +3061,27 @@
 @@||fls-na.amazon.com^$important
 @@||cloudfront.net^$important
 @@||images-amazon.com^$important
+@@||www.apple.com^$important
+@@||www.icloud.com^$important
+@@||www.itunes.com^$important
+@@||mzstatic.com^$important
+@@||apple.com.edgesuite.net^$important
+@@||push-apple.com.akadns.net^$important
+@@||itunes-apple.com.akadns.net^$important
+@@||itunes.apple.com.edgesuite.net^$important
+@@||itunes.apple.com^$important
+@@||swscan.apple.com^$important
+@@||swdownload.apple.com^$important
+@@||xp.apple.com^$important
+@@||cdn-apple.com^$important
+@@||updates.cdn-apple.com^$important
+@@||updates-http.cdn-apple.com^$important
+@@||swcdn.apple.com^$important
+@@||time-ios.apple.com^$important
+@@||time.apple.com^$important
+@@||origin-apple.com.akadns.net^$important
+@@||apple.com.akadns.net^$important
+@@||apple-dns.net^$important
 @@||adf.ly^$important
 @@||www.adf.ly^$important
 @@||bit.ly^$important

@@ -427,6 +427,11 @@
             "type": "adblock"
         },
         {
+            "name": "Westridaz allowlist/custom/services/apple.txt",
+            "source": ".compiler-inputs/allowlist/custom/services/apple.txt.txt",
+            "type": "adblock"
+        },
+        {
             "name": "Westridaz allowlist/custom/url-shorteners.txt",
             "source": ".compiler-inputs/allowlist/custom/url-shorteners.txt.txt",
             "type": "adblock"
