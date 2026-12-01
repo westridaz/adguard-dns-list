@@ -75,6 +75,7 @@ async function loadSources() {
     const config = await getJSON('configuration.json');
     if (!Array.isArray(config.sources)) throw new Error('Invalid public configuration');
     const groups = {private: [], public: [], external: []};
+    let externalAllowlists = 0;
     for (const source of config.sources) {
       const path = String(source.source || '').replace(/^\.\//, '').replace(/^sources\//, '.compiler-inputs/');
       const entry = {name: String(source.name || 'Unnamed source'), type: String(source.type || 'adblock')};
@@ -82,6 +83,11 @@ async function loadSources() {
         entry.href = privateSites.get(path);
         entry.label = 'Official website ↗';
         groups.private.push(entry);
+      } else if (path.startsWith('.compiler-inputs/external-allowlist/')) {
+        externalAllowlists++;
+        entry.name = entry.name.replace(/^External allowlist: /, '');
+        entry.type = 'adblock (allowlist)';
+        groups.external.push(entry);
       } else if (path.startsWith('.compiler-inputs/') && !path.includes('..')) {
         const maintained = {'.compiler-inputs/hosts.txt':'blocklist/internal/blocklist.internal.hosts.list','.compiler-inputs/custom-blocklist.txt':'blocklist/internal/blocklist.internal.domains.list','.compiler-inputs/custom-allowlist.txt':'allowlist/internal/allowlist.internal.domains.list'};
         const discovered = /^\.compiler-inputs\/(blocklist|allowlist)\/.*\.(list|txt)\.txt$/.test(path) ? path.slice('.compiler-inputs/'.length, -4) : path;
@@ -95,8 +101,8 @@ async function loadSources() {
     }
     byId('private-count').textContent = groups.private.length;
     byId('public-count').textContent = groups.public.length;
-    byId('external-title').textContent = `View all ${groups.external.length} external blocklist sources`;
-    byId('source-status').textContent = `Configured sources: ${config.sources.length} · Private: ${groups.private.length} · Public: ${groups.public.length} · External: ${groups.external.length}`;
+    byId('external-title').textContent = `View all ${groups.external.length} external sources`;
+    byId('source-status').textContent = `Configured sources: ${config.sources.length} · Private: ${groups.private.length} · Public: ${groups.public.length} · External blocklists: ${groups.external.length - externalAllowlists} · External allowlists: ${externalAllowlists}`;
     renderSources('private-sources', groups.private);
     renderSources('public-sources', groups.public);
     renderSources('external-sources', groups.external);

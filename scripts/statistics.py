@@ -209,10 +209,13 @@ private_websites = {
 private_sources = []
 public_sources = []
 external_sources = []
+external_allowlists = []
 for source in config["sources"]:
     location = source["source"]
     if location.startswith(".compiler-inputs/private/"):
         private_sources.append(source)
+    elif location.startswith(".compiler-inputs/external-allowlist/"):
+        external_allowlists.append(source)
     elif location.startswith(".compiler-inputs/"):
         public_sources.append(source)
     else:
@@ -231,6 +234,11 @@ def source_row(source, private=False):
         website = private_websites.get(location)
         link = f"[Official website]({website})" if website else "Authenticated source"
         name = f"**🔒 Private — {name}**"
+    elif location.startswith(".compiler-inputs/external-allowlist/"):
+        url = source["name"].removeprefix("External allowlist: ")
+        name = table_text(url.rsplit("/", 1)[-1])
+        source_type = "adblock (allowlist)"
+        link = f"[View source]({quote(url, safe=':/?&=%@+#~!$*,;[]')})"
     else:
         location = {
             ".compiler-inputs/hosts.txt": "blocklist/internal/blocklist.internal.hosts.list",
@@ -249,7 +257,8 @@ source_rows = [
     f"**Total sources: {source_count:,}** · "
     f"**Private: {len(private_sources):,}** · "
     f"**Public: {len(public_sources):,}** · "
-    f"**External: {len(external_sources):,}**",
+    f"**External blocklists: {len(external_sources):,}** · "
+    f"**External allowlists: {len(external_allowlists):,}**",
     ""
 ]
 if private_sources:
@@ -267,6 +276,10 @@ if external_sources:
         ""
     ] + table_header)
     source_rows.extend(source_row(source) for source in external_sources)
+    source_rows.extend(["", "</details>", ""])
+if external_allowlists:
+    source_rows.extend(["<details>", f"<summary><strong>View all {len(external_allowlists):,} external allowlist sources</strong></summary>", ""] + table_header)
+    source_rows.extend(source_row(source) for source in external_allowlists)
     source_rows.extend(["", "</details>", ""])
 source_rows.append(sources_end)
 source_section = "\n".join(source_rows)

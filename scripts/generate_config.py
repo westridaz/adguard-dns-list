@@ -1,5 +1,7 @@
 """Generate compiler configuration from maintained lists."""
+import hashlib
 import ipaddress
+import urllib.request
 import json
 import re
 from pathlib import Path
@@ -65,6 +67,55 @@ def hosts_entry(entry):
     return True
 
 
+# Fetch public allowlists once, then compile the exact validated local bytes.
+MAX_ALLOWLIST_BYTES = 16 * 1024 * 1024
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise ValueError('External allowlist redirects are not supported')
+
+
+def fetch_allowlist(url):
+    public_url(url)
+    parsed = urlsplit(url)
+    if parsed.query or parsed.port not in (None, 443):
+        raise ValueError('External allowlist URLs must not contain queries or custom ports')
+    opener = urllib.request.build_opener(NoRedirect())
+    request = urllib.request.Request(url, headers={'User-Agent': 'Westridaz-DNS-List'})
+    try:
+        with opener.open(request, timeout=30) as response:
+            data = response.read(MAX_ALLOWLIST_BYTES + 1)
+        if len(data) > MAX_ALLOWLIST_BYTES:
+            raise ValueError('External allowlist exceeds size limit')
+        text = data.decode('utf-8-sig')
+    except Exception as exc:
+        raise ValueError(f'External allowlist download failed: {parsed.hostname} ({type(exc).__name__})') from None
+    rules = []
+    for number, line in enumerate(text.splitlines(), 1):
+        entry = line.strip()
+        if not entry or entry.startswith(('!', '#')) or entry in ('[Adblock Plus 2.0]', '[Adblock Plus 3.0]'):
+            continue
+        if DOMAIN.fullmatch(entry):
+            entry = '@@||' + entry + '^'
+        # Accept DNS exception patterns, including exact-domain anchors,
+        # wildcards and modifiers. Reject blocking rules and HTML/error pages.
+        if not re.fullmatch(r'@@\|{0,2}[A-Za-z0-9_*.-]+\^?\|?(?:\$[^\s]+)?', entry) or '.' not in entry.split('$', 1)[0]:
+            raise ValueError(f'Invalid external DNS exception at {parsed.hostname}, line {number}')
+        rules.append(entry)
+    if not rules:
+        raise ValueError(f'Empty external allowlist: {parsed.hostname}')
+    print(f'Validated external allowlist: {parsed.hostname} ({len(rules)} rules)')
+    return '\n'.join(rules) + '\n'
+
+
+def remote_entry(entry):
+    for prefix in ('hosts', 'adblock'):
+        if entry.startswith(prefix + ':'):
+            return prefix, entry[len(prefix) + 1:].strip()
+    return None, entry
+
+
 def generate():
     settings = json.loads(META.read_text(encoding='utf-8'))
     old = settings['sources']
@@ -73,30 +124,32 @@ def generate():
     pending = {}
     for category, external, path in discover():
         entries = lines(path)
-        if external:
-            if category == 'allowlist':
-                if entries:
-                    raise ValueError('External allowlist conversion is not enabled yet; use internal exception domains')
-                continue
-            for entry in entries:
-                if entry in PRIVATE:
-                    if entry not in PRIVATE or entry in active:
-                        raise ValueError('Unknown or duplicate private source identifier')
-                    active[entry] = {**old.get(entry, {'name': entry}), 'source': PRIVATE[entry], 'type': 'hosts'}
+        local_entries = []
+        for entry in entries:
+            kind, url = remote_entry(entry)
+            if entry in PRIVATE and category == 'blocklist':
+                if entry in active:
+                    raise ValueError('Duplicate private source identifier')
+                active[entry] = {**old.get(entry, {'name': entry}), 'source': PRIVATE[entry], 'type': 'hosts'}
+            elif url.startswith(('https://', 'http://')) or kind is not None or external:
+                public_url(url)
+                if url in active:
+                    raise ValueError('Duplicate external source URL')
+                if category == 'allowlist':
+                    if kind == 'hosts':
+                        raise ValueError('External allowlists must contain domains or AdGuard exceptions')
+                    loc = '.compiler-inputs/external-allowlist/' + hashlib.sha256(url.encode()).hexdigest() + '.txt'
+                    pending[loc] = fetch_allowlist(url)
+                    # Name carries public provenance without adding unsupported compiler fields.
+                    active[url] = {'name': 'External allowlist: ' + url, 'source': loc, 'type': 'adblock'}
                 else:
-                    kind = None
-                    for prefix in ('hosts', 'adblock'):
-                        if entry.startswith(prefix + ':'):
-                            kind, entry = prefix, entry[len(prefix) + 1:].strip()
-                            break
-                    public_url(entry)
-                    kind = kind or old.get(entry, {}).get('type') or ('hosts' if path.endswith('.hosts.list') else 'adblock')
+                    kind = kind or old.get(url, {}).get('type') or ('hosts' if path.endswith('.hosts.list') else 'adblock')
                     if kind not in ('hosts', 'adblock'):
                         raise ValueError(f'Unsupported external source type in {path}')
-                    if entry in active:
-                        raise ValueError('Duplicate external source URL')
-                    active[entry] = {**old.get(entry, {'name': urlsplit(entry).hostname + urlsplit(entry).path}), 'source': entry, 'type': kind}
-            continue
+                    active[url] = {**old.get(url, {'name': urlsplit(url).hostname + urlsplit(url).path}), 'source': url, 'type': kind}
+            else:
+                local_entries.append(entry)
+        entries = local_entries
         kind = old.get(path, {}).get('type')
         if kind is None:
             kind = 'hosts' if category == 'blocklist' and any(hosts_entry(e) for e in entries) else 'adblock'
