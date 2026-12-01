@@ -27,22 +27,26 @@
 [![Stars](https://img.shields.io/github/stars/westridaz/adguard-dns-list?style=flat&color=blue)](https://github.com/westridaz/adguard-dns-list/stargazers)
 [![Forks](https://img.shields.io/github/forks/westridaz/adguard-dns-list?style=flat&color=blue)](https://github.com/westridaz/adguard-dns-list/forks)
 
-A curated DNS blocklist project for privacy, security
-and advertisement blocking.
-
-Automatically compiled and maintained using the official
-[AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler).
+A DNS filter list for blocking ads, trackers and malicious domains, built with the [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler).
 
 ## Subscription URL
 
-Add the following URL to AdGuard Home:
+In AdGuard Home, open **Filters > DNS blocklists**, add a custom list and paste:
 
-    https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
+```text
+https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
+```
 
-[View / Download Blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt) · [Compiled allowlist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/allowlist.txt)
+[Download blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt) · [Download allowlist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/allowlist.txt)
 
-The combined blocklist already includes all compiled exceptions. The separate
-allowlist is provided for inspection or optional use; it is not required.
+The blocklist already includes the exceptions; the separate allowlist is optional.
+
+## Features
+
+- Ad, tracker and malware blocking with custom local rules and external sources.
+- Daily compilation, automatic duplicate removal and rule validation.
+- Security audits, safety checks and automatic publication retries.
+- Live website statistics, historical graphs and separate allowlist export.
 
 ## Statistics and Compilation Changes
 
@@ -103,12 +107,7 @@ allowlist is provided for inspection or optional use; it is not required.
 </tr>
 </table>
 
-Statistics are automatically updated after every successful
-compilation.
-
-The domain count represents unique explicit standard
-domain blocking rules. It does not include every possible
-subdomain covered by those rules.
+Blocked domains count unique explicit domain rules, not every covered subdomain. Blocking rules may include multiple rules per domain.
 
 ## Blocklist Growth & History
 
@@ -116,10 +115,9 @@ subdomain covered by those rules.
 
 ![Added and removed rules per compilation](assets/compilation-changes.svg)
 
-Graphs are regenerated after each successful compilation using up to
-365 records from [history.json](history.json). The horizontal axis
-represents successful compilations, not evenly spaced calendar days.
-Added and removed rules include exceptions as well as blocking rules.
+Up to 365 successful compilations are retained. Rule changes include exceptions.
+
+[Latest statistics (JSON)](statistics.json) · [History (JSON)](history.json)
 
 ## Blocklist Sources
 
@@ -226,303 +224,39 @@ Added and removed rules include exceptions as well as blocking rules.
 
 <!-- SOURCES_END -->
 
-Source lists are maintained in [blocklist/](blocklist/) and [allowlist/](allowlist/).
-[configuration.json](configuration.json) is generated automatically; existing
-source-specific settings are retained in [source-settings.json](source-settings.json).
-
-## Features
-
-- Advertisement blocking
-- Tracker and telemetry blocking
-- Support for local and external blocklists
-- Personal custom blocklist
-- Personal custom allowlist
-- Automatic daily compilation
-- Automated pre-commit quality checks
-- Automatic detection of potentially duplicate GitHub issues
-- Dependabot dependency update pull requests
-- Reproducible npm installations using `npm ci`
-- Automatic npm security audits
-- Manual compilation
-- Automatic source availability checks
-- DNS rule validation
-- Automatic duplicate removal
-- Independent duplicate verification
-- Redundant subdomain compression
-- Automatic blocklist statistics
-- Automatic README updates
-- Dynamic statistics badges
-- Compilation change tracking
-- Rule-count drop protection
-- Manual safety override
-- Historical compilation statistics
-- Automatically generated blocklist growth and rule-change graphs
-- Machine-readable JSON statistics
-- Preservation of the previous blocklist if validation fails
-
-## Installation
-
-### AdGuard Home
-
-1. Open the AdGuard Home dashboard.
-2. Navigate to **Filters > DNS blocklists**.
-3. Click **Add blocklist**.
-4. Select **Add a custom list**.
-5. Enter `Westridaz AdGuard DNS List` as the name.
-6. Paste the subscription URL.
-7. Save and update your filters.
-
 ## Custom Rules and Source Maintenance
 
-| File | Purpose |
-|---|---|
-| [Internal hosts](blocklist/internal/blocklist.internal.hosts.list) | Hosts entries or bare domains |
-| [Internal blocklist](blocklist/internal/blocklist.internal.domains.list) | Domains or existing AdGuard blocking rules |
-| [Internal allowlist](allowlist/internal/allowlist.internal.domains.list) | Domains or existing AdGuard exceptions |
-| [External hosts](blocklist/external/blocklist.external.hosts.list) | Public hosts URLs |
-| [External AdGuard lists](blocklist/external/blocklist.external.adblock.list) | Public AdGuard-format URLs |
-| [Private feeds](blocklist/external/blocklist.external.private.list) | Secret identifiers only |
+Manage lists in [`blocklist/`](blocklist/) and [`allowlist/`](allowlist/).
 
-Add one domain or URL per line. Blank lines and comments are ignored.
-Do not put authenticated URLs in the public files. Existing source options are
-preserved in `source-settings.json`. The external allowlist files are reserved
-for a future conversion feature and must remain empty for now.
+- All `.txt` and `.list` files are discovered recursively, including custom folders.
+- Directories named `external` contain public HTTPS source URLs or approved private feed identifiers. Other directories contain local rules.
+- Use one entry per line; blank lines and comments are ignored.
+- Keep authenticated URLs in GitHub Secrets. External allowlists are not yet supported.
 
-Compiler inputs are generated temporarily in `.compiler-inputs/` and are not committed. Changes to the maintained lists trigger automatic compilation.
+[`configuration.json`](configuration.json) and temporary `.compiler-inputs/` files are generated automatically. Advanced source options are stored in [`source-settings.json`](source-settings.json). Changes to maintained lists trigger compilation.
 
 ## Automatic Updates
 
-The blocklist is automatically compiled and published
-using GitHub Actions.
-
-| Task | Schedule (UTC) |
+| Task | Schedule |
 |---|---|
-| Source availability checks | Daily at 02:00 |
-| Dependency update checks | Monthly via Dependabot |
-| Automated quality checks | On eligible pushes and pull requests to `main` |
-| npm security audit | Before compilation |
-| Duplicate issue detection | When an issue is opened or edited |
-| Blocklist compilation | Daily at 03:15 |
-| DNS rule validation | During compilation |
-| Duplicate removal | During compilation |
-| Duplicate verification | After compilation |
-| Statistics generation | After compilation |
-| Compilation change tracking | After compilation |
-| Safety verification | Before publication |
-| Historical statistics | After safety verification |
-| README update | Before publication |
-| Publication | After successful validation |
+| Source availability check | Daily at 01:00 |
+| Blocklist and allowlist compilation | Daily at 03:15 |
+| Statistics, graphs and website data | After successful publication |
 
-Manual compilation is available through
-[GitHub Actions](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml).
+All scheduled times use Europe/Amsterdam (CET/CEST). The website fetches published data automatically; redeployment is only needed for website code changes.
 
-## Quality Control
+Publication stops if validation fails or blocking rules drop by more than 20%, unless the drop is explicitly approved. The previous published lists remain available. Concurrent changes can trigger up to three compilation attempts.
 
-Every compilation includes:
-
-- Configuration validation
-- Locked npm dependency installation
-- npm security audit (moderate or higher vulnerabilities stop publication)
-- Source availability verification
-- Whitespace normalization
-- Empty line removal
-- Comment removal
-- DNS rule validation
-- Duplicate removal
-- Subdomain compression
-- Independent duplicate checking
-- Empty blocklist protection
-- Rule-count drop protection
-- README verification
-
-The previously published blocklist remains available
-if compilation or validation fails.
-
-### Automated Repository Checks
-
-The [Automated Checks workflow](.github/workflows/automated-checks.yml)
-uses [pre-commit](https://pre-commit.com/) with the hooks defined in
-[.pre-commit-config.yaml](.pre-commit-config.yaml).
-
-Checks cover JSON and YAML syntax, Python syntax, debugging statements,
-merge conflicts, filename conflicts, symlinks, private keys,
-trailing whitespace, final newlines and line endings.
-Generated blocklist and statistics files are excluded from these hooks.
-
-Checks report failures without automatically committing formatting fixes.
-They only block pull request merges if configured as required status checks.
-
-## Dependency Management and Security
-
-[Dependabot](.github/dependabot.yml) checks GitHub Actions and npm
-dependencies monthly and proposes updates through pull requests.
-Updates should be reviewed before merging.
-
-- [package.json](package.json) defines the compiler dependency and npm scripts.
-- [package-lock.json](package-lock.json) locks the resolved dependency versions.
-- `npm ci` installs the locked dependencies reproducibly.
-- `npm audit --audit-level=moderate` checks dependencies before compilation.
-- Dependency overrides in `package.json` address incompatible transitive
-  dependency requirements and should be reviewed when upgrading the compiler.
-
-A failed security audit stops the compilation workflow before publication.
-The previously published blocklist remains available.
-
-## Compilation Safety
-
-The compilation workflow compares the newly generated
-blocklist with the previously published version.
-
-Publication is automatically stopped if the total number
-of unique blocking rules decreases by more than the
-configured safety threshold.
-
-| Setting | Value |
-|---|---|
-| Maximum allowed rule-count drop | 20% |
-| Empty blocklist protection | Enabled |
-| Duplicate protection | Enabled |
-| Manual override | Available |
-| Historical records retained | 365 compilations |
-
-The safety check helps protect against unexpected
-reductions caused by unavailable or incomplete sources.
-
-It does not guarantee detection of every upstream
-content problem.
-
-### Manual Safety Override
-
-If a large rule-count reduction is intentional:
-
-1. Open **GitHub Actions**.
-2. Select **Compile DNS Blocklist**.
-3. Click **Run workflow**.
-4. Select the `main` branch.
-5. Enable **Allow intentional large rule-count reductions**.
-6. Run the workflow.
-
-The override applies only to that particular run.
-Other validation checks remain active.
-
-## Historical Statistics
-
-Historical statistics are recorded after successful
-compilations.
-
-The latest 365 compilation records are retained.
-
-Each historical record includes:
-
-- Compilation timestamp
-- Unique blocked domains
-- Total blocking rules
-- Allowlist rules
-- Total rules
-- Duplicate rules
-- Number of sources
-- Blocklist file size
-- Added rules
-- Removed rules
-- Net change
-- Safety status
-
-[View historical statistics](history.json)
-
-## Machine-Readable Statistics
-
-The latest compilation statistics are available
-in JSON format.
-
-| File | Description |
-|---|---|
-| [statistics.json](statistics.json) | Latest published compilation statistics |
-| [history.json](history.json) | Historical compilation statistics |
-
-Raw statistics URL:
-
-    https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/statistics.json
-
-Raw history URL:
-
-    https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/history.json
-
-## Repository Structure
-
-    adguard-dns-list/
-    ├── .github/workflows/
-    ├── blocklist/
-    │   ├── internal/
-    │   └── external/
-    ├── allowlist/
-    │   ├── internal/
-    │   └── external/
-    ├── scripts/
-    ├── site/
-    ├── assets/
-    ├── source-settings.json
-    ├── configuration.json       # Generated
-    ├── blocklist.txt            # Combined blocking and exception rules
-    ├── allowlist.txt            # Compiled exceptions
-    ├── statistics.json
-    ├── history.json
-    ├── README.md
-    └── LICENSE
+[Run compilation manually](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 
 ## Reporting Issues
 
-Please report false positives, broken sources and
-other problems through GitHub Issues.
+[Report false positives, broken sources or other issues](https://github.com/westridaz/adguard-dns-list/issues/new).
 
-[Report an issue](https://github.com/westridaz/adguard-dns-list/issues/new)
+## Credits and License
 
-### Potential Duplicate Issues
+Thanks to the [AdGuard Team](https://github.com/AdguardTeam), [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler), [AdAway](https://github.com/AdAway/adaway.github.io), [potential-duplicates](https://github.com/wow-actions/potential-duplicates) and all upstream list maintainers.
 
-The [Potential Duplicates workflow](.github/workflows/potential-duplicates.yml)
-uses [wow-actions/potential-duplicates](https://github.com/wow-actions/potential-duplicates)
-to identify potentially related GitHub issues when a report is opened or edited.
+Licensed under [GNU GPL v3.0](LICENSE). Upstream sources retain their respective licenses and attribution requirements.
 
-| Setting | Value |
-|---|---|
-| Similarity threshold | 60% |
-| Issues compared | Open and closed |
-| Label | `potential-duplicate` |
-| Reaction | Eyes |
-| Automatic comment | Links to potentially related issues |
-| Automatic issue closure | No |
-
-Please review any suggested issues before submitting additional reports.
-A similarity match is a suggestion, not proof that two issues are identical.
-
-This workflow does not modify the DNS blocklist and is independent of
-compiled rule deduplication.
-
-## Credits
-
-Special thanks to:
-
-- [AdGuard Team](https://github.com/AdguardTeam)
-- [AdGuard Hostlist Compiler](https://github.com/AdguardTeam/HostlistCompiler)
-- [AdAway](https://github.com/AdAway/adaway.github.io)
-- [wow-actions/potential-duplicates](https://github.com/wow-actions/potential-duplicates)
-- All upstream blocklist maintainers and contributors
-
-## Disclaimer
-
-This blocklist is provided without warranty.
-Some domains may be blocked unintentionally.
-
-Always maintain appropriate allowlist exceptions
-for services required in your environment.
-
-Use at your own discretion.
-
-## License
-
-This project is licensed under the GNU General Public
-License v3.0.
-
-See [LICENSE](LICENSE) for details.
-
-External blocklist sources remain subject to their
-respective licenses and attribution requirements.
+Provided without warranty; add exceptions for services you need.
