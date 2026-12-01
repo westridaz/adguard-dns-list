@@ -9,8 +9,8 @@
 ! Total rules: 292,821
 ! Unique rules: 292,821
 ! Duplicate rules: 0
-! Sources: 48
-! Last modified: 2026-12-01 16:55:49 CET
+! Sources: 49
+! Last modified: 2026-12-01 16:57:40 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -48,11 +48,6 @@
 @@||ajax.googleapis.com^$important
 @@||aka.ms^$important
 @@||akadns.net^$important
-@@||akamai.net^$important
-@@||akamaiedge.net^$important
-@@||akamaihd.net^$important
-@@||akamaitechnologies.com^$important
-@@||akamaized.net^$important
 @@||alicdn.com^$important
 @@||amazonaws.com^$important
 @@||amd.cdn.turner.com^$important
@@ -234,7 +229,6 @@
 @@||edge-mqtt.facebook.com^$important
 @@||edge.api.brightcove.com^$important
 @@||edge2.salesforce.com^$important
-@@||edgekey.net^$important
 @@||eds.xboxlive.com^$important
 @@||elysee.fr^$important
 @@||entitlement.auth.adobe.com^$important
@@ -274592,7 +274586,6 @@
 ||energyasesores.site^
 ||energyauditbd.com^
 ||enf.com.mx^
-||enf90.app^
 ||enf90.net^
 ||enfejar-bet.com^
 ||enfejar.casino^
@@ -278109,6 +278102,7 @@
 ||jeuxdedragonballz.net^
 ||jewelsthecelebrant.com^
 ||jewishindependent.ca^
+||jfbrxii.enf90.app^
 ||jfdewff.link^
 ||jffl6ogj.bet1forward.com^
 ||jfgevxgdj.omahacaulkingandsealing.com^
@@ -292836,3 +292830,9 @@
 @@||track.rutarget.ru^|
 @@||5471782.fls.doubleclick.net^|
 @@||omniture.walmart.com^|
+@@||akamaihd.net^$important
+@@||akamaitechnologies.com^$important
+@@||akamaized.net^$important
+@@||akamai.net^$important
+@@||akamaiedge.net^$important
+@@||edgekey.net^$important

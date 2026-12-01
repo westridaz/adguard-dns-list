@@ -6,7 +6,7 @@
 ! Total rules: 3,093
 ! Unique rules: 3,093
 ! Duplicate rules: 0
-! Last modified: 2026-12-01 16:55:49 CET
+! Last modified: 2026-12-01 16:57:40 CET
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 
 @@||analytics.example.org^
@@ -33,11 +33,6 @@
 @@||ajax.googleapis.com^$important
 @@||aka.ms^$important
 @@||akadns.net^$important
-@@||akamai.net^$important
-@@||akamaiedge.net^$important
-@@||akamaihd.net^$important
-@@||akamaitechnologies.com^$important
-@@||akamaized.net^$important
 @@||alicdn.com^$important
 @@||amazonaws.com^$important
 @@||amd.cdn.turner.com^$important
@@ -219,7 +214,6 @@
 @@||edge-mqtt.facebook.com^$important
 @@||edge.api.brightcove.com^$important
 @@||edge2.salesforce.com^$important
-@@||edgekey.net^$important
 @@||eds.xboxlive.com^$important
 @@||elysee.fr^$important
 @@||entitlement.auth.adobe.com^$important
@@ -3102,3 +3096,9 @@
 @@||track.rutarget.ru^|
 @@||5471782.fls.doubleclick.net^|
 @@||omniture.walmart.com^|
+@@||akamaihd.net^$important
+@@||akamaitechnologies.com^$important
+@@||akamaized.net^$important
+@@||akamai.net^$important
+@@||akamaiedge.net^$important
+@@||edgekey.net^$important

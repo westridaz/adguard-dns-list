@@ -345,6 +345,11 @@
             "name": "External allowlist: https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/refs/heads/master/Filters/exceptions.txt",
             "source": ".compiler-inputs/external-allowlist/f251d93da1322f5ad24d8cbab5330599fce4f4061fe32b32b73785f985d2bbd3.txt",
             "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/akamai.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/akamai.txt.txt",
+            "type": "adblock"
         }
     ],
     "transformations": [
