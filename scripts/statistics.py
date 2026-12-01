@@ -135,6 +135,10 @@ statistics = {
     "compiler": compiler,
     "last_updated": updated
 }
+# Display-only strings for Shields badges; numeric fields remain unchanged.
+for key in ("blocked_domains", "blocking_rules", "allowlist_rules", "total_rules",
+            "duplicate_rules", "sources"):
+    statistics[f"{key}_formatted"] = f"{statistics[key]:,}"
 stats_path.write_text(json.dumps(statistics, indent=4) + "\n", encoding="utf-8")
 
 # Generate HTML README statistics table
@@ -147,13 +151,13 @@ section = f"""\
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">{len(domains):,}</td></tr>
-<tr><td>Total blocking rules</td><td align="right">{blocking_rules:,}</td></tr>
-<tr><td>Allowlist rules</td><td align="right">{allowlist_rules:,}</td></tr>
+<tr><td>Blocked domains</td><td align="right">{len(domains):,}</td></tr>
+<tr><td>Blocking rules</td><td align="right">{blocking_rules:,}</td></tr>
+<tr><td>Exception rules</td><td align="right">{allowlist_rules:,}</td></tr>
 <tr><td>Total rules</td><td align="right">{len(rules):,}</td></tr>
 <tr><td>Unique rules</td><td align="right">{unique_rules:,}</td></tr>
 <tr><td>Duplicate rules</td><td align="right">{duplicate_rules:,}</td></tr>
-<tr><td>Source lists</td><td align="right">{source_count}</td></tr>
+<tr><td>Sources</td><td align="right">{source_count}</td></tr>
 <tr><td>File size</td><td align="right">{readable_size}</td></tr>
 <tr><td>Compiler</td><td align="right">{escape(compiler)}</td></tr>
 <tr><td>Last updated</td><td align="right">{updated}</td></tr>
@@ -165,6 +169,24 @@ section = f"""\
 # Load README
 readme = (readme_path.read_text(encoding="utf-8")
           if readme_path.exists() else f"# {config['name']}\n")
+
+# Update only existing statistics badges, preserving links and styling.
+badge_metrics = {
+    "blocked_domains": "blocked domains", "blocking_rules": "Blocking rules",
+    "allowlist_rules": "Exception rules", "total_rules": "total rules",
+    "duplicate_rules": "duplicate rules", "sources": "sources",
+}
+def update_badge(match):
+    url = match.group(2)
+    for key, label in badge_metrics.items():
+        pattern = r"([?&]query=)(?:%24|\$)\." + key + r"(?:_formatted)?(?=&|$)"
+        if re.search(pattern, url):
+            url = re.sub(pattern, lambda m: m.group(1) + "%24." + key + "_formatted", url)
+            url = re.sub(r"([?&]label=)[^&]*", lambda m: m.group(1) + quote(label, safe=""), url)
+            return f"![{label.capitalize() if key not in ('blocking_rules', 'allowlist_rules') else label}]({url})"
+    return match.group(0)
+
+readme = re.sub(r"!\[([^\]\n]*)\]\((https://img\.shields\.io/badge/dynamic/json\?[^)\n]+)\)", update_badge, readme)
 
 # Update statistics section
 if start in readme and end in readme:
