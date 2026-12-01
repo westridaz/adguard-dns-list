@@ -908,5 +908,19 @@
         "removed_rules": 12,
         "net_change": 77,
         "safety_status": "Passed"
+    },
+    {
+        "timestamp": "2026-12-01T21:43:08.664285+00:00",
+        "blocked_domains": 2221092,
+        "blocking_rules": 2221201,
+        "allowlist_rules": 3477,
+        "total_rules": 2224678,
+        "duplicate_rules": 0,
+        "sources": 139,
+        "file_size_bytes": 51853724,
+        "added_rules": 1,
+        "removed_rules": 0,
+        "net_change": 1,
+        "safety_status": "Passed"
     }
 ]

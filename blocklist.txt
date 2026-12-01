@@ -3,14 +3,14 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 2,221,091
-! Total blocking rules: 2,221,200
+! Total blocked domains: 2,221,092
+! Total blocking rules: 2,221,201
 ! Total allowlist rules: 3,477
-! Total rules: 2,224,677
-! Unique rules: 2,224,677
+! Total rules: 2,224,678
+! Unique rules: 2,224,678
 ! Duplicate rules: 0
 ! Sources: 139
-! Last modified: 2026-12-01 22:35:12 CET
+! Last modified: 2026-12-01 22:43:04 CET
 ! License: GPL-3.0
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
@@ -401239,6 +401239,7 @@
 ||movedmensing.com^
 ||movfull.com^
 ||moxopostman.com^
+||mpnarmzgtlcbp.space^
 ||mqzvakyfzoqxm.website^
 ||mrktmtrcs.net^
 ||ms-era-wkuptsu.work^
