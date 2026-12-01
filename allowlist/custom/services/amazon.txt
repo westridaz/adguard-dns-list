@@ -1,4 +1,4 @@
-# Amazon Prime Video
+# Amazon Prime Video 
 @@||api.amazonvideo.com^$important
 @@||fls-eu.amazon.com^$important
 @@||fls-na.amazon.com^$important
