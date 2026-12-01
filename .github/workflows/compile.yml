@@ -134,6 +134,16 @@ jobs:
             echo 'Security audit'
             timed "Security audit" npm audit --audit-level=moderate
 
+            echo 'Prepare optimized compression'
+            if node scripts/optimize_compress.cjs; then
+              compression_mode=optimized
+            else
+              # Restore a pristine installation even if patch setup failed unexpectedly.
+              npm ci --prefer-offline
+              compression_mode=original
+            fi
+            printf '| %s | Compression mode: %s | — |\n' "$attempt" "$compression_mode" >> "$GITHUB_STEP_SUMMARY"
+
             echo 'Compile blocklist'
             timed "Compiler" npm run compile
 
