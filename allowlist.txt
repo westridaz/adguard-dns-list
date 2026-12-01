@@ -6,7 +6,7 @@
 ! Total rules: 3,093
 ! Unique rules: 3,093
 ! Duplicate rules: 0
-! Last modified: 2026-12-01 16:57:40 CET
+! Last modified: 2026-12-01 17:03:22 CET
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 
 @@||analytics.example.org^
@@ -28,17 +28,12 @@
 @@||account.xiaomi.com^$important
 @@||acdn.adnxs.com^$important
 @@||activate.adobe.com^$important
-@@||adf.ly^$important
 @@||ae01.alicdn.com^$important
 @@||ajax.googleapis.com^$important
 @@||aka.ms^$important
-@@||akadns.net^$important
-@@||alicdn.com^$important
 @@||amazonaws.com^$important
 @@||amd.cdn.turner.com^$important
 @@||ams.buy.mi.com^$important
-@@||amzn.com^$important
-@@||amzn.to^$important
 @@||android.clients.google.com^$important
 @@||ap.spotify.com^$important
 @@||api-global.netflix.com^$important
@@ -86,35 +81,23 @@
 @@||azureedge.net^$important
 @@||azurefd.net^$important
 @@||bamgrid.com^$important
-@@||bit.ly^$important
 @@||blob.core.windows.net^$important
 @@||brightcove.net^$important
-@@||buff.ly^$important
-@@||bufferapp.com^$important
 @@||c.msn.com^$important
 @@||c.s-microsoft.com^$important
 @@||c.salesforce.com^$important
-@@||c.woopic.com^$important
 @@||cdn-apple.com^$important
 @@||cdn-mobile.api.pluto.tv^$important
-@@||cdn.cloudflare.net^$important
 @@||cdn.discordapp.com^$important
-@@||cdn.embedly.com^$important
 @@||cdn.fbsbx.com^$important
-@@||cdn.optimizely.com^$important
 @@||cdn.refersion.com^$important
 @@||cdn.registerdisney.go.com^$important
-@@||cdn.runescape.com^$important
 @@||cdn.samsungcloudsolution.com^$important
 @@||cdn.ubi.com^$important
 @@||cdn.vidible.tv^$important
 @@||cdn.whatsapp.net^$important
-@@||cdn.woopic.com^$important
 @@||cdn1.smartadserver.com^$important
-@@||cdn2.optimizely.com^$important
-@@||cdn3.optimizely.com^$important
 @@||cdninstagram.com^$important
-@@||cdnjs.cloudflare.com^$important
 @@||cdns.gigya.com^$important
 @@||cert.mgt.xboxlive.com^$important
 @@||chat.snapchat.com^$important
@@ -139,7 +122,6 @@
 @@||creative.ak.fbcdn.net^$important
 @@||cse.google.com^$important
 @@||ctldl.windowsupdate.com^$important
-@@||cutt.ly^$important
 @@||cws-iad1.conviva.com^$important
 @@||cws-sjc2.conviva.com^$important
 @@||cws.conviva.com^$important
@@ -234,7 +216,6 @@
 @@||f1.media.brightcove.com^$important
 @@||facebook.com^$important
 @@||facebook.net^$important
-@@||fastly.net^$important
 @@||fbcdn-creative-a.akamaihd.net^$important
 @@||fbcdn.net^$important
 @@||firebaselogging-pa.googleapis.com^$important
@@ -251,7 +232,6 @@
 @@||github.com^$important
 @@||github.io^$important
 @@||githubusercontent.com^$important
-@@||goo.gl^$important
 @@||google-analytics.com^$important
 @@||googleapis.com^$important
 @@||googlevideo.com^$important
@@ -287,16 +267,12 @@
 @@||itunes-apple.com.akadns.net^$important
 @@||itunes.apple.com.edgesuite.net^$important
 @@||itunes.apple.com^$important
-@@||j.mp^$important
 @@||jquery.com^$important
 @@||js.maxmind.com^$important
-@@||jsdelivr.net^$important
 @@||jtvnw.net^$important
 @@||keystone.mwbsys.com^$important
-@@||kutt.it^$important
 @@||lastfm-img2.akamaized.net^$important
 @@||letsencrypt.org^$important
-@@||licdn.com^$important
 @@||licensing.xboxlive.com^$important
 @@||link.theplatform.com^$important
 @@||live-video.net^$important
@@ -338,7 +314,6 @@
 @@||nexusrules.officeapps.live.com^$important
 @@||nine.plugins.plexapp.com^$important
 @@||nintendo.net^$important
-@@||no-ip.com^$important
 @@||node.plexapp.com^$important
 @@||notify.xboxlive.com^$important
 @@||npr-news.streaming.adswizz.com^$important
@@ -360,7 +335,6 @@
 @@||ota-downloads.nvidia.com^$important
 @@||outlook.live.com^$important
 @@||outlook.office365.com^$important
-@@||ow.ly^$important
 @@||pgl.yoyo.org^$important
 @@||pings.conviva.com^$important
 @@||pinimg.com^$important
@@ -379,13 +353,10 @@
 @@||proxy.plex.bz^$important
 @@||proxy.plex.tv^$important
 @@||proxy02.pop.ord.plex.bz^$important
-@@||proxymedia.woopic.com^$important
 @@||pubsub.plex.bz^$important
 @@||pubsub.plex.tv^$important
 @@||push-apple.com.akadns.net^$important
 @@||raw.githubusercontent.com^$important
-@@||rb.gy^$important
-@@||rebrand.ly^$important
 @@||reddit.com^$important
 @@||redditmedia.com^$important
 @@||redirector.googlevideo.com^$important
@@ -420,12 +391,9 @@
 @@||services.sonarr.tv^$important
 @@||shareaholic.com^$important
 @@||sharepoint.com^$important
-@@||short.io^$important
-@@||shorturl.at^$important
 @@||silo.pluto.tv^$important
 @@||siloh.pluto.tv^$important
 @@||skyhook.sonarr.tv^$important
-@@||snip.ly^$important
 @@||someonewhocares.org^$important
 @@||spclient.wg.spotify.com^$important
 @@||spotify.com.edgesuite.net^$important
@@ -461,11 +429,9 @@
 @@||tedcdn.com^$important
 @@||themoviedb.com^$important
 @@||thetvdb.com^$important
-@@||tidd.ly^$important
 @@||time-ios.apple.com^$important
 @@||time.apple.com^$important
 @@||time.samsungcloudsolution.com^$important
-@@||tinyurl.com^$important
 @@||title.auth.xboxlive.com^$important
 @@||title.mgt.xboxlive.com^$important
 @@||todo-ta-g7g.amazon.com^$important
@@ -508,7 +474,6 @@
 @@||vod-l3c-eu-north-2.media.dssott.com.c.footprint.net^$important
 @@||weeklyad.target.com.edgesuite.net^$important
 @@||weeklyad.target.com^$important
-@@||widget-cdn.rpxnow.com^$important
 @@||wikimedia.org^$important
 @@||wikipedia.org^$important
 @@||win10.ipv6.microsoft.com^$important
@@ -519,9 +484,7 @@
 @@||wordpress.com^$important
 @@||wp.com^$important
 @@||ws.audioscrobbler.com^$important
-@@||www.adf.ly^$important
 @@||www.apple.com^$important
-@@||www.bit.ly^$important
 @@||www.dataplicity.com^$important
 @@||www.google-analytics.com^$important
 @@||www.google.com^$important
@@ -535,7 +498,6 @@
 @@||www.msftconnecttest.com^$important
 @@||www.msftncsi.com^$important
 @@||www.no-ip.com^$important
-@@||www.ow.ly^$important
 @@||www.pinterest.com^$important
 @@||www.pinterest.fr^$important
 @@||www.refersion.com^$important
@@ -3102,3 +3064,41 @@
 @@||akamai.net^$important
 @@||akamaiedge.net^$important
 @@||edgekey.net^$important
+@@||alicdn.com^$important
+@@||widget-cdn.rpxnow.com^$important
+@@||bufferapp.com^$important
+@@||cdn.cloudflare.net^$important
+@@||cdnjs.cloudflare.com^$important
+@@||cdn.embedly.com^$important
+@@||fastly.net^$important
+@@||licdn.com^$important
+@@||jsdelivr.net^$important
+@@||cdn.optimizely.com^$important
+@@||cdn2.optimizely.com^$important
+@@||cdn3.optimizely.com^$important
+@@||cdn.runescape.com^$important
+@@||cdn.woopic.com^$important
+@@||proxymedia.woopic.com^$important
+@@||c.woopic.com^$important
+@@||akadns.net^$important
+@@||no-ip.com^$important
+@@||adf.ly^$important
+@@||www.adf.ly^$important
+@@||bit.ly^$important
+@@||www.bit.ly^$important
+@@||goo.gl^$important
+@@||ow.ly^$important
+@@||www.ow.ly^$important
+@@||amzn.to^$important
+@@||amzn.com^$important
+@@||j.mp^$important
+@@||buff.ly^$important
+@@||tidd.ly^$important
+@@||cutt.ly^$important
+@@||shorturl.at^$important
+@@||tinyurl.com^$important
+@@||short.io^$important
+@@||snip.ly^$important
+@@||kutt.it^$important
+@@||rebrand.ly^$important
+@@||rb.gy^$important

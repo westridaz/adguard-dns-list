@@ -350,6 +350,76 @@
             "name": "Westridaz allowlist/custom/cdn/akamai.txt",
             "source": ".compiler-inputs/allowlist/custom/cdn/akamai.txt.txt",
             "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/aliexpress.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/aliexpress.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/amazon.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/amazon.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/buffer.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/buffer.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/cloudflare.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/cloudflare.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/embedly.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/embedly.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/fastly.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/fastly.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/https-everywhere.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/https-everywhere.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/jsdelivr.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/jsdelivr.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/optimizely.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/optimizely.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/runescape.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/runescape.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/cdn/woopic.txt",
+            "source": ".compiler-inputs/allowlist/custom/cdn/woopic.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/dns/akadns.txt",
+            "source": ".compiler-inputs/allowlist/custom/dns/akadns.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/dns/no-ip.txt",
+            "source": ".compiler-inputs/allowlist/custom/dns/no-ip.txt.txt",
+            "type": "adblock"
+        },
+        {
+            "name": "Westridaz allowlist/custom/url-shorteners.txt",
+            "source": ".compiler-inputs/allowlist/custom/url-shorteners.txt.txt",
+            "type": "adblock"
         }
     ],
     "transformations": [

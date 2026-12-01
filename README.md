@@ -68,10 +68,10 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><td>Total rules</td><td align="right">292,821</td></tr>
 <tr><td>Unique rules</td><td align="right">292,821</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Sources</td><td align="right">49</td></tr>
+<tr><td>Sources</td><td align="right">63</td></tr>
 <tr><td>File size</td><td align="right">6.29 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 16:57:40 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 17:03:22 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -90,13 +90,13 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tbody>
 <tr><td>Previous blocking rules</td><td align="right">289,728</td></tr>
 <tr><td>Current blocking rules</td><td align="right">289,728</td></tr>
-<tr><td>Added rules</td><td align="right">+1</td></tr>
-<tr><td>Removed rules</td><td align="right">-1</td></tr>
+<tr><td>Added rules</td><td align="right">+0</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
 <tr><td>Net change</td><td align="right">+0</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">45</td></tr>
+<tr><td>Historical records</td><td align="right">46</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -122,7 +122,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 49** · **Private: 2** · **Public: 4** · **External blocklists: 27** · **External allowlists: 16**
+**Total sources: 63** · **Private: 2** · **Public: 18** · **External blocklists: 27** · **External allowlists: 16**
 
 ### 🔒 Private Sources
 
@@ -139,6 +139,20 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Westridaz Custom Blocklist | adblock | [View source](blocklist/internal/blocklist.internal.domains.list) |
 | Westridaz Custom Allowlist | adblock | [View source](allowlist/internal/allowlist.internal.domains.list) |
 | Westridaz allowlist/custom/cdn/akamai.txt | adblock | [View source](allowlist/custom/cdn/akamai.txt) |
+| Westridaz allowlist/custom/cdn/aliexpress.txt | adblock | [View source](allowlist/custom/cdn/aliexpress.txt) |
+| Westridaz allowlist/custom/cdn/amazon.txt | adblock | [View source](allowlist/custom/cdn/amazon.txt) |
+| Westridaz allowlist/custom/cdn/buffer.txt | adblock | [View source](allowlist/custom/cdn/buffer.txt) |
+| Westridaz allowlist/custom/cdn/cloudflare.txt | adblock | [View source](allowlist/custom/cdn/cloudflare.txt) |
+| Westridaz allowlist/custom/cdn/embedly.txt | adblock | [View source](allowlist/custom/cdn/embedly.txt) |
+| Westridaz allowlist/custom/cdn/fastly.txt | adblock | [View source](allowlist/custom/cdn/fastly.txt) |
+| Westridaz allowlist/custom/cdn/https-everywhere.txt | adblock | [View source](allowlist/custom/cdn/https-everywhere.txt) |
+| Westridaz allowlist/custom/cdn/jsdelivr.txt | adblock | [View source](allowlist/custom/cdn/jsdelivr.txt) |
+| Westridaz allowlist/custom/cdn/optimizely.txt | adblock | [View source](allowlist/custom/cdn/optimizely.txt) |
+| Westridaz allowlist/custom/cdn/runescape.txt | adblock | [View source](allowlist/custom/cdn/runescape.txt) |
+| Westridaz allowlist/custom/cdn/woopic.txt | adblock | [View source](allowlist/custom/cdn/woopic.txt) |
+| Westridaz allowlist/custom/dns/akadns.txt | adblock | [View source](allowlist/custom/dns/akadns.txt) |
+| Westridaz allowlist/custom/dns/no-ip.txt | adblock | [View source](allowlist/custom/dns/no-ip.txt) |
+| Westridaz allowlist/custom/url-shorteners.txt | adblock | [View source](allowlist/custom/url-shorteners.txt) |
 
 <details>
 <summary><strong>View all 27 external blocklist sources</strong></summary>
