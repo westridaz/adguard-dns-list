@@ -62,16 +62,16 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Blocked domains</td><td align="right">289,727</td></tr>
-<tr><td>Blocking rules</td><td align="right">289,730</td></tr>
-<tr><td>Exception rules</td><td align="right">3,468</td></tr>
-<tr><td>Total rules</td><td align="right">293,198</td></tr>
-<tr><td>Unique rules</td><td align="right">293,198</td></tr>
+<tr><td>Blocked domains</td><td align="right">419,645</td></tr>
+<tr><td>Blocking rules</td><td align="right">419,749</td></tr>
+<tr><td>Exception rules</td><td align="right">3,477</td></tr>
+<tr><td>Total rules</td><td align="right">423,226</td></tr>
+<tr><td>Unique rules</td><td align="right">423,226</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
-<tr><td>Sources</td><td align="right">110</td></tr>
-<tr><td>File size</td><td align="right">6.30 MiB</td></tr>
+<tr><td>Sources</td><td align="right">120</td></tr>
+<tr><td>File size</td><td align="right">9.43 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 17:33:38 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 17:36:41 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -89,14 +89,14 @@ The blocklist already includes the exceptions; the separate allowlist is optiona
 </thead>
 <tbody>
 <tr><td>Previous blocking rules</td><td align="right">289,730</td></tr>
-<tr><td>Current blocking rules</td><td align="right">289,730</td></tr>
-<tr><td>Added rules</td><td align="right">+0</td></tr>
-<tr><td>Removed rules</td><td align="right">-0</td></tr>
-<tr><td>Net change</td><td align="right">+0</td></tr>
+<tr><td>Current blocking rules</td><td align="right">419,749</td></tr>
+<tr><td>Added rules</td><td align="right">+130,180</td></tr>
+<tr><td>Removed rules</td><td align="right">-152</td></tr>
+<tr><td>Net change</td><td align="right">+130,028</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">57</td></tr>
+<tr><td>Historical records</td><td align="right">58</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -122,7 +122,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 ## Blocklist Sources
 
 <!-- SOURCES_START -->
-**Total sources: 110** · **Private: 2** · **Public: 62** · **External blocklists: 27** · **External allowlists: 19**
+**Total sources: 120** · **Private: 2** · **Public: 67** · **External blocklists: 32** · **External allowlists: 19**
 
 ### 🔒 Private Sources
 
@@ -138,6 +138,11 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Westridaz Test Hosts | hosts | [View source](blocklist/internal/blocklist.internal.hosts.list) |
 | Westridaz Custom Blocklist | adblock | [View source](blocklist/internal/blocklist.internal.domains.list) |
 | Westridaz Custom Allowlist | adblock | [View source](allowlist/internal/allowlist.internal.domains.list) |
+| Westridaz blocklist/custom/scam.txt | adblock | [View source](blocklist/custom/scam.txt) |
+| Westridaz blocklist/custom/services/amazon.txt | adblock | [View source](blocklist/custom/services/amazon.txt) |
+| Westridaz blocklist/custom/services/apple.txt | adblock | [View source](blocklist/custom/services/apple.txt) |
+| Westridaz blocklist/custom/services/sonos.txt | adblock | [View source](blocklist/custom/services/sonos.txt) |
+| Westridaz blocklist/custom/services/urban-vpn.txt | adblock | [View source](blocklist/custom/services/urban-vpn.txt) |
 | Westridaz allowlist/custom/cdn/akamai.txt | adblock | [View source](allowlist/custom/cdn/akamai.txt) |
 | Westridaz allowlist/custom/cdn/aliexpress.txt | adblock | [View source](allowlist/custom/cdn/aliexpress.txt) |
 | Westridaz allowlist/custom/cdn/amazon.txt | adblock | [View source](allowlist/custom/cdn/amazon.txt) |
@@ -199,11 +204,12 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Westridaz allowlist/custom/url-shorteners.txt | adblock | [View source](allowlist/custom/url-shorteners.txt) |
 
 <details>
-<summary><strong>View all 27 external blocklist sources</strong></summary>
+<summary><strong>View all 32 external blocklist sources</strong></summary>
 
 | Source | Type | Location |
 |---|---|---|
 | AdAway Hosts | hosts | [View source](https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt) |
+| AdGuard CNAME disguised trackers list | adblock | [View source](https://raw.githubusercontent.com/AdguardTeam/cname-trackers/master/data/combined_disguised_trackers.txt) |
 | anudeepND - Adservers | hosts | [View source](https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt) |
 | anudeepND - Facebook | hosts | [View source](https://raw.githubusercontent.com/anudeepND/blacklist/master/facebook.txt) |
 | BarbBlock | hosts | [View source](https://paulgb.github.io/BarbBlock/blacklists/hosts-file.txt) |
@@ -221,6 +227,7 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | Lightswitch05 - Tracking Aggressive | hosts | [View source](https://www.github.developerdan.com/hosts/lists/tracking-aggressive-extended.txt) |
 | NoCoin Filter List | hosts | [View source](https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt) |
 | OISD Big List | adblock | [View source](https://big.oisd.nl) |
+| Perflyst and Dandelion Sprout&#x27;s Smart-TV Blocklist | adblock | [View source](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt) |
 | POL: Polish filters for Pi hole | hosts | [View source](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt) |
 | PolishFiltersTeam - KADhosts | hosts | [View source](https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt) |
 | StevenBlack - Hosts | hosts | [View source](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) |
@@ -230,6 +237,9 @@ Up to 365 successful compilations are retained. Rule changes include exceptions.
 | VNM: ABPVN List | hosts | [View source](https://abpvn.com/android/abpvn.txt) |
 | WindowsSpyBlocker - Hosts spy rules | hosts | [View source](https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt) |
 | Winhelp MVPS Hosts | hosts | [View source](https://winhelp2002.mvps.org/hosts.txt) |
+| adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt | adblock | [View source](https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt) |
+| adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt | adblock | [View source](https://adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt) |
+| raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt | adblock | [View source](https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt) |
 
 </details>
 

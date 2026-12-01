@@ -2,11 +2,11 @@
 ! Description: Compiled exception rules, already included in blocklist.txt
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total allowlist rules: 3,468
-! Total rules: 3,468
-! Unique rules: 3,468
+! Total allowlist rules: 3,477
+! Total rules: 3,477
+! Unique rules: 3,477
 ! Duplicate rules: 0
-! Last modified: 2026-12-01 17:33:38 CET
+! Last modified: 2026-12-01 17:36:41 CET
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 
 @@||analytics.example.org^
@@ -225,6 +225,15 @@
 @@||z.cdn.turner.com^$important
 @@||zee.cws.conviva.com^$important
 @@||zeustracker.abuse.ch^$important
+@@||mhc-ajax-eu.myhomescreen.tv^
+@@||mhc-ajax-eu-s2.myhomescreen.tv^
+@@||mhc-xpana-eu.myhomescreen.tv^
+@@||mhc-xpana-eu-s2.myhomescreen.tv^
+@@||infolink.pavv.co.kr^
+@@||hbbtv.zdf.de^
+@@||hbbtv.prosieben.de^
+@@||hbbtv.redbutton.de^
+@@||hbbtv.kika.de^
 @@|blog.ipfs.io^$important
 @@|checkpoint-*.ipns.network^$important
 @@|docs.ipfs.io^$important
