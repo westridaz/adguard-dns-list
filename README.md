@@ -72,16 +72,16 @@ The blocklist already includes all exception rules, so the separate allowlist is
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Blocked domains</td><td align="right">2,221,014</td></tr>
-<tr><td>Blocking rules</td><td align="right">2,221,123</td></tr>
+<tr><td>Blocked domains</td><td align="right">2,221,091</td></tr>
+<tr><td>Blocking rules</td><td align="right">2,221,200</td></tr>
 <tr><td>Exception rules</td><td align="right">3,477</td></tr>
-<tr><td>Total rules</td><td align="right">2,224,600</td></tr>
-<tr><td>Unique rules</td><td align="right">2,224,600</td></tr>
+<tr><td>Total rules</td><td align="right">2,224,677</td></tr>
+<tr><td>Unique rules</td><td align="right">2,224,677</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
 <tr><td>Sources</td><td align="right">139</td></tr>
 <tr><td>File size</td><td align="right">49.45 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 20:26:24 CET</td></tr>
+<tr><td>Last updated</td><td align="right">2026-12-01 22:35:12 CET</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -98,15 +98,15 @@ The blocklist already includes all exception rules, so the separate allowlist is
 <tr><th>Compilation changes</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Previous blocking rules</td><td align="right">2,220,769</td></tr>
-<tr><td>Current blocking rules</td><td align="right">2,221,123</td></tr>
-<tr><td>Added rules</td><td align="right">+362</td></tr>
-<tr><td>Removed rules</td><td align="right">-8</td></tr>
-<tr><td>Net change</td><td align="right">+354</td></tr>
+<tr><td>Previous blocking rules</td><td align="right">2,221,123</td></tr>
+<tr><td>Current blocking rules</td><td align="right">2,221,200</td></tr>
+<tr><td>Added rules</td><td align="right">+89</td></tr>
+<tr><td>Removed rules</td><td align="right">-12</td></tr>
+<tr><td>Net change</td><td align="right">+77</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">64</td></tr>
+<tr><td>Historical records</td><td align="right">65</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
