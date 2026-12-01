@@ -16,17 +16,17 @@
     "sources": {
         "blocklist/internal/blocklist.internal.hosts.list": {
             "name": "Westridaz Test Hosts",
-            "source": "sources/hosts.txt",
+            "source": ".compiler-inputs/hosts.txt",
             "type": "hosts"
         },
         "blocklist/internal/blocklist.internal.domains.list": {
             "name": "Westridaz Custom Blocklist",
-            "source": "sources/custom-blocklist.txt",
+            "source": ".compiler-inputs/custom-blocklist.txt",
             "type": "adblock"
         },
         "allowlist/internal/allowlist.internal.domains.list": {
             "name": "Westridaz Custom Allowlist",
-            "source": "sources/custom-allowlist.txt",
+            "source": ".compiler-inputs/custom-allowlist.txt",
             "type": "adblock"
         },
         "https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt": {
@@ -697,12 +697,12 @@
         },
         "THREATFOX": {
             "name": "ThreatFox Malware Domains",
-            "source": "sources/private/threatfox.txt",
+            "source": ".compiler-inputs/private/threatfox.txt",
             "type": "hosts"
         },
         "URLHAUS_ABUSE": {
             "name": "URLhaus Malware Domains",
-            "source": "sources/private/urlhaus.txt",
+            "source": ".compiler-inputs/private/urlhaus.txt",
             "type": "hosts"
         }
     }

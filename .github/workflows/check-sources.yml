@@ -9,7 +9,6 @@ on:
       - main
     paths:
       - 'configuration.json'
-      - 'sources/**'
       - 'scripts/check_sources.py'
       - 'scripts/download_private_sources.py'
       - '.github/workflows/check-sources.yml'

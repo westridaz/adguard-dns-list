@@ -18,4 +18,6 @@ __pycache__/
 .env.local
 
 # Authenticated source downloads
-/sources/private/
+
+# Temporary compiler inputs (including authenticated downloads)
+/.compiler-inputs/

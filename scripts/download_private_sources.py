@@ -21,7 +21,7 @@ DOMAIN = re.compile(
     r'[a-z](?:[a-z0-9-]{0,61}[a-z0-9])?', re.I
 )
 LIMIT = 50 * 1024 * 1024
-DIRECTORY = Path('sources/private')
+DIRECTORY = Path('.compiler-inputs/private')
 
 
 def download(name, hosts):

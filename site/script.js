@@ -26,8 +26,8 @@ async function loadStats() {
   }
 }
 const privateSites = new Map([
-  ['sources/private/threatfox.txt', 'https://threatfox.abuse.ch/'],
-  ['sources/private/urlhaus.txt', 'https://urlhaus.abuse.ch/']
+  ['.compiler-inputs/private/threatfox.txt', 'https://threatfox.abuse.ch/'],
+  ['.compiler-inputs/private/urlhaus.txt', 'https://urlhaus.abuse.ch/']
 ]);
 function renderSources(id, entries) {
   const list = byId(id);
@@ -60,14 +60,14 @@ async function loadSources() {
     if (!Array.isArray(config.sources)) throw new Error('Invalid public configuration');
     const groups = {private: [], public: [], external: []};
     for (const source of config.sources) {
-      const path = String(source.source || '').replace(/^\.\//, '');
+      const path = String(source.source || '').replace(/^\.\//, '').replace(/^sources\//, '.compiler-inputs/');
       const entry = {name: String(source.name || 'Unnamed source'), type: String(source.type || 'adblock')};
-      if (path.startsWith('sources/private/')) {
+      if (path.startsWith('.compiler-inputs/private/')) {
         entry.href = privateSites.get(path);
         entry.label = 'Official website ↗';
         groups.private.push(entry);
-      } else if (path.startsWith('sources/') && !path.includes('..')) {
-        const maintained = {'sources/hosts.txt':'blocklist/internal/blocklist.internal.hosts.list','sources/custom-blocklist.txt':'blocklist/internal/blocklist.internal.domains.list','sources/custom-allowlist.txt':'allowlist/internal/allowlist.internal.domains.list'};
+      } else if (path.startsWith('.compiler-inputs/') && !path.includes('..')) {
+        const maintained = {'.compiler-inputs/hosts.txt':'blocklist/internal/blocklist.internal.hosts.list','.compiler-inputs/custom-blocklist.txt':'blocklist/internal/blocklist.internal.domains.list','.compiler-inputs/custom-allowlist.txt':'allowlist/internal/allowlist.internal.domains.list'};
         entry.href = repo + '/blob/main/' + (maintained[path] || path).split('/').map(encodeURIComponent).join('/');
         entry.label = 'View source ↗';
         groups.public.push(entry);

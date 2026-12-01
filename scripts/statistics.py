@@ -177,17 +177,17 @@ else:
 sources_start = "<!-- SOURCES_START -->"
 sources_end = "<!-- SOURCES_END -->"
 private_websites = {
-    "sources/private/threatfox.txt": "https://threatfox.abuse.ch/",
-    "sources/private/urlhaus.txt": "https://urlhaus.abuse.ch/"
+    ".compiler-inputs/private/threatfox.txt": "https://threatfox.abuse.ch/",
+    ".compiler-inputs/private/urlhaus.txt": "https://urlhaus.abuse.ch/"
 }
 private_sources = []
 public_sources = []
 external_sources = []
 for source in config["sources"]:
     location = source["source"]
-    if location.startswith("sources/private/"):
+    if location.startswith(".compiler-inputs/private/"):
         private_sources.append(source)
-    elif location.startswith("sources/"):
+    elif location.startswith(".compiler-inputs/"):
         public_sources.append(source)
     else:
         external_sources.append(source)
@@ -207,9 +207,9 @@ def source_row(source, private=False):
         name = f"**🔒 Private — {name}**"
     else:
         location = {
-            "sources/hosts.txt": "blocklist/internal/blocklist.internal.hosts.list",
-            "sources/custom-blocklist.txt": "blocklist/internal/blocklist.internal.domains.list",
-            "sources/custom-allowlist.txt": "allowlist/internal/allowlist.internal.domains.list",
+            ".compiler-inputs/hosts.txt": "blocklist/internal/blocklist.internal.hosts.list",
+            ".compiler-inputs/custom-blocklist.txt": "blocklist/internal/blocklist.internal.domains.list",
+            ".compiler-inputs/custom-allowlist.txt": "allowlist/internal/allowlist.internal.domains.list",
         }.get(location, location)
         link = f"[View source]({quote(location, safe=':/?&=%@+#~!$*,;[]')})"
     return f"| {name} | {source_type} | {link} |"

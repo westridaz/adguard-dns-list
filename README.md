@@ -288,8 +288,7 @@ Do not put authenticated URLs in the public files. Existing source options are
 preserved in `source-settings.json`. The external allowlist files are reserved
 for a future conversion feature and must remain empty for now.
 
-The legacy `sources/` paths are retained as generated compiler compatibility
-inputs; edit the new lists instead. Changes trigger automatic compilation.
+Compiler inputs are generated temporarily in `.compiler-inputs/` and are not committed. Changes to the maintained lists trigger automatic compilation.
 
 ## Automatic Updates
 
@@ -459,7 +458,6 @@ Raw history URL:
     │   ├── internal/
     │   └── external/
     ├── scripts/
-    ├── sources/                 # Legacy compiler compatibility inputs
     ├── site/
     ├── assets/
     ├── source-settings.json

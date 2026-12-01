@@ -17,7 +17,6 @@ on:
       - 'configuration.json'
       - 'package.json'
       - 'package-lock.json'
-      - 'sources/**'
       - 'scripts/**'
       - 'README.md'
       - '.gitignore'
