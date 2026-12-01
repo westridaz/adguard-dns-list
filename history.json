@@ -600,5 +600,19 @@
         "removed_rules": 0,
         "net_change": 5,
         "safety_status": "Passed"
+    },
+    {
+        "timestamp": "2026-12-01T15:55:49.640062+00:00",
+        "blocked_domains": 289725,
+        "blocking_rules": 289728,
+        "allowlist_rules": 3093,
+        "total_rules": 292821,
+        "duplicate_rules": 0,
+        "sources": 48,
+        "file_size_bytes": 6596576,
+        "added_rules": 0,
+        "removed_rules": 0,
+        "net_change": 0,
+        "safety_status": "Passed"
     }
 ]

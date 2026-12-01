@@ -2,7 +2,7 @@
 <title>Unique blocked domains</title>
 <rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
 <text x="92.00" y="29.00" font-size="20" text-anchor="start" fill="#0f172a" font-weight="bold">Unique blocked domains</text>
-<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 43 successful compilation(s) | Europe/Amsterdam | chronological order</text>
+<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 44 successful compilation(s) | Europe/Amsterdam | chronological order</text>
 <path d="M 92 270.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="274.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">0</text>
 <path d="M 92 218.00 H 932" stroke="#e2e8f0"/>
@@ -13,16 +13,16 @@
 <text x="82.00" y="118.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">3,000,000</text>
 <path d="M 92 62.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="66.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">4,000,000</text>
-<polyline points="101.77,269.78 121.30,269.78 140.84,269.78 160.37,269.78 179.91,269.78 199.44,269.78 218.98,269.78 238.51,269.78 258.05,269.78 277.58,269.78 297.12,269.78 316.65,269.78 336.19,269.78 355.72,269.78 375.26,269.78 394.79,269.69 414.33,269.69 433.86,269.69 453.40,269.69 472.93,193.37 492.47,192.69 512.00,192.69 531.53,192.69 551.07,192.69 570.60,192.69 590.14,192.69 609.67,192.65 629.21,192.63 648.74,192.63 668.28,192.63 687.81,192.63 707.35,192.63 726.88,192.63 746.42,192.63 765.95,192.63 785.49,192.63 805.02,192.63 824.56,192.63 844.09,183.84 863.63,183.84 883.16,254.92 902.70,254.93 922.23,254.93" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="101.55,269.78 120.64,269.78 139.73,269.78 158.82,269.78 177.91,269.78 197.00,269.78 216.09,269.78 235.18,269.78 254.27,269.78 273.36,269.78 292.45,269.78 311.55,269.78 330.64,269.78 349.73,269.78 368.82,269.78 387.91,269.69 407.00,269.69 426.09,269.69 445.18,269.69 464.27,193.37 483.36,192.69 502.45,192.69 521.55,192.69 540.64,192.69 559.73,192.69 578.82,192.69 597.91,192.65 617.00,192.63 636.09,192.63 655.18,192.63 674.27,192.63 693.36,192.63 712.45,192.63 731.55,192.63 750.64,192.63 769.73,192.63 788.82,192.63 807.91,192.63 827.00,183.84 846.09,183.84 865.18,254.92 884.27,254.93 903.36,254.93 922.45,254.93" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
 <text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#0969da" font-weight="bold">Latest: 289,725 blocked domains</text>
-<text x="101.77" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="101.77" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
-<text x="297.12" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="297.12" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:58 CET</text>
-<text x="512.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="512.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">23:18 CET</text>
-<text x="726.88" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="726.88" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">02:48 CET</text>
-<text x="922.23" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="922.23" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">16:54 CET</text>
+<text x="101.55" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="101.55" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
+<text x="311.55" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="311.55" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:01 CET</text>
+<text x="521.55" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="521.55" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">23:26 CET</text>
+<text x="712.45" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="712.45" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">02:48 CET</text>
+<text x="922.45" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="922.45" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">16:55 CET</text>
 </svg>
