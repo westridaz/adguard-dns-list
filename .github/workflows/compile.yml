@@ -54,6 +54,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '24'
+          cache: 'npm'
 
       - name: Compile and publish with bounded retries
         shell: bash
@@ -68,6 +69,16 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          timed() {
+            local label="$1" start=$SECONDS elapsed
+            shift
+            "$@"
+            elapsed=$((SECONDS - start))
+            printf 'Timing: %s — %dm %02ds\n' "$label" "$((elapsed / 60))" "$((elapsed % 60))"
+            printf '| %s | %s | %dm %02ds |\n' "$attempt" "$label" "$((elapsed / 60))" "$((elapsed % 60))" >> "$GITHUB_STEP_SUMMARY"
+          }
+          printf '## Compilation timings\n\n| Attempt | Stage | Duration |\n|---|---|---|\n' >> "$GITHUB_STEP_SUMMARY"
 
           for attempt in 1 2 3; do
             echo "::group::Compilation attempt $attempt of 3"
@@ -92,7 +103,7 @@ jobs:
             test -f scripts/export_allowlist.py
 
             echo 'Generate configuration from lists'
-            python3 scripts/generate_config.py
+            timed "Configuration and external allowlists" python3 scripts/generate_config.py
             test -s "$CONFIG_FILE"
 
             echo 'Validate configuration'
@@ -101,40 +112,40 @@ jobs:
             python3 -m json.tool source-settings.json > /dev/null
 
             echo 'Download authenticated sources'
-            THREATFOX="$threatfox_secret" URLHAUS_ABUSE="$urlhaus_secret" python3 scripts/download_private_sources.py
+            THREATFOX="$threatfox_secret" URLHAUS_ABUSE="$urlhaus_secret" timed "Private downloads" python3 scripts/download_private_sources.py
 
             echo 'Check blocklist sources'
-            python3 scripts/check_sources.py
+            timed "Source checks" python3 scripts/check_sources.py
 
             echo 'Install dependencies'
-            npm ci
+            timed "Dependency installation" npm ci --prefer-offline
 
             echo 'Verify dependencies'
             npm ls ajv jsonpointer lodash --all
             test -x node_modules/.bin/hostlist-compiler
 
             echo 'Security audit'
-            npm audit --audit-level=moderate
+            timed "Security audit" npm audit --audit-level=moderate
 
             echo 'Compile blocklist'
-            npm run compile
+            timed "Compiler" npm run compile
 
             echo 'Verify output'
             test -s "$OUTPUT_FILE"
             grep -q '^||' "$OUTPUT_FILE"
 
             echo 'Verify duplicates and generate statistics'
-            python3 scripts/statistics.py
+            timed "Statistics" python3 scripts/statistics.py
 
             echo 'Export compiled allowlist'
-            python3 scripts/export_allowlist.py
+            timed "Allowlist export" python3 scripts/export_allowlist.py
             test -f allowlist.txt
 
             echo 'Check compilation safety and record history'
-            python3 scripts/safety.py
+            timed "Safety verification" python3 scripts/safety.py
 
             echo 'Generate history graphs'
-            python3 scripts/graphs.py
+            timed "Graphs" python3 scripts/graphs.py
             test -s assets/blocklist-growth.svg
             test -s assets/compilation-changes.svg
 
