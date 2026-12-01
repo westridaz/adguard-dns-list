@@ -1,1 +1,4 @@
 # Add one public source URL per line.
+https://raw.githubusercontent.com/GoodnessJSON/PiHole-Whitelist/refs/heads/master/lists/whitelist.txt
+https://raw.githubusercontent.com/GoodnessJSON/PiHole-Whitelist/master/lists/optional-list.txt
+https://raw.githubusercontent.com/Dogino/Discord-Phishing-URLs/main/official-domains.txt
