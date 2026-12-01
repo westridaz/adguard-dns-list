@@ -26,7 +26,7 @@ def write(path, text):
 
 def lines(path):
     return [s.strip() for s in (ROOT / path).read_text(encoding='utf-8-sig').splitlines()
-            if s.strip() and not s.lstrip().startswith(('#', '!'))]
+            if s.strip() and not s.lstrip().startswith(('#', '!', '//'))]
 
 
 def public_url(url):
@@ -94,7 +94,7 @@ def fetch_allowlist(url):
     rules = []
     for number, line in enumerate(text.splitlines(), 1):
         entry = line.strip()
-        if not entry or entry.startswith(('!', '#')) or entry in ('[Adblock Plus 2.0]', '[Adblock Plus 3.0]'):
+        if not entry or entry.startswith(('!', '#', '//')) or entry in ('[Adblock Plus 2.0]', '[Adblock Plus 3.0]'):
             continue
         if DOMAIN.fullmatch(entry):
             entry = '@@||' + entry + '^'
