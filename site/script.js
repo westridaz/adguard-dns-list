@@ -67,7 +67,8 @@ async function loadSources() {
         entry.label = 'Official website ↗';
         groups.private.push(entry);
       } else if (path.startsWith('sources/') && !path.includes('..')) {
-        entry.href = repo + '/blob/main/' + path.split('/').map(encodeURIComponent).join('/');
+        const maintained = {'sources/hosts.txt':'blocklist/internal/blocklist.internal.hosts.list','sources/custom-blocklist.txt':'blocklist/internal/blocklist.internal.domains.list','sources/custom-allowlist.txt':'allowlist/internal/allowlist.internal.domains.list'};
+        entry.href = repo + '/blob/main/' + (maintained[path] || path).split('/').map(encodeURIComponent).join('/');
         entry.label = 'View source ↗';
         groups.public.push(entry);
       } else {

@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/website-online-39ff9a?style=for-the-badge&logo=githubpages&logoColor=00150d)](https://westridaz.github.io/adguard-dns-list/)
 [![Blocklist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocking_rules&label=Blocklist&color=blue&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/blocklist.txt)
-[![Allowlist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules&label=Allowlist&color=brightgreen&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/sources/custom-allowlist.txt)
+[![Allowlist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules&label=Allowlist&color=brightgreen&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/allowlist.txt)
 
 [![Compile DNS Blocklist](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 [![Check Sources](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml)
@@ -39,7 +39,10 @@ Add the following URL to AdGuard Home:
 
     https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt
 
-[View / Download Blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt)
+[View / Download Blocklist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt) · [Compiled allowlist](https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/allowlist.txt)
+
+The combined blocklist already includes all compiled exceptions. The separate
+allowlist is provided for inspection or optional use; it is not required.
 
 ## Statistics and Compilation Changes
 
@@ -55,16 +58,16 @@ Add the following URL to AdGuard Home:
 <tr><th>Statistic</th><th>Value</th></tr>
 </thead>
 <tbody>
-<tr><td>Unique blocked domains</td><td align="right">1,487,593</td></tr>
-<tr><td>Total blocking rules</td><td align="right">1,489,164</td></tr>
+<tr><td>Unique blocked domains</td><td align="right">1,486,799</td></tr>
+<tr><td>Total blocking rules</td><td align="right">1,488,367</td></tr>
 <tr><td>Allowlist rules</td><td align="right">3,249</td></tr>
-<tr><td>Total rules</td><td align="right">1,492,413</td></tr>
-<tr><td>Unique rules</td><td align="right">1,492,413</td></tr>
+<tr><td>Total rules</td><td align="right">1,491,616</td></tr>
+<tr><td>Unique rules</td><td align="right">1,491,616</td></tr>
 <tr><td>Duplicate rules</td><td align="right">0</td></tr>
 <tr><td>Source lists</td><td align="right">80</td></tr>
-<tr><td>File size</td><td align="right">31.34 MiB</td></tr>
+<tr><td>File size</td><td align="right">31.33 MiB</td></tr>
 <tr><td>Compiler</td><td align="right">v3.0.0</td></tr>
-<tr><td>Last updated</td><td align="right">2026-12-01 00:25:11 UTC</td></tr>
+<tr><td>Last updated</td><td align="right">2026-11-30 23:01:10 UTC</td></tr>
 <tr><td>Update frequency</td><td align="right">Daily</td></tr>
 </tbody>
 </table>
@@ -82,14 +85,14 @@ Add the following URL to AdGuard Home:
 </thead>
 <tbody>
 <tr><td>Previous blocking rules</td><td align="right">1,488,367</td></tr>
-<tr><td>Current blocking rules</td><td align="right">1,489,164</td></tr>
-<tr><td>Added rules</td><td align="right">+1,352</td></tr>
-<tr><td>Removed rules</td><td align="right">-555</td></tr>
-<tr><td>Net change</td><td align="right">+797</td></tr>
+<tr><td>Current blocking rules</td><td align="right">1,488,367</td></tr>
+<tr><td>Added rules</td><td align="right">+2,885</td></tr>
+<tr><td>Removed rules</td><td align="right">-0</td></tr>
+<tr><td>Net change</td><td align="right">+2,885</td></tr>
 <tr><td>Rule-count drop</td><td align="right">0.00%</td></tr>
 <tr><td>Maximum allowed drop</td><td align="right">20%</td></tr>
 <tr><td>Safety status</td><td align="right">Passed</td></tr>
-<tr><td>Historical records</td><td align="right">27</td></tr>
+<tr><td>Historical records</td><td align="right">26</td></tr>
 </tbody>
 </table>
 <!-- CHANGES_END -->
@@ -223,8 +226,9 @@ Added and removed rules include exceptions as well as blocking rules.
 
 <!-- SOURCES_END -->
 
-All blocklist sources and compiler transformations are
-configured in [configuration.json](configuration.json).
+Source lists are maintained in [blocklist/](blocklist/) and [allowlist/](allowlist/).
+[configuration.json](configuration.json) is generated automatically; existing
+source-specific settings are retained in [source-settings.json](source-settings.json).
 
 ## Features
 
@@ -268,32 +272,24 @@ configured in [configuration.json](configuration.json).
 6. Paste the subscription URL.
 7. Save and update your filters.
 
-## Custom Rules
-
-Personal blocking and exception rules are maintained
-in the following files:
+## Custom Rules and Source Maintenance
 
 | File | Purpose |
 |---|---|
-| [hosts.txt](sources/hosts.txt) | Local hosts list |
-| [custom-blocklist.txt](sources/custom-blocklist.txt) | Custom blocking rules |
-| [custom-allowlist.txt](sources/custom-allowlist.txt) | Custom exception rules |
+| [Internal hosts](blocklist/internal/blocklist.internal.hosts.list) | Hosts entries or bare domains |
+| [Internal blocklist](blocklist/internal/blocklist.internal.domains.list) | Domains or existing AdGuard blocking rules |
+| [Internal allowlist](allowlist/internal/allowlist.internal.domains.list) | Domains or existing AdGuard exceptions |
+| [External hosts](blocklist/external/blocklist.external.hosts.list) | Public hosts URLs |
+| [External AdGuard lists](blocklist/external/blocklist.external.adblock.list) | Public AdGuard-format URLs |
+| [Private feeds](blocklist/external/blocklist.external.private.list) | Secret identifiers only |
 
-### Blocking Rules
+Add one domain or URL per line. Blank lines and comments are ignored.
+Do not put authenticated URLs in the public files. Existing source options are
+preserved in `source-settings.json`. The external allowlist files are reserved
+for a future conversion feature and must remain empty for now.
 
-Standard AdGuard DNS blocking syntax:
-
-    ||ads.example.com^
-    ||tracking.example.com^
-
-### Allowlist Rules
-
-Standard AdGuard DNS exception syntax:
-
-    @@||allowed.example.com^
-
-Changes to these files automatically trigger
-a new compilation.
+The legacy `sources/` paths are retained as generated compiler compatibility
+inputs; edit the new lists instead. Changes trigger automatic compilation.
 
 ## Automatic Updates
 
@@ -455,38 +451,25 @@ Raw history URL:
 ## Repository Structure
 
     adguard-dns-list/
-    ├── .github/
-    │   ├── dependabot.yml
-    │   └── workflows/
-    │       ├── compile.yml
-    │       ├── check-sources.yml
-    │       ├── automated-checks.yml
-    │       └── potential-duplicates.yml
-    ├── assets/
-    │   ├── blocklist-growth.svg
-    │   └── compilation-changes.svg
+    ├── .github/workflows/
+    ├── blocklist/
+    │   ├── internal/
+    │   └── external/
+    ├── allowlist/
+    │   ├── internal/
+    │   └── external/
     ├── scripts/
-    │   ├── statistics.py
-    │   ├── check_sources.py
-    │   ├── safety.py
-    │   └── graphs.py
-    ├── sources/
-    │   ├── hosts.txt
-    │   ├── custom-blocklist.txt
-    │   └── custom-allowlist.txt
-    ├── .gitignore
-    ├── .pre-commit-config.yaml
-    ├── package.json
-    ├── package-lock.json
-    ├── configuration.json
-    ├── blocklist.txt
+    ├── sources/                 # Legacy compiler compatibility inputs
+    ├── site/
+    ├── assets/
+    ├── source-settings.json
+    ├── configuration.json       # Generated
+    ├── blocklist.txt            # Combined blocking and exception rules
+    ├── allowlist.txt            # Compiled exceptions
     ├── statistics.json
     ├── history.json
     ├── README.md
     └── LICENSE
-
-The compiled blocklist, statistics and historical
-records are generated automatically.
 
 ## Reporting Issues
 

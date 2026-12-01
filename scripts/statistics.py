@@ -206,6 +206,11 @@ def source_row(source, private=False):
         link = f"[Official website]({website})" if website else "Authenticated source"
         name = f"**🔒 Private — {name}**"
     else:
+        location = {
+            "sources/hosts.txt": "blocklist/internal/blocklist.internal.hosts.list",
+            "sources/custom-blocklist.txt": "blocklist/internal/blocklist.internal.domains.list",
+            "sources/custom-allowlist.txt": "allowlist/internal/allowlist.internal.domains.list",
+        }.get(location, location)
         link = f"[View source]({quote(location, safe=':/?&=%@+#~!$*,;[]')})"
     return f"| {name} | {source_type} | {link} |"
 

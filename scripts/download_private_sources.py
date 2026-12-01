@@ -53,8 +53,13 @@ def main():
     DIRECTORY.mkdir(parents=True, exist_ok=True)
     for filename, _ in FEEDS.values():
         (DIRECTORY / filename).unlink(missing_ok=True)
+    selected = [line.strip() for line in Path("blocklist/external/blocklist.external.private.list").read_text(encoding="utf-8").splitlines() if line.strip() and not line.lstrip().startswith(("#", "!"))]
+    if len(set(selected)) != len(selected) or any(name not in FEEDS for name in selected):
+        print("::error::Invalid private source selection.")
+        return 1
     results = {}
-    for name, (filename, hosts) in FEEDS.items():
+    for name in selected:
+        filename, hosts = FEEDS[name]
         try:
             results[filename] = download(name, hosts)
             print(f'{name}: OK ({len(results[filename])} unique hosts)')

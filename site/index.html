@@ -34,7 +34,7 @@
     <section id="quickstart"><p class="eyebrow">01 // QUICKSTART</p><h2>Plug into AdGuard Home.</h2><p class="muted">One subscription. Combined blocking and exception rules for AdGuard Home.</p>
       <div class="panel"><div class="panel-head"><h3>Westridaz DNS Blocklist</h3><span class="tag">AdGuard DNS syntax</span></div>
         <div class="urlbox"><code id="subscription">https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt</code><button id="copy" type="button">Copy URL</button></div><p id="copy-status" role="status" class="muted"></p>
-        <a href="https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt">View / download blocklist ↗</a>
+        <a href="https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/blocklist.txt">View / download blocklist ↗</a> · <a href="https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/allowlist.txt">View / download compiled allowlist ↗</a>
       </div>
       <ol class="steps"><li>Open your AdGuard Home dashboard.</li><li>Go to Filters → DNS blocklists.</li><li>Choose Add blocklist → Add a custom list.</li><li>Enter the name and URL above, save and update your filters.</li></ol>
       <p class="muted">This comprehensive list may block legitimate services. Review sources and use local exceptions where necessary.</p>
@@ -47,17 +47,20 @@
       </div><div class="charts"><figure><img id="growth" alt="Historical chart of unique blocked domains" loading="lazy"><figcaption>Unique blocked domains over time</figcaption></figure><figure><img id="changes" alt="Historical chart of added and removed rules" loading="lazy"><figcaption>Added and removed rules per compilation</figcaption></figure></div><p class="muted">Chart labels use Europe/Amsterdam time. Historical records are stored in UTC. <a href="https://raw.githubusercontent.com/westridaz/adguard-dns-list/main/history.json">View history JSON ↗</a></p>
     </section>
     <section id="sources"><p class="eyebrow">04 // INSIDE</p><h2>What gets curated.</h2><p id="source-status" class="muted" role="status">Loading source categories…</p><div class="source-grid"><div class="panel"><h3>🔒 Private sources <span id="private-count" class="tag">—</span></h3><ul id="private-sources" class="source-list"></ul></div><div class="panel"><h3>Public Westridaz sources <span id="public-count" class="tag">—</span></h3><ul id="public-sources" class="source-list"></ul></div></div><details class="panel"><summary id="external-title">External blocklist sources</summary><label class="search-label" for="source-search">Filter external sources</label><input id="source-search" type="search" placeholder="Search source names…"><ul id="external-sources" class="source-list"></ul></details><p><a href="https://github.com/westridaz/adguard-dns-list/blob/main/configuration.json">View public configuration ↗</a></p></section>
-    <section id="deploy"><p class="eyebrow">05 // DEPLOY</p><h2>Fork it. Make it yours.</h2><div class="deploy-grid"><div><p class="muted">Run your own copy of the public compiler and customize your DNS rules.</p><ol class="steps"><li>Fork the repository on GitHub.</li><li>Review configuration.json and upstream licenses. Remove authenticated sources unless you have your own authorized access.</li><li>Enable GitHub Actions and set Pages source to GitHub Actions.</li><li>Run the compilation and Deploy Website workflows. Use your fork’s raw blocklist URL.</li></ol><p class="muted">Repository secrets are not copied when you fork. Update the downloader and configuration together if you remove private feeds.</p></div><div class="terminal"><div class="terminal-head"><span></span><span></span><span></span><small>repository / structure</small></div><pre>adguard-dns-list/
+    <section id="deploy"><p class="eyebrow">05 // DEPLOY</p><h2>Fork it. Make it yours.</h2><div class="deploy-grid"><div><p class="muted">Run your own copy of the public compiler and customize your DNS rules.</p><ol class="steps"><li>Fork the repository on GitHub.</li><li>Review the blocklist/ and allowlist/ folders and upstream licenses. Remove authenticated sources unless you have your own authorized access.</li><li>Enable GitHub Actions and set Pages source to GitHub Actions.</li><li>Run the compilation and Deploy Website workflows. Use your fork’s raw blocklist URL.</li></ol><p class="muted">Repository secrets are not copied when you fork. Remove private secret identifiers from the private source list if you do not have authorized access.</p></div><div class="terminal"><div class="terminal-head"><span></span><span></span><span></span><small>repository / structure</small></div><pre>adguard-dns-list/
 ├── .github/workflows/
 ├── scripts/
-├── sources/
-│   ├── hosts.txt
-│   ├── custom-blocklist.txt
-│   └── custom-allowlist.txt
+├── blocklist/
+│   ├── internal/
+│   └── external/
+├── allowlist/
+│   ├── internal/
+│   └── external/
 ├── site/
 ├── assets/
 ├── configuration.json
-└── blocklist.txt</pre></div></div></section>
+├── blocklist.txt
+└── allowlist.txt</pre></div></div></section>
     <section id="contribute"><p class="eyebrow">06 // CONTRIBUTE</p><h2>Open source. Built for everyone.</h2><p class="muted">Found a false positive, missed domain or broken source? Report it on GitHub.</p><div class="actions"><a class="button primary" href="https://github.com/westridaz/adguard-dns-list/issues/new">Report an issue ↗</a><a class="button" href="https://github.com/westridaz/adguard-dns-list/stargazers">Star the project ↗</a></div></section>
   </main>
   <footer class="wrap"><p>Westridaz AdGuard DNS List · <a href="https://github.com/westridaz/adguard-dns-list/blob/main/LICENSE">GPL-3.0</a> · External sources retain their respective licenses. Not affiliated with AdGuard. Layout inspired by <a href="https://fabianoflorentino.github.io/AdGuard-Home-List/">Fabiano Florentino’s project</a>.</p><a href="#top">Back to top ↑</a></footer>
