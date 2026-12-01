@@ -2,7 +2,7 @@
 <title>Unique blocked domains</title>
 <rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
 <text x="92.00" y="29.00" font-size="20" text-anchor="start" fill="#0f172a" font-weight="bold">Unique blocked domains</text>
-<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 59 successful compilation(s) | Europe/Amsterdam | chronological order</text>
+<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 60 successful compilation(s) | Europe/Amsterdam | chronological order</text>
 <path d="M 92 270.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="274.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">0</text>
 <path d="M 92 218.00 H 932" stroke="#e2e8f0"/>
@@ -13,16 +13,16 @@
 <text x="82.00" y="118.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">3,000,000</text>
 <path d="M 92 62.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="66.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">4,000,000</text>
-<polyline points="99.12,269.78 113.36,269.78 127.59,269.78 141.83,269.78 156.07,269.78 170.31,269.78 184.54,269.78 198.78,269.78 213.02,269.78 227.25,269.78 241.49,269.78 255.73,269.78 269.97,269.78 284.20,269.78 298.44,269.78 312.68,269.69 326.92,269.69 341.15,269.69 355.39,269.69 369.63,193.37 383.86,192.69 398.10,192.69 412.34,192.69 426.58,192.69 440.81,192.69 455.05,192.69 469.29,192.65 483.53,192.63 497.76,192.63 512.00,192.63 526.24,192.63 540.47,192.63 554.71,192.63 568.95,192.63 583.19,192.63 597.42,192.63 611.66,192.63 625.90,192.63 640.14,183.84 654.37,183.84 668.61,254.92 682.85,254.93 697.08,254.93 711.32,254.93 725.56,254.93 739.80,254.93 754.03,254.93 768.27,254.93 782.51,254.93 796.75,254.93 810.98,254.93 825.22,254.93 839.46,254.93 853.69,254.93 867.93,254.93 882.17,254.93 896.41,254.93 910.64,248.18 924.88,154.53" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
-<text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#0969da" font-weight="bold">Latest: 2,220,615 blocked domains</text>
-<text x="99.12" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="99.12" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
-<text x="298.44" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="298.44" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:12 CET</text>
-<text x="512.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="512.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">02:23 CET</text>
-<text x="725.56" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="725.56" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">16:57 CET</text>
-<text x="924.88" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="924.88" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">18:23 CET</text>
+<polyline points="99.00,269.78 113.00,269.78 127.00,269.78 141.00,269.78 155.00,269.78 169.00,269.78 183.00,269.78 197.00,269.78 211.00,269.78 225.00,269.78 239.00,269.78 253.00,269.78 267.00,269.78 281.00,269.78 295.00,269.78 309.00,269.69 323.00,269.69 337.00,269.69 351.00,269.69 365.00,193.37 379.00,192.69 393.00,192.69 407.00,192.69 421.00,192.69 435.00,192.69 449.00,192.69 463.00,192.65 477.00,192.63 491.00,192.63 505.00,192.63 519.00,192.63 533.00,192.63 547.00,192.63 561.00,192.63 575.00,192.63 589.00,192.63 603.00,192.63 617.00,192.63 631.00,183.84 645.00,183.84 659.00,254.92 673.00,254.93 687.00,254.93 701.00,254.93 715.00,254.93 729.00,254.93 743.00,254.93 757.00,254.93 771.00,254.93 785.00,254.93 799.00,254.93 813.00,254.93 827.00,254.93 841.00,254.93 855.00,254.93 869.00,254.93 883.00,254.93 897.00,248.18 911.00,154.53 925.00,154.52" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round"/>
+<text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#0969da" font-weight="bold">Latest: 2,220,688 blocked domains</text>
+<text x="99.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="99.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
+<text x="309.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="309.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:16 CET</text>
+<text x="519.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="519.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">02:31 CET</text>
+<text x="715.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="715.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">16:57 CET</text>
+<text x="925.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="925.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">18:37 CET</text>
 </svg>
