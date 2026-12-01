@@ -35,7 +35,7 @@
 @@||usgovtrafficmanager.net^$important
 @@||windowsazure.us^$important
 
-# Live 
+# Live
 @@||login.live.com^$important
 @@||xbox.ipv6.microsoft.com^$important
 @@||xboxexperiencesprod.experimentation.xboxlive.com^$important
@@ -59,7 +59,7 @@
 @@||data.microsoft.com
 @@||onedrive.live.com^$important
 
-# Skype 
+# Skype
 @@||ui.skype.com^$important
 @@||apps.skype.com^$important
 
