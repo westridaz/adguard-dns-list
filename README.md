@@ -1,11 +1,14 @@
 # Westridaz AdGuard DNS List
 
+[![Website](https://img.shields.io/badge/website-online-39ff9a?style=for-the-badge&logo=githubpages&logoColor=00150d)](https://westridaz.github.io/adguard-dns-list/)
+[![Blocklist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocking_rules&label=Blocklist&color=blue&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/blocklist.txt)
+[![Allowlist](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules&label=Allowlist&color=brightgreen&style=for-the-badge)](https://github.com/westridaz/adguard-dns-list/blob/main/sources/custom-allowlist.txt)
+
 [![Compile DNS Blocklist](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/compile.yml)
 [![Check Sources](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml/badge.svg)](https://github.com/westridaz/adguard-dns-list/actions/workflows/check-sources.yml)
 [![Automated Checks](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml/badge.svg?branch=main)](https://github.com/westridaz/adguard-dns-list/actions/workflows/automated-checks.yml)
 
 ![Blocked Domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.blocked_domains&label=blocked%20domains&color=blue)
-![Allowlist Rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.allowlist_rules&label=allowlist&color=brightgreen)
 ![Total Rules](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.total_rules&label=total%20rules&color=blue)
 ![Duplicates](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.duplicate_rules&label=duplicates&color=brightgreen)
 ![Sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwestridaz%2Fadguard-dns-list%2Fmain%2Fstatistics.json&query=%24.sources&label=sources&color=blue)
