@@ -1,6 +1,14 @@
 ! Title: Westridaz AdGuard DNS Allowlist
-! Compiled exceptions; already included in blocklist.txt
-! Total allowlist rules: 3249
+! Description: Compiled exception rules, already included in blocklist.txt
+! Homepage: https://github.com/westridaz/adguard-dns-list
+! Expires: 1 day
+! Total allowlist rules: 3,249
+! Total rules: 3,249
+! Unique rules: 3,249
+! Duplicate rules: 0
+! Last modified: 2026-12-01 02:19:34 UTC
+! Compiled by @adguard/hostlist-compiler v3.0.0
+
 @@||analytics.example.org^
 @@||tracking.example.com^
 @@|*-glb-bps-gateway.p76prod.systems^$important

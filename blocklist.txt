@@ -3,15 +3,15 @@
 ! Description: A curated DNS blocklist for privacy, security and advertisement blocking.
 ! Homepage: https://github.com/westridaz/adguard-dns-list
 ! Expires: 1 day
-! Total blocked domains: 1,487,800
-! Total blocking rules: 1,489,371
+! Total blocked domains: 1,487,802
+! Total blocking rules: 1,489,373
 ! Total allowlist rules: 3,249
-! Total rules: 1,492,620
-! Unique rules: 1,492,620
+! Total rules: 1,492,622
+! Unique rules: 1,492,622
 ! Duplicate rules: 0
 ! Sources: 80
 ! License: GPL-3.0
-! Last modified: 2026-12-01T02:04:49.108Z
+! Last modified: 2026-12-01T02:19:33.160Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1490413,6 +1490413,7 @@ butikksoslo.com^
 ||topclouddefence.com^
 ||toplistgialai.com^
 ||toppansecurity.com^
+||topspinpro.com.br^
 ||torpedototo1.store^
 ||torpedototob.xyz^
 ||tortyfivev.crabdance.com^
@@ -1490983,6 +1490984,7 @@ butikksoslo.com^
 ||vcxddac.eng--digestistart.com^
 ||vd1qf14082587.cfd^
 ||vdchddh.penaltibazi.com^
+||vdia.org.in^
 ||vdigvuaz.prozhedownload.com^
 ||vdljitxt.hugugtatbigi.xyz^
 ||vdyhrgylv.bio--booster.com^
