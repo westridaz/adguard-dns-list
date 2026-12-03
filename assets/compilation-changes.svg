@@ -2,7 +2,7 @@
 <title>Added and removed rules</title>
 <rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
 <text x="92.00" y="29.00" font-size="20" text-anchor="start" fill="#0f172a" font-weight="bold">Added and removed rules</text>
-<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 66 successful compilation(s) | Europe/Amsterdam | chronological order</text>
+<text x="92.00" y="48.00" font-size="12" text-anchor="start" fill="#475569" font-weight="normal">Last 67 successful compilation(s) | Europe/Amsterdam | chronological order</text>
 <path d="M 92 270.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="274.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">0</text>
 <path d="M 92 218.00 H 932" stroke="#e2e8f0"/>
@@ -13,67 +13,69 @@
 <text x="82.00" y="118.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">3,000,000</text>
 <path d="M 92 62.00 H 932" stroke="#e2e8f0"/>
 <text x="82.00" y="66.00" font-size="13" text-anchor="end" fill="#475569" font-weight="normal">4,000,000</text>
-<rect x="284.69" y="269.91" width="4.58" height="0.09" fill="#238636"/>
-<rect x="335.60" y="193.45" width="4.58" height="76.55" fill="#238636"/>
-<rect x="340.18" y="269.86" width="4.58" height="0.14" fill="#cf222e"/>
-<rect x="348.33" y="269.31" width="4.58" height="0.69" fill="#238636"/>
-<rect x="352.91" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="361.05" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="365.64" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="386.51" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="411.96" y="269.85" width="4.58" height="0.15" fill="#238636"/>
-<rect x="424.69" y="269.93" width="4.58" height="0.07" fill="#238636"/>
-<rect x="429.27" y="269.97" width="4.58" height="0.03" fill="#cf222e"/>
-<rect x="437.42" y="269.99" width="4.58" height="0.01" fill="#238636"/>
-<rect x="442.00" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="450.15" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="454.73" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="475.60" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="480.18" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="539.24" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="551.96" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="556.55" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="577.42" y="260.67" width="4.58" height="9.33" fill="#238636"/>
-<rect x="582.00" y="269.46" width="4.58" height="0.54" fill="#cf222e"/>
-<rect x="590.15" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="602.87" y="269.45" width="4.58" height="0.55" fill="#238636"/>
-<rect x="607.45" y="198.28" width="4.58" height="71.72" fill="#cf222e"/>
-<rect x="615.60" y="269.97" width="4.58" height="0.03" fill="#238636"/>
-<rect x="620.18" y="269.96" width="4.58" height="0.04" fill="#cf222e"/>
-<rect x="628.33" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="653.78" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="658.36" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="691.96" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="772.91" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="793.78" y="269.98" width="4.58" height="0.02" fill="#238636"/>
-<rect x="798.36" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="819.24" y="263.23" width="4.58" height="6.77" fill="#238636"/>
-<rect x="823.82" y="269.99" width="4.58" height="0.01" fill="#cf222e"/>
-<rect x="831.96" y="175.53" width="4.58" height="94.47" fill="#238636"/>
-<rect x="836.55" y="269.18" width="4.58" height="0.82" fill="#cf222e"/>
-<rect x="844.69" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="849.27" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="857.42" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="862.00" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="870.15" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="874.73" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="882.87" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="887.45" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="895.60" y="269.98" width="4.58" height="0.02" fill="#238636"/>
-<rect x="900.18" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="908.33" y="270.00" width="4.58" height="0.00" fill="#238636"/>
-<rect x="912.91" y="270.00" width="4.58" height="0.00" fill="#cf222e"/>
-<rect x="921.05" y="270.00" width="4.58" height="0.00" fill="#238636"/>
+<rect x="281.81" y="269.91" width="4.51" height="0.09" fill="#238636"/>
+<rect x="331.96" y="193.45" width="4.51" height="76.55" fill="#238636"/>
+<rect x="336.48" y="269.86" width="4.51" height="0.14" fill="#cf222e"/>
+<rect x="344.50" y="269.31" width="4.51" height="0.69" fill="#238636"/>
+<rect x="349.01" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="357.04" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="361.55" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="382.11" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="407.19" y="269.85" width="4.51" height="0.15" fill="#238636"/>
+<rect x="419.73" y="269.93" width="4.51" height="0.07" fill="#238636"/>
+<rect x="424.24" y="269.97" width="4.51" height="0.03" fill="#cf222e"/>
+<rect x="432.26" y="269.99" width="4.51" height="0.01" fill="#238636"/>
+<rect x="436.78" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="444.80" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="449.31" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="469.87" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="474.39" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="532.56" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="545.10" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="549.61" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="570.17" y="260.67" width="4.51" height="9.33" fill="#238636"/>
+<rect x="574.69" y="269.46" width="4.51" height="0.54" fill="#cf222e"/>
+<rect x="582.71" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="595.25" y="269.45" width="4.51" height="0.55" fill="#238636"/>
+<rect x="599.76" y="198.28" width="4.51" height="71.72" fill="#cf222e"/>
+<rect x="607.79" y="269.97" width="4.51" height="0.03" fill="#238636"/>
+<rect x="612.30" y="269.96" width="4.51" height="0.04" fill="#cf222e"/>
+<rect x="620.32" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="645.40" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="649.91" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="683.01" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="762.75" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="783.31" y="269.98" width="4.51" height="0.02" fill="#238636"/>
+<rect x="787.82" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="808.38" y="263.23" width="4.51" height="6.77" fill="#238636"/>
+<rect x="812.90" y="269.99" width="4.51" height="0.01" fill="#cf222e"/>
+<rect x="820.92" y="175.53" width="4.51" height="94.47" fill="#238636"/>
+<rect x="825.43" y="269.18" width="4.51" height="0.82" fill="#cf222e"/>
+<rect x="833.46" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="837.97" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="845.99" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="850.51" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="858.53" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="863.04" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="871.07" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="875.58" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="883.61" y="269.98" width="4.51" height="0.02" fill="#238636"/>
+<rect x="888.12" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="896.14" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="900.66" y="270.00" width="4.51" height="0.00" fill="#cf222e"/>
+<rect x="908.68" y="270.00" width="4.51" height="0.00" fill="#238636"/>
+<rect x="921.22" y="269.88" width="4.51" height="0.12" fill="#238636"/>
+<rect x="925.73" y="269.91" width="4.51" height="0.09" fill="#cf222e"/>
 <text x="92.00" y="324.00" font-size="13" text-anchor="start" fill="#238636" font-weight="bold">Added rules</text>
 <text x="217.00" y="324.00" font-size="13" text-anchor="start" fill="#cf222e" font-weight="bold">Removed rules</text>
-<text x="98.36" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="98.36" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
-<text x="302.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
-<text x="302.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:21 CET</text>
-<text x="505.64" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="505.64" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">02:48 CET</text>
-<text x="722.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="722.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">17:10 CET</text>
-<text x="925.64" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
-<text x="925.64" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:43 CET</text>
+<text x="98.27" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="98.27" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">21:21 CET</text>
+<text x="298.87" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-11-30</text>
+<text x="298.87" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">22:21 CET</text>
+<text x="512.00" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="512.00" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">03:00 CET</text>
+<text x="725.13" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-01</text>
+<text x="725.13" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">17:12 CET</text>
+<text x="925.73" y="290.00" font-size="11" text-anchor="middle" fill="#475569" font-weight="normal">2026-12-03</text>
+<text x="925.73" y="305.00" font-size="10" text-anchor="middle" fill="#475569" font-weight="normal">01:24 CET</text>
 </svg>
